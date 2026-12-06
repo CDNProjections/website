@@ -15,10 +15,6 @@
 
      gtag('config', 'G-V2T0WMSWY8');
    </script>
-
-    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
-    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
-
 <style>
     body {
         background-color: #e6e6e6;
@@ -41,14 +37,165 @@
       gap: 15px;
     }
 
+    .province-box {
+      border: 1.5px solid black;
+      background-color: #808080;
+      padding: 15px;
+      box-sizing: border-box;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      cursor: pointer;
+      color: black;
+      flex: 1 1 auto;
+      min-width: 300px;
+      max-width: 450px;
+    }
+
+    .election-box::before {
+      content: 'ELECTION';
+      background-color: #ffcc00;
+      color: black;
+      padding: 5px;
+      position: absolute;
+      top: 5px;
+      left: 5px;
+      font-weight: bold;
+    }
+
+    .province-box:hover {
+      transform: translateY(-5px);
+      filter: drop-shadow(10px 10px 10px rgba(36, 36, 36, 0.5));
+    }
+      
+    .province-box h2, .province-box span {
+      color: black;
+    }
+      
+    .province-title {
+      font-size: 30px;
+      text-align: center;
+      font-weight: bold;
+      margin-bottom: 15px;
+    }
+
+    .party-row {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      margin-bottom: 10px;
+    }
+
+    .party-logo {
+      width: 50px;
+      height: 50px;
+    }
+
+    .bar-container {
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+      gap: 5px;
+    }
+
+    .vote-bar, .seat-bar {
+      height: 40px;
+      display: block;
+    }
+
+    .vote-bar {
+      width: 100%;
+      height: 10px;
+    }
+
+    .seat-bar {
+      width: 100%;
+      height: 30px;
+    }
+
+    .bar-text {
+      font-size: 12px;
+      color: black;
+      font-weight: bold;
+      margin-left: 5px;
+    }
+
+    .seat-vote-container {
+      display: flex;
+      flex-direction: column;
+      align-items: right;
+      gap: 10px;
+    }
+      
+    .seat-count {
+      font-size: 16px;
+      font-weight: bold;
+    }
+
+     .vote-count {
+      font-size: 12px;
+    }
+
+    @keyframes shake {
+      0% { transform: translate(1px, 1px) rotate(0deg); }
+     10% { transform: translate(-1px, -2px) rotate(-2deg); }
+     20% { transform: translate(-3px, 0px) rotate(2deg); }
+     30% { transform: translate(3px, 2px) rotate(0deg); }
+     40% { transform: translate(1px, -1px) rotate(2deg); }
+     50% { transform: translate(-1px, 2px) rotate(-2deg); }
+     60% { transform: translate(-3px, 1px) rotate(0deg); }
+     70% { transform: translate(3px, 1px) rotate(-2deg); }
+     80% { transform: translate(-1px, -1px) rotate(2deg); }
+     90% { transform: translate(1px, 2px) rotate(0deg); }
+    100% { transform: translate(1px, -2px) rotate(-2deg); }
+   }
+"---------------------------------------------------------------------------------------------------------------------------(style="animation: shake 5s infinite; min-width: 75px")"
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+@media (max-width: 768px) {
+    div[style="display: flex; flex-direction: row"] {
+        flex-direction: column !important;
+        align-items: center;
+    }
+    
+    .province-box {
+        width: 100%;
+    }
+
+    .party-row {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        width: 100%;
+    }
+
+    .bar-container {
+        width: 100%;
+    }
+}
+
+
+
+
+
+
+
+    
+
 .main-header {
   width: 100%;
   background-color: #ffffff;
   border-bottom: 2px solid #000000;
   font-family: 'Hind Siliguri', sans-serif;
+  position: sticky;
   top: 0;
-  position: relative;
-  z-index: 1100;
+  z-index: 1000;
 }
 
 .header-container {
@@ -231,233 +378,17 @@
   gap: 8px;
 }
 
-.page-wrapper {
-  max-width: 1400px;
-  margin: 0 auto;
-  padding: 20px 30px;
-}
-
-.projection-grid {
+.homepage-grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 40px;
+  grid-template-columns: 1fr 2fr;
+  gap: 20px;
+  margin: 20px;
 }
 
-.results {
-  background: #ffffff;
-  border-radius: 12px;
-  padding: 20px;
-  max-width: 1000px;
-  margin: auto;
-}
-
-.title {
-  font-size: 32px;
-  font-weight: 700;
-  text-align: center;
-  margin-bottom: 25px;
-}
-
-.party-row {
+.sidebar {
   display: flex;
-  align-items: center;
-  gap: 15px;
-  padding: 12px 0;
-  border-bottom: 1px solid #e6e6e6;
-}
-
-.party-logo {
-  width: 40px;
-  height: 40px;
-}
-
-.info {
-  flex-grow: 1;
-}
-
-.topline {
-  display: flex;
-  align-items: baseline;
-  gap: 12px;
-  font-size: 18px;
-}
-
-.party-name {
-  font-weight: 700;
-}
-
-.highlight {
-  font-size: 22px;
-  font-weight: 700;
-}
-
-.vote {
-  color: #808080;
-  font-size: 16px;
-}
-
-.bar {
-  margin-top: 6px;
-  width: 100%;
-  height: 18px;
-  background: #f0f0f0;
-}
-
-.bar-fill {
-  height: 100%;
-}
-
-.updated {
-  margin-top: 20px;
-  font-size: 14px;
-  color: #808080;
-  text-align: center;
-}
-
-#map {
-  height: 600px;
-  width: 100%;
-  border: 1px solid #ccc;
-  border-radius: 6px;
-}
-
-@media (max-width: 768px) {
-  #map {
-    height: 500px;
-  }
-}
-
-.leaflet-tooltip-map {
-  background: white !important;
-  border: 1px solid #ccc !important;
-  border-radius: 4px !important;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.15) !important;
-  padding: 12px !important;
-  color: #333 !important;
-  opacity: 1 !important;
-  min-width: 250px;
-}
-
-.leaflet-tooltip-map::before { display: none !important; }
-
-.map-title { font-size: 16px; font-weight: bold; margin-bottom: 2px; color: #000; }
-.map-subtitle { font-size: 13px; color: #777; margin-bottom: 10px; white-space: normal; word-wrap: break-word; overflow-wrap: break-word; line-height: 1.4; max-width: 300px; }
-
-.map-table { width: 100%; border-collapse: collapse; font-size: 14px; }
-
-.map-table tr { border-bottom: 1px solid #eeeeee; }
-.map-table tr:last-child { border-bottom: none; }
-
-.map-table td { padding: 7px 0; vertical-align: middle; }
-
-.map-party-cell { text-align: left; display: flex; align-items: center; }
-.map-pct { text-align: right; font-weight: bold; font-variant-numeric: tabular-nums; }
-
-.map-color-bar {
-  width: 4px;
-  height: 18px;
-  background-color: #ccc;
-  margin-right: 10px;
-  flex-shrink: 0;
-}
-
-.map-header-row td { 
-  font-size: 11px; 
-  color: #999; 
-  padding-bottom: 4px; 
-  border-bottom: 1px solid #ddd;
-}
-
-.map-footer {
-  font-size: 12px;
-  color: #666;
-  margin-top: 10px;
-  padding-top: 5px;
-  font-weight: 500;
-}
-
-.leaflet-popup-content-wrapper {
-    background: white !important;
-    border-radius: 4px !important;
-    padding: 5px !important;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.2) !important;
-}
-
-.leaflet-popup-content {
-    margin: 12px !important;
-    min-width: 250px;
-}
-
-.leaflet-popup-tip {
-    background: white !important;
-}
-
-.map-brand {
-    font-size: 10px;
-    color: #aaa;
-    text-transform: uppercase;
-    margin-top: 4px;
-    letter-spacing: 0.5px;
-    border-top: 1px solid #eee;
-    padding-top: 4px;
-}
-
-.map-history-box {
-  margin-top: 8px;
-  padding-top: 6px;
-  border-top: 1px dashed #eee;
-  font-size: 11px;
-  color: #555;
-  line-height: 1.4;
-}
-
-.map-history-title {
-  font-size: 10px;
-  text-transform: uppercase;
-  color: #999;
-  margin-bottom: 2px;
-  font-weight: bold;
-}
-
-.map-history-row {
-  display: block;
-}
-
-.map-history-year {
-  font-weight: bold;
-  color: #333;
-  width: 35px;
-  display: inline-block;
-}
-
-.map-chg {
-  font-size: 11px;
-  color: #999;
-  font-weight: normal;
-  margin-left: 6px;
-  display: inline-block;
-  min-width: 30px;
-  text-align: left;
-}
-
-.map-pct { 
-  text-align: right; 
-  font-weight: bold; 
-  font-size: 14px; 
-  white-space: nowrap;
-  padding-left: 10px;
-}
-
-.leaflet-interactive:hover {
-    outline: none;
-}
-
-.leaflet-tooltip-map {
-    pointer-events: none !important;
-}
-
-.leaflet-interactive {
-    transition: stroke-width 0.1s, stroke 0.1s;
+  flex-direction: column;
+  gap: 20px;
 }
 
 .card {
@@ -466,11 +397,10 @@
   box-shadow: 0 2px 8px rgba(0,0,0,0.1);
   padding: 20px;
   text-align: center;
-  max-height: 900px;
+  max-height: 500px;
   margin-bottom: 20px;
   flex-direction: column;
   justify-content: space-between;
-  align-items: center;
 }
 
 .card-title {
@@ -480,10 +410,245 @@
   margin-bottom: 10px;
 }
 
-.card iframe,
-.card .flourish-embed {
-  margin: 0 auto;
-  display: block;
+.card-map {
+  width: 100%;
+  max-width: 260px;
+  height: auto;
+  max-height: 200px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  object-fit: contain;
+}
+
+.card-text {
+  margin-top: auto;
+  color: #333;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  filter: drop-shadow(10px 10px 10px rgba(36, 36, 36, 0.5));
+}
+
+.approval-box {
+  display: flex;
+  justify-content: space-around;
+  margin: 10px 0;
+}
+
+.approve, .disapprove {
+  font-size: 1.8rem;
+  font-weight: 700;
+  border-radius: 8px;
+  padding: 10px;
+  width: 40%;
+}
+
+.approve {
+  background: #90EE90;
+  color: #006400;
+}
+
+.disapprove {
+  background: #FF8080;
+  color: #8B0000;
+}
+
+.leftboxcard, .centreboxcard, .rightboxcard {
+  font-size: 1.8rem;
+  font-weight: 700;
+  border-radius: 8px;
+  padding: 10px;
+  width: 25%;
+}
+
+.leftboxcard {
+  background: #b3b3b3;
+  color: #4d4d4d;
+}
+
+.centreboxcard {
+  background: #b3b3b3;
+  color: #4d4d4d;
+}
+
+.rightboxcard {
+  background: #b3b3b3;
+  color: #4d4d4d;
+}
+
+.live {
+  font-size: 0.8rem;
+  color: #666;
+}
+
+.live-dot {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: #e74c3c;
+  box-shadow: 0 0 0 4px rgba(231, 76, 60, 0.4);
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0% { box-shadow: 0 0 0 0 rgba(231, 76, 60, 0.4); }
+  70% { box-shadow: 0 0 0 6px rgba(231, 76, 60, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(231, 76, 60, 0); }
+}
+
+.countdown-timer {
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  color: #a36d7c;
+  text-align: center;
+  word-spacing: 4px;
+  white-space: nowrap;
+}
+
+.projection-carousel {
+  position: relative;
+  width: 100%;
+  text-align: center;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  overflow: hidden;
+}
+
+.slide {
+  display: none;
+  padding: 20px;
+  height: 325px;
+}
+
+.slide.active {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.slide-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  padding: 20px;
+}
+
+.map-column {
+  flex: 1;
+  text-align: center;
+  padding-top: 30px;
+}
+
+.text-column {
+  flex: 1;
+  text-align: left;
+}
+
+.province-map {
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  object-fit: contain;
+}
+
+.province-title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #a36d7c;
+}
+
+.province-blurb {
+  font-size: 1rem;
+  color: #000;
+  margin-bottom: 15px;
+}
+
+.view-link {
+  color: #a36d7c;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.carousel-controls {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 20px;
+}
+
+.carousel-dots {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.dot {
+  height: 10px;
+  width: 10px;
+  margin: 0 4px;
+  background-color: #ccc;
+  border-radius: 50%;
+  display: inline-block;
+  cursor: pointer;
+}
+
+.dot.active {
+  background-color: #a36d7c;
+}
+
+.updates-feed {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  padding: 20px;
+}
+
+.updates-title {
+  color: #a36d7c;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 1.1rem;
+  margin-bottom: 15px;
+}
+
+.updates-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.updates-list li {
+  margin-bottom: 10px;
+  font-size: 0.95rem;
+  color: #333;
+  border-left: 3px solid #a36d7c;
+  padding-left: 10px;
+}
+
+.update-date {
+  font-weight: 600;
+  color: #6b46c1;
+}
+
+.projection-carousel,
+.updates-feed {
+  width: 90%;
+  max-width: 800px;
+  box-sizing: border-box;
+}
+
+.main-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  margin-top: 0;
 }
 
 @media (max-width: 768px) {
@@ -505,7 +670,7 @@
 }
 
 @media (max-width: 768px) {
-  .projection-grid {
+  .homepage-grid {
     grid-template-columns: 1fr;
     gap: 10px;
     margin: 10px;
@@ -514,23 +679,18 @@
         "sidebar";
   }
 
-  .results {
+  .sidebar {
     grid-area: sidebar;
   }
 
-  .map {
+  .main-content {
     grid-area: main-content;
   }
 
   .homepage-grid > * {
     width: 100%;
   }
-
-  .page-wrapper {
-    max-width: 768px;
-    margin: 0 auto;
-    padding: 0px 0px;
-  }
+}
 
 @media (max-width: 768px) {
   .main-header {
@@ -642,35 +802,32 @@
 }
 
 @media (max-width: 768px) {
+  .approval-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .leftboxcard,
+  .centreboxcard,
+  .rightboxcard {
+    width: 80%;
+    text-align: center;
+  }
+}
+
+@media (max-width: 768px) {
   .card-title,
   .live {
     text-align: center;
   }
 }
 
-@media (max-width: 768px) {
-  .flourish-embed[data-src="visualisation/31026417"] {
-    height: 400px !important;
-    max-height: 400px !important;
-  }
-
-  .flourish-embed[data-src="visualisation/31026417"] iframe {
-    height: 400px !important;
-  }
-
-  .flourish-embed[data-src="visualisation/31026418"] {
-    height: 400px !important;
-    max-height: 400px !important;
-  }
-
-  .flourish-embed[data-src="visualisation/31026418"] iframe {
-    height: 400px !important;
-  }
-}
-
 </style>
 </head>
 </html>
+
 
 <body>
 <header class="main-header">
@@ -828,6 +985,41 @@
     </div>
 </div>
 
+<div class="dropdown">
+  <button class="dropbtn" onclick="toggleDropdown(this)">
+    By-Elections
+    <svg xmlns="http://www.w3.org/2000/svg" class="arrow-icon" viewBox="0 0 20 20" fill="currentColor">
+      <path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 10.94l3.71-3.71a.75.75 0 111.06 1.06l-4.24 4.24a.75.75 0 01-1.06 0L5.21 8.27a.75.75 0 01.02-1.06z" clip-rule="evenodd"/>
+    </svg>
+  </button>
+
+  <div class="dropdown-content">
+    <div class="dropdown-sub">
+      <button class="dropbtn-sub" onclick="toggleSubDropdown(this)">
+        Called
+        <svg xmlns="http://www.w3.org/2000/svg" class="arrow-icon" viewBox="0 0 20 20" fill="currentColor">
+          <path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 10.94l3.71-3.71a.75.75 0 111.06 1.06l-4.24 4.24a.75.75 0 01-1.06 0L5.21 8.27a.75.75 0 01.02-1.06z" clip-rule="evenodd"/>
+        </svg>
+      </button>
+      <div class="dropdown-content-sub" style="overflow-y:scroll;">
+          
+      </div>
+    </div>
+
+    <div class="dropdown-sub">
+      <button class="dropbtn-sub" onclick="toggleSubDropdown(this)">
+        Uncalled
+        <svg xmlns="http://www.w3.org/2000/svg" class="arrow-icon" viewBox="0 0 20 20" fill="currentColor">
+          <path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 10.94l3.71-3.71a.75.75 0 111.06 1.06l-4.24 4.24a.75.75 0 01-1.06 0L5.21 8.27a.75.75 0 01.02-1.06z" clip-rule="evenodd"/>
+        </svg>
+      </button>
+      <div class="dropdown-content-sub" style="overflow-y:scroll;">
+
+      </div>
+    </div>
+  </div>
+</div>
+
   <a href="polls.html">Polls</a>
   <a href="accuracy.html">Accuracy</a>
     
@@ -835,396 +1027,889 @@
 
 </header>
 
-<div class="page-wrapper">
-
-<div class="projection-grid">
-
-<div class="results">
-  <h2 class="title">CDNProjections New Brunswick Electoral Model</h2>
-
-  <div class="party-row">
-    <img src="https://upload.wikimedia.org/wikipedia/en/e/e5/NBLA_New_Brunswick_Liberal_Party_Logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original" class="party-logo">
-    <div class="info">
-      <div class="topline">
-        <span class="party-name">Liberal</span>
-        <span>18–<span class="highlight">26</span>–37</span>
-        <span class="vote">(44.23%)</span>
-      </div>
-      <div class="bar">
-        <div class="bar-fill" style="width: 53.06%; background-color:#be271c;"></div>
-      </div>
-    </div>
-  </div>
-
-  <div class="party-row">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/3/3b/Progressive_Conservative_Party_of_New_Brunswick_Logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original" style="object-fit: contain;" class="party-logo">
-    <div class="info">
-      <div class="topline">
-        <span class="party-name">Progressive Conservative</span>
-        <span>10–<span class="highlight">19</span>–25</span>
-        <span class="vote">(31.96%)</span>
-      </div>
-      <div class="bar">
-        <div class="bar-fill" style="width: 38.78%; background-color:#123972;"></div>
-      </div>
-    </div>
-  </div>
-
-  <div class="party-row">
-    <img src="https://assets.nationbuilder.com/nbgreens/sites/1/meta_images/original/Green_party_symbol.png?1628818638" class="party-logo">
-    <div class="info">
-      <div class="topline">
-        <span class="party-name">Green</span>
-        <span>2–<span class="highlight">4</span>–10</span>
-        <span class="vote">(16.69%)</span>
-      </div>
-      <div class="bar">
-        <div class="bar-fill" style="width: 8.16%; background-color:#508025;"></div>
-      </div>
-    </div>
-  </div>
-
-  <div class="party-row">
-    <img src="https://nbndp.ca/wp-content/uploads/2018/06/favicon-1.png" class="party-logo">
-    <div class="info">
-      <div class="topline">
-        <span class="party-name">NDP</span>
-        <span>0–<span class="highlight">0</span>–0</span>
-        <span class="vote">(4.14%)</span>
-      </div>
-      <div class="bar">
-        <div class="bar-fill" style="width: 0.25%; background-color:#c3681a;"></div>
-      </div>
-    </div>
-  </div>
-
-  <div class="party-row">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/5/5c/Others.svg" class="party-logo">
-    <div class="info">
-      <div class="topline">
-        <span class="party-name">Others</span>
-        <span>0–<span class="highlight">0</span>–0</span>
-        <span class="vote">(1.98%)</span>
-      </div>
-      <div class="bar">
-        <div class="bar-fill" style="width: 0.25%; background-color:#666666;"></div>
-      </div>
-    </div>
-  </div>
-
-  <div class="party-row">
-    <img src="https://upload.wikimedia.org/wikipedia/en/8/8e/Libertarian_Party_of_New_Brunswick_logo.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original" class="party-logo">
-    <div class="info">
-      <div class="topline">
-        <span class="party-name">Libertarian</span>
-        <span>0–<span class="highlight">0</span>–0</span>
-        <span class="vote">(1.00%)</span>
-      </div>
-      <div class="bar">
-        <div class="bar-fill" style="width: 0.25%; background-color:#cbb54b;"></div>
-      </div>
-    </div>
-  </div>
-
-  <p class="updated">Last Updated: November 24, 2026</p>
-</div>
-
-
-<div id="map"></div>
+<div class="homepage-grid">
+  <aside class="sidebar">
 
 <div class="card">
-  <h3 class="card-title">New Brunswick - 100 Simulated Results of the next Election</h3>
-<div class="flourish-embed flourish-scatter" data-src="visualisation/31026414"><script src="https://public.flourish.studio/resources/embed.js"></script><noscript><img src="https://public.flourish.studio/visualisation/31026414/thumbnail" width="100%" alt="scatter visualization" /></noscript></div><div class="flourish-fallback" data-for="visualisation/31026414"><a href="https://public.flourish.studio/visualisation/31026414/visualisation.json?ref=embed-script">https://public.flourish.studio/visualisation/31026414/visualisation.json?ref=embed-script</a></div>
+  <a href="accuracy.html" class="province-link">
+  <h3 class="card-title">Accuracy of General Electoral Models</h3>
+  <div class="approval-box">
+    <div class="disapprove">11%<br><span>Incorrect</span></div>
+    <div class="approve">89%<br><span>Correct</span></div>
+  </div>
+<p class="live">
+  <span class="live-dot"></span> Live Accuracy
+</p>
+  </a>
 </div>
 
 <div class="card">
-  <h3 class="card-title">New Brunswick - Regional Breakdowns</h3>
-<div class="flourish-embed flourish-parliament" data-src="visualisation/31026415"><script src="https://public.flourish.studio/resources/embed.js"></script><noscript><img src="https://public.flourish.studio/visualisation/31026415/thumbnail" width="100%" alt="parliament visualization" /></noscript></div><div class="flourish-fallback" data-for="visualisation/31026415"><a href="https://public.flourish.studio/visualisation/31026415/visualisation.json?ref=embed-script">https://public.flourish.studio/visualisation/31026415/visualisation.json?ref=embed-script</a></div>
-</div>
-
+  <a href="accuracy.html" class="province-link">
+  <h3 class="card-title">Accuracy of By-Election Models</h3>
+  <div class="approval-box">
+    <div class="disapprove">23%<br><span>Incorrect</span></div>
+    <div class="approve">77%<br><span>Correct</span></div>
+  </div>
+<p class="live">
+  <span class="live-dot"></span> Live Accuracy
+</p>
+  </a>
 </div>
 
 <div class="card">
-  <h3 class="card-title">New Brunswick - Historical Timeline of Projections</h3>
-<div class="flourish-embed flourish-chart" data-src="visualisation/31026417"><script src="https://public.flourish.studio/resources/embed.js"></script><noscript><img src="https://public.flourish.studio/visualisation/31026417/thumbnail" width="100%" alt="chart visualization" /></noscript></div><div class="flourish-fallback" data-for="visualisation/31026417"><a href="https://public.flourish.studio/visualisation/31026417/visualisation.json?ref=embed-script">https://public.flourish.studio/visualisation/31026417/visualisation.json?ref=embed-script</a></div>
+  <a href="accuracy.html" class="province-link">
+  <h3 class="card-title">Average Root Mean Square Error of By-Election Models</h3>
+  <div class="approval-box">
+    <div class="approve">0.60<br><span>RMSE</span></div>
+  </div>
+<p class="live">
+  <span class="live-dot"></span> Live Accuracy
+</p>
+  </a>
 </div>
 
-<div class="card">
-  <h3 class="card-title">New Brunswick - Provincial Polling</h3>
-<div class="flourish-embed flourish-chart" data-src="visualisation/31026418"><script src="https://public.flourish.studio/resources/embed.js"></script><noscript><img src="https://public.flourish.studio/visualisation/31026418/thumbnail" width="100%" alt="chart visualization" /></noscript></div><div class="flourish-fallback" data-for="visualisation/31026418"><a href="https://public.flourish.studio/visualisation/31026418/visualisation.json?ref=embed-script">https://public.flourish.studio/visualisation/31026418/visualisation.json?ref=embed-script</a></div>
-</div>
 
-</div>
 
-<script>
-const map = L.map('map', {
-  minZoom: 2,
-  maxZoom: 12,
-  zoomControl: true
-}).setView([46.4, -66.5], 7);
 
-L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
-  attribution: '&copy; OpenStreetMap contributors'
-}).addTo(map);
 
-let geojsonLayer = null;
 
-Promise.all([
-  fetch('NBED.geojson').then(r => r.json()),
-  fetch('https://docs.google.com/spreadsheets/d/e/2PACX-1vTQRgzDuq_pBFcrXIYiUO_qZBPPoaVS_nR79ZPzciN5Avrtz3FPZY5mkCTg6lltKeLHAFpeFBObRSeC/pub?gid=531097503&single=true&output=csv')
-    .then(r => r.text())
-    .then(csv => {
-      // Split rows but handle potential empty lines
-      const rows = csv.split(/\r?\n/).map(r => r.trim()).filter(Boolean);
-      const header = rows.shift(); 
-      const model = {};
 
-      rows.forEach(row => {
-        // IMPROVED: This regex handles commas inside quotes better than a simple split
-        const cols = row.split(/,(?=(?:(?:[^"]*"){2})*[^"]*$)/).map(c => c.replace(/^"|"$/g, '').trim());
 
-        const id = cols[0];                 
-        const lib = parseFloat(cols[1]);    
-        const pc = parseFloat(cols[2]);    
-        const grn = parseFloat(cols[3]);    
-        const ndp = parseFloat(cols[4]);    
-        const ltn = parseFloat(cols[5]);    
-        const oth = parseFloat(cols[6]);    
-        const status = cols[7] || '';       
-        const riding = cols[8] || '';       
-        const margin = parseFloat(cols[9]); 
-        const blurb = cols[10] || '';       
-        const result2024 = cols[11] || '';       
-        const result2020 = cols[12] || '';       
-        const result2018 = cols[13] || '';       
-        const libchange = parseFloat(cols[14]);    
-        const pcchange = parseFloat(cols[15]);    
-        const grnchange = parseFloat(cols[16]);    
-        const ndpchange = parseFloat(cols[17]);    
-        const ltnchange = parseFloat(cols[18]);    
-        const othchange = parseFloat(cols[19]);    
 
-        const parties = {
-          "Liberal": isNaN(lib) ? null : lib,
-          "PC": isNaN(pc) ? null : pc,
-          "Green": isNaN(grn) ? null : grn,
-          "NDP": isNaN(ndp) ? null : ndp,
-          "Libertarian": isNaN(ltn) ? null : ltn,
-          "Other": isNaN(oth) ? null : oth
-        };
 
-        const changes = {
-          "Liberal": isNaN(libchange) ? 0 : libchange,
-          "PC": isNaN(pcchange) ? 0 : pcchange,
-          "Green": isNaN(grnchange) ? 0 : grnchange,
-          "NDP": isNaN(ndpchange) ? 0 : ndpchange,
-          "Libertarian": isNaN(ltnchange) ? 0 : ltnchange,
-          "Other": isNaN(othchange) ? 0 : othchange
-        };
 
-        let leading = null;
-        Object.keys(parties).forEach(p => {
-          const v = parties[p];
-          if (v === null) return;
-          if (!leading || v > leading.value) leading = { party: p, value: v };
-        });
 
-        model[id] = { parties, changes, leading, status, riding, margin, blurb, result2024, result2020, result2018 };
-      });
 
-      return model;
-    })
-]).then(([geojson, model]) => {
-  geojsonLayer = L.geoJSON(geojson, {
-    style: feature => {
-      const id = String(feature.properties.DIST_ID);
-      const ridingData = model[id];
-      return {
-        color: "#fff",
-        weight: 1,
-        fillColor: ridingData && ridingData.status ? partyColor(ridingData.status) : "#ccc",
-        fillOpacity: 0.8
-      };
-    },
-onEachFeature: (feature, layer) => {
-  const id = String(feature.properties.DIST_ID);
-  const d = model[id];
-  const ridingName = d && d.riding ? d.riding : (feature.properties.NAME || "Unknown Riding");
-  const isMobile = window.matchMedia("(max-width: 768px)").matches;
 
-  if (d) {
-    const topParties = Object.keys(d.parties)
-      .sort((a, b) => d.parties[b] - d.parties[a])
-      .slice(0, 4);
 
-    const rowsHtml = topParties.map(p => {
-      const val = d.parties[p];
-      const chg = (d.changes && d.changes[p] !== undefined) ? d.changes[p] : 0;
-      const color = getBasePartyColor(p);
-      const sign = chg > 0 ? '+' : '';
-      const chgDisplay = `<span class="map-chg">${sign}${chg.toFixed(1)}</span>`;
 
-      return `
-        <tr>
-          <td>
-            <div class="map-party-cell">
-              <div class="map-color-bar" style="background-color: ${color}"></div>
-              <span>${p}</span>
-            </div>
-          </td>
-          <td class="map-pct">${val.toFixed(1)}% ${chgDisplay}</td>
-        </tr>`;
-    }).join('');
 
-    const marginDisplay = (d.margin !== undefined && !isNaN(d.margin))
-      ? ` (+${d.margin.toFixed(1)}%)`
-      : "";
 
-    const contentHtml = `
-      <div class="map-title">${escapeHtml(ridingName)}</div>
-      <div class="map-subtitle">${escapeHtml(d.blurb || 'Blurb filler')}</div>
-      <table class="map-table">
-        <tr class="map-header-row">
-          <td style="text-align:left">Party</td>
-          <td style="text-align:right">
-            Pct. <span style="font-size: 10px; margin-left: 12px; font-weight: normal; color: #999;">+/- 2024</span>
-          </td>
-        </tr>
-        ${rowsHtml}
-      </table>
-      <div class="map-footer">
-        ${escapeHtml(d.status || '')}${marginDisplay}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      
+
+
+
+      
+
+<div class="province-box">
+ <h2 class="province-title">Totals (13 elections, 1,523 total ridings)</h2><br>
+    
+    <div class="party-row">
+      <div class="bar-container">
+       <div class="seat-bar" style="width: 88.75%; background-color: #009900;">
+       <div class="text-container">
+         <div class="candidate-name">Correct</div>
+         <div class="party-name">Winner in the riding correctly projected</div>
+       </div>
+       </div>
       </div>
-      <div class="map-history-box">
-        <div class="map-history-title">Previous Results</div>
-        <div class="map-history-row"><span class="map-history-year">2024:</span> ${escapeHtml(d.result2024)}</div>
-        <div class="map-history-row"><span class="map-history-year">2020:</span> ${escapeHtml(d.result2020)}</div>
-        <div class="map-history-row"><span class="map-history-year">2018:</span> ${escapeHtml(d.result2018)}</div>
+      <div class="seat-vote-container">
+        <span class="seat-count"><span class="highlight">88.75%</span></span>
+        <span class="odds-count">(1,483)</span>
       </div>
-      <div class="map-brand">CDNPROJECTIONS.CA RIDING MODEL</div>
-    `;
+    </div>
 
-    // Tooltip only on non-mobile
-    if (!isMobile) {
-      layer.bindTooltip(contentHtml, {
-        sticky: true,
-        direction: "auto",
-        className: "leaflet-tooltip-map",
-        offset: [15, 0],
-        opacity: 1.0
-      });
+    <div class="party-row">
+      <div class="bar-container">
+       <div class="seat-bar" style="width: 11.25%; background-color: #ff0000;">
+       <div class="text-container">
+         <div class="candidate-name">Incorrect</div>
+         <div class="party-name">Winner in the riding incorrectly projected</div>
+       </div>
+       </div>
+      </div>
+      <div class="seat-vote-container">
+        <span class="seat-count"><span class="highlight">11.25%</span></span>
+        <span class="odds-count">(188)</span>
+    </div>
+    </div>
 
-      // Hover events only on non-mobile
-      layer.on('mouseover', e => {
-        const lyr = e.target;
-        lyr.setStyle({
-          weight: 4,
-          color: '#000',
-          fillOpacity: 0.9
-        });
+<p>*MoE results have been counted since 2024, so totals do not include these stats, which is why in this chart it's only correct/incorrect</p>
 
-        if (d && !lyr.isTooltipOpen()) {
-          lyr.openTooltip();
-        }
-      });
+</div>
 
-      layer.on('mouseout', e => {
-        const lyr = e.target;
-        geojsonLayer.resetStyle(lyr);
-        lyr.closeTooltip();
-      });
-    }
+<div class="province-box">
+ <h2 class="province-title">2026 Quebec General Election</h2><br>
+    
+    <div class="party-row">
+      <div class="bar-container">
+       <div class="seat-bar" style="width: 92.1%; background-color: #009900;">
+       <div class="text-container">
+         <div class="candidate-name">Correct</div>
+         <div class="party-name">Winner in the riding correctly projected</div>
+       </div>
+       </div>
+      </div>
+      <div class="seat-vote-container">
+        <span class="seat-count"><span class="highlight">92.1%</span></span>
+        <span class="odds-count">(117)</span>
+      </div>
+    </div>
+    
+    <div class="party-row">
+      <div class="bar-container">
+       <div class="seat-bar" style="width: 5.5%; background-color: #ffff00;">
+       <div class="text-container">
+         <div class="candidate-name">Incorrect, Inside MoE</div>
+         <div class="party-name">Winner in the riding <b>in</b>correctly projected, but the result within the margin of error</div>
+       </div>
+       </div>
+      </div>
+      <div class="seat-vote-container">
+        <span class="seat-count"><span class="highlight">5.5%</span></span>
+        <span class="odds-count">(7)</span>
+    </div>
+    </div>
 
-    // Popup (click/tap) on all devices
-    layer.bindPopup(contentHtml, {
-      className: "map-stick-popup",
-      closeButton: true
-    });
-  }
-} // ✅ closes onEachFeature properly
-  }).addTo(map); // ✅ closes L.geoJSON
+    <div class="party-row">
+      <div class="bar-container">
+       <div class="seat-bar" style="width: 2.4%; background-color: #ff0000;">
+       <div class="text-container">
+         <div class="candidate-name">Incorrect</div>
+         <div class="party-name">Winner in the riding incorrectly projected, with the winner outside the projected margin of error</div>
+       </div>
+       </div>
+      </div>
+      <div class="seat-vote-container">
+        <span class="seat-count"><span class="highlight">2.4%</span></span>
+        <span class="odds-count">(3)</span>
+    </div>
+    </div>
 
-map.on('click', () => {
-  map.closePopup();
-});
-});
+</div>
 
-function partyColor(partyRaw) {
-  if (!partyRaw) return "#ccc";
-  const party = partyRaw.trim();
-  return {
-    "Locked Liberal": "#8f1d15",
-    "Safe Liberal": "#be271c",
-    "Likely Liberal": "#ee3123",
-    "Leaning Liberal": "#f15a4f",
-    "Tilting Liberal": "#f5837b",
-    "Locked PC": "#0d2b55",
-    "Safe PC": "#123972",
-    "Likely PC": "#16478e",
-    "Leaning PC": "#456ca5",
-    "Tilting PC": "#7391bb",
-    "Locked Green": "#3c601c",
-    "Safe Green": "#508025",
-    "Likely Green": "#64a02e",
-    "Leaning Green": "#83b358",
-    "Tilting Green": "#a2c682",
-    "Locked NDP": "#924e14",
-    "Safe NDP": "#c3681a",
-    "Likely NDP": "#f48221",
-    "Leaning NDP": "#f69b4d",
-    "Tilting NDP": "#f8b47a",
-    "Locked Libertarian": "#988838",
-    "Safe Libertarian": "#cbb54b",
-    "Likely Libertarian": "#fee25e",
-    "Leaning Libertarian": "#fee87e",
-    "Tilting Libertarian": "#feee9e",
-    "Locked Other": "#4d4d4d",
-    "Safe Other": "#666666",
-    "Likely Other": "#808080",
-    "Leaning Other": "#999999",
-    "Tilting Other": "#b3b3b3",
-  }[party] || "#000000";
-}
+<div class="province-box">
+ <h2 class="province-title">2025 Newfoundland and Labrador General Election</h2><br>
+    
+    <div class="party-row">
+      <div class="bar-container">
+       <div class="seat-bar" style="width: 82.5%; background-color: #009900;">
+       <div class="text-container">
+         <div class="candidate-name">Correct</div>
+         <div class="party-name">Winner in the riding correctly projected</div>
+       </div>
+       </div>
+      </div>
+      <div class="seat-vote-container">
+        <span class="seat-count"><span class="highlight">82.5%</span></span>
+        <span class="odds-count">(33)</span>
+      </div>
+    </div>
+    
+    <div class="party-row">
+      <div class="bar-container">
+       <div class="seat-bar" style="width: 15%; background-color: #ffff00;">
+       <div class="text-container">
+         <div class="candidate-name">Incorrect, Inside MoE</div>
+         <div class="party-name">Winner in the riding <b>in</b>correctly projected, but the result within the margin of error</div>
+       </div>
+       </div>
+      </div>
+      <div class="seat-vote-container">
+        <span class="seat-count"><span class="highlight">15%</span></span>
+        <span class="odds-count">(6)</span>
+    </div>
+    </div>
 
-function highlightFeature(e) {
-  const layer = e.target;
-  layer.setStyle({
-    weight: 3,
-    color: '#000',
-    fillOpacity: 0.9
-  });
-  if (!L.Browser.ie && !L.Browser.opera && !L.Browser.edge) {
-    layer.bringToFront();
-  }
-}
+    <div class="party-row">
+      <div class="bar-container">
+       <div class="seat-bar" style="width: 2.5%; background-color: #ff0000;">
+       <div class="text-container">
+         <div class="candidate-name">Incorrect</div>
+         <div class="party-name">Winner in the riding incorrectly projected, with the winner outside the projected margin of error</div>
+       </div>
+       </div>
+      </div>
+      <div class="seat-vote-container">
+        <span class="seat-count"><span class="highlight">2.5%</span></span>
+        <span class="odds-count">(1)</span>
+    </div>
+    </div>
 
-function resetHighlight(e) {
-  if (!geojsonLayer) return;
-  geojsonLayer.resetStyle(e.target);
-}
+</div>
 
-function escapeHtml(str) {
-  if (!str) return '';
-  return String(str)
-    .replace(/&/g, '&amp;')
-    .replace(/</g, '&lt;')
-    .replace(/>/g, '&gt;')
-    .replace(/"/g, '&quot;')
-    .replace(/'/g, '&#039;');
-}
+<div class="province-box">
+ <h2 class="province-title">2025 Canada General Election</h2><br>
+    
+    <div class="party-row">
+      <div class="bar-container">
+       <div class="seat-bar" style="width: 88.1%; background-color: #009900;">
+       <div class="text-container">
+         <div class="candidate-name">Correct</div>
+         <div class="party-name">Winner in the riding correctly projected</div>
+       </div>
+       </div>
+      </div>
+      <div class="seat-vote-container">
+        <span class="seat-count"><span class="highlight">88.1%</span></span>
+        <span class="odds-count">(302)</span>
+      </div>
+    </div>
+    
+    <div class="party-row">
+      <div class="bar-container">
+       <div class="seat-bar" style="width: 6.4%; background-color: #ffff00;">
+       <div class="text-container">
+         <div class="candidate-name">Incorrect, Inside MoE</div>
+         <div class="party-name">Winner in the riding <b>in</b>correctly projected, but the result within the margin of error</div>
+       </div>
+       </div>
+      </div>
+      <div class="seat-vote-container">
+        <span class="seat-count"><span class="highlight">6.4%</span></span>
+        <span class="odds-count">(22)</span>
+    </div>
+    </div>
 
-function getBasePartyColor(partyName) {
-  const colors = {
-    "Liberal": "#ee3123",
-    "PC": "#16478e",
-    "Green": "#64a02e",
-    "NDP": "#f48221",
-    "Libertarian": "#fee25e",
-    "Other": "#808080"
-  };
-  return colors[partyName] || "#cccccc";
-}
+    <div class="party-row">
+      <div class="bar-container">
+       <div class="seat-bar" style="width: 5.5%; background-color: #ff0000;">
+       <div class="text-container">
+         <div class="candidate-name">Incorrect</div>
+         <div class="party-name">Winner in the riding incorrectly projected, with the winner outside the projected margin of error</div>
+       </div>
+       </div>
+      </div>
+      <div class="seat-vote-container">
+        <span class="seat-count"><span class="highlight">5.5%</span></span>
+        <span class="odds-count">(19)</span>
+    </div>
+    </div>
 
-</script>
+</div>
 
+<div class="province-box">
+ <h2 class="province-title">2025 Ontario General Election</h2><br>
+    
+    <div class="party-row">
+      <div class="bar-container">
+       <div class="seat-bar" style="width: 86.3%; background-color: #009900;">
+       <div class="text-container">
+         <div class="candidate-name">Correct</div>
+         <div class="party-name">Winner in the riding correctly projected</div>
+       </div>
+       </div>
+      </div>
+      <div class="seat-vote-container">
+        <span class="seat-count"><span class="highlight">86.3%</span></span>
+        <span class="odds-count">(107)</span>
+      </div>
+    </div>
+    
+    <div class="party-row">
+      <div class="bar-container">
+       <div class="seat-bar" style="width: 6.5%; background-color: #ffff00;">
+       <div class="text-container">
+         <div class="candidate-name">Incorrect, Inside MoE</div>
+         <div class="party-name">Winner in the riding <b>in</b>correctly projected, but the result within the margin of error</div>
+       </div>
+       </div>
+      </div>
+      <div class="seat-vote-container">
+        <span class="seat-count"><span class="highlight">6.5%</span></span>
+        <span class="odds-count">(8)</span>
+    </div>
+    </div>
+
+    <div class="party-row">
+      <div class="bar-container">
+       <div class="seat-bar" style="width: 7.3%; background-color: #ff0000;">
+       <div class="text-container">
+         <div class="candidate-name">Incorrect</div>
+         <div class="party-name">Winner in the riding incorrectly projected, with the winner outside the projected margin of error</div>
+       </div>
+       </div>
+      </div>
+      <div class="seat-vote-container">
+        <span class="seat-count"><span class="highlight">7.3%</span></span>
+        <span class="odds-count">(9)</span>
+    </div>
+    </div>
+
+</div>
+
+
+<div class="province-box">
+ <h2 class="province-title">2024 Nova Scotia General Election</h2><br>
+    
+    <div class="party-row">
+      <div class="bar-container">
+       <div class="seat-bar" style="width: 94.5%; background-color: #009900;">
+       <div class="text-container">
+         <div class="candidate-name">Correct</div>
+         <div class="party-name">Winner in the riding correctly projected</div>
+       </div>
+       </div>
+      </div>
+      <div class="seat-vote-container">
+        <span class="seat-count"><span class="highlight">94.5%</span></span>
+        <span class="odds-count">(52)</span>
+      </div>
+    </div>
+    
+    <div class="party-row">
+      <div class="bar-container">
+       <div class="seat-bar" style="width: 5.5%; background-color: #ffff00;">
+       <div class="text-container">
+         <div class="candidate-name">Incorrect, Inside MoE</div>
+         <div class="party-name">Winner in the riding <b>in</b>correctly projected, but the result within the margin of error</div>
+       </div>
+       </div>
+      </div>
+      <div class="seat-vote-container">
+        <span class="seat-count"><span class="highlight">5.5%</span></span>
+        <span class="odds-count">(3)</span>
+    </div>
+    </div>
+
+    <div class="party-row">
+      <div class="bar-container">
+       <div class="seat-bar" style="width: 0%; background-color: #ff0000;">
+       <div class="text-container">
+         <div class="candidate-name">Incorrect</div>
+         <div class="party-name">Winner in the riding incorrectly projected, with the winner outside the projected margin of error</div>
+       </div>
+       </div>
+      </div>
+      <div class="seat-vote-container">
+        <span class="seat-count"><span class="highlight">0%</span></span>
+        <span class="odds-count">(0)</span>
+    </div>
+    </div>
+
+</div>
+
+<div class="province-box">
+ <h2 class="province-title">2024 Saskatchewan General Election</h2><br>
+    
+    <div class="party-row">
+      <div class="bar-container">
+       <div class="seat-bar" style="width: 93.4%; background-color: #009900;">
+       <div class="text-container">
+         <div class="candidate-name">Correct</div>
+         <div class="party-name">Winner in the riding correctly projected</div>
+       </div>
+       </div>
+      </div>
+      <div class="seat-vote-container">
+        <span class="seat-count"><span class="highlight">93.4%</span></span>
+        <span class="odds-count">(57)</span>
+      </div>
+    </div>
+    
+    <div class="party-row">
+      <div class="bar-container">
+       <div class="seat-bar" style="width: 0%; background-color: #ffff00;">
+       <div class="text-container">
+         <div class="candidate-name">Incorrect, Inside MoE</div>
+         <div class="party-name">Winner in the riding <b>in</b>correctly projected, but the result within the margin of error</div>
+       </div>
+       </div>
+      </div>
+      <div class="seat-vote-container">
+        <span class="seat-count"><span class="highlight">0%</span></span>
+        <span class="odds-count">(0)</span>
+    </div>
+    </div>
+
+    <div class="party-row">
+      <div class="bar-container">
+       <div class="seat-bar" style="width: 6.6%; background-color: #ff0000;">
+       <div class="text-container">
+         <div class="candidate-name">Incorrect</div>
+         <div class="party-name">Winner in the riding incorrectly projected, with the winner outside the projected margin of error</div>
+       </div>
+       </div>
+      </div>
+      <div class="seat-vote-container">
+        <span class="seat-count"><span class="highlight">6.6%</span></span>
+        <span class="odds-count">(4)</span>
+    </div>
+    </div>
+
+</div>
+
+<div class="province-box">
+ <h2 class="province-title">2024 New Brunswick General Election</h2><br>
+    
+    <div class="party-row">
+      <div class="bar-container">
+       <div class="seat-bar" style="width: 85.7%; background-color: #009900;">
+       <div class="text-container">
+         <div class="candidate-name">Correct</div>
+         <div class="party-name">Winner in the riding correctly projected</div>
+       </div>
+       </div>
+      </div>
+      <div class="seat-vote-container">
+        <span class="seat-count"><span class="highlight">85.7%</span></span>
+        <span class="odds-count">(42)</span>
+      </div>
+    </div>
+    
+    <div class="party-row">
+      <div class="bar-container">
+       <div class="seat-bar" style="width: 8.2%; background-color: #ffff00;">
+       <div class="text-container">
+         <div class="candidate-name">Incorrect, Inside MoE</div>
+         <div class="party-name">Winner in the riding <b>in</b>correctly projected, but the result within the margin of error</div>
+       </div>
+       </div>
+      </div>
+      <div class="seat-vote-container">
+        <span class="seat-count"><span class="highlight">8.2%</span></span>
+        <span class="odds-count">(4)</span>
+    </div>
+    </div>
+
+    <div class="party-row">
+      <div class="bar-container">
+       <div class="seat-bar" style="width: 6.1%; background-color: #ff0000;">
+       <div class="text-container">
+         <div class="candidate-name">Incorrect</div>
+         <div class="party-name">Winner in the riding incorrectly projected, with the winner outside the projected margin of error</div>
+       </div>
+       </div>
+      </div>
+      <div class="seat-vote-container">
+        <span class="seat-count"><span class="highlight">6.1%</span></span>
+        <span class="odds-count">(3)</span>
+    </div>
+    </div>
+
+</div>
+
+<div class="province-box">
+ <h2 class="province-title">2024 British Columbia General Election</h2><br>
+    
+    <div class="party-row">
+      <div class="bar-container">
+       <div class="seat-bar" style="width: 82.8%; background-color: #009900;">
+       <div class="text-container">
+         <div class="candidate-name">Correct</div>
+         <div class="party-name">Winner in the riding correctly projected</div>
+       </div>
+       </div>
+      </div>
+      <div class="seat-vote-container">
+        <span class="seat-count"><span class="highlight">82.8%</span></span>
+        <span class="odds-count">(77)</span>
+      </div>
+    </div>
+    
+    <div class="party-row">
+      <div class="bar-container">
+       <div class="seat-bar" style="width: 7.5%; background-color: #ffff00;">
+       <div class="text-container">
+         <div class="candidate-name">Incorrect, Inside MoE</div>
+         <div class="party-name">Winner in the riding <b>in</b>correctly projected, but the result within the margin of error</div>
+       </div>
+       </div>
+      </div>
+      <div class="seat-vote-container">
+        <span class="seat-count"><span class="highlight">7.5%</span></span>
+        <span class="odds-count">(7)</span>
+    </div>
+    </div>
+
+    <div class="party-row">
+      <div class="bar-container">
+       <div class="seat-bar" style="width: 9.7%; background-color: #ff0000;">
+       <div class="text-container">
+         <div class="candidate-name">Incorrect</div>
+         <div class="party-name">Winner in the riding incorrectly projected, with the winner outside the projected margin of error</div>
+       </div>
+       </div>
+      </div>
+      <div class="seat-vote-container">
+        <span class="seat-count"><span class="highlight">9.7%</span></span>
+        <span class="odds-count">(9)</span>
+    </div>
+    </div>
+
+</div>
+
+<div class="province-box">
+ <h2 class="province-title">2023 Manitoba General Election</h2><br>
+    
+    <div class="party-row">
+      <div class="bar-container">
+       <div class="seat-bar" style="width: 86.0%; background-color: #009900;">
+       <div class="text-container">
+         <div class="candidate-name">Correct</div>
+         <div class="party-name">Winner in the riding correctly projected</div>
+       </div>
+       </div>
+      </div>
+      <div class="seat-vote-container">
+        <span class="seat-count"><span class="highlight">86.0%</span></span>
+        <span class="odds-count">(49)</span>
+      </div>
+    </div>
+
+    <div class="party-row">
+      <div class="bar-container">
+       <div class="seat-bar" style="width: 14.0%; background-color: #ff0000;">
+       <div class="text-container">
+         <div class="candidate-name">Incorrect</div>
+         <div class="party-name">Winner in the riding incorrectly projected</div>
+       </div>
+       </div>
+      </div>
+      <div class="seat-vote-container">
+        <span class="seat-count"><span class="highlight">14.0%</span></span>
+        <span class="odds-count">(8)</span>
+    </div>
+    </div>
+
+</div>
+
+<div class="province-box">
+ <h2 class="province-title">2023 Alberta General Election</h2><br>
+    
+    <div class="party-row">
+      <div class="bar-container">
+       <div class="seat-bar" style="width: 90.8%; background-color: #009900;">
+       <div class="text-container">
+         <div class="candidate-name">Correct</div>
+         <div class="party-name">Winner in the riding correctly projected</div>
+       </div>
+       </div>
+      </div>
+      <div class="seat-vote-container">
+        <span class="seat-count"><span class="highlight">90.8%</span></span>
+        <span class="odds-count">(79)</span>
+      </div>
+    </div>
+
+    <div class="party-row">
+      <div class="bar-container">
+       <div class="seat-bar" style="width: 9.2%; background-color: #ff0000;">
+       <div class="text-container">
+         <div class="candidate-name">Incorrect</div>
+         <div class="party-name">Winner in the riding incorrectly projected</div>
+       </div>
+       </div>
+      </div>
+      <div class="seat-vote-container">
+        <span class="seat-count"><span class="highlight">9.2%</span></span>
+        <span class="odds-count">(8)</span>
+    </div>
+    </div>
+
+</div>
+
+<div class="province-box">
+ <h2 class="province-title">2023 Prince Edward Island General Election</h2><br>
+    
+    <div class="party-row">
+      <div class="bar-container">
+       <div class="seat-bar" style="width: 85.2%; background-color: #009900;">
+       <div class="text-container">
+         <div class="candidate-name">Correct</div>
+         <div class="party-name">Winner in the riding correctly projected</div>
+       </div>
+       </div>
+      </div>
+      <div class="seat-vote-container">
+        <span class="seat-count"><span class="highlight">85.2%</span></span>
+        <span class="odds-count">(23)</span>
+      </div>
+    </div>
+
+    <div class="party-row">
+      <div class="bar-container">
+       <div class="seat-bar" style="width: 14.8%; background-color: #ff0000;">
+       <div class="text-container">
+         <div class="candidate-name">Incorrect</div>
+         <div class="party-name">Winner in the riding incorrectly projected</div>
+       </div>
+       </div>
+      </div>
+      <div class="seat-vote-container">
+        <span class="seat-count"><span class="highlight">14.8%</span></span>
+        <span class="odds-count">(4)</span>
+    </div>
+    </div>
+
+</div>
+
+<div class="province-box">
+ <h2 class="province-title">2022 Quebec General Election</h2><br>
+    
+    <div class="party-row">
+      <div class="bar-container">
+       <div class="seat-bar" style="width: 94.4%; background-color: #009900;">
+       <div class="text-container">
+         <div class="candidate-name">Correct</div>
+         <div class="party-name">Winner in the riding correctly projected</div>
+       </div>
+       </div>
+      </div>
+      <div class="seat-vote-container">
+        <span class="seat-count"><span class="highlight">94.4%</span></span>
+        <span class="odds-count">(118)</span>
+      </div>
+    </div>
+
+    <div class="party-row">
+      <div class="bar-container">
+       <div class="seat-bar" style="width: 5.6%; background-color: #ff0000;">
+       <div class="text-container">
+         <div class="candidate-name">Incorrect</div>
+         <div class="party-name">Winner in the riding incorrectly projected</div>
+       </div>
+       </div>
+      </div>
+      <div class="seat-vote-container">
+        <span class="seat-count"><span class="highlight">5.6%</span></span>
+        <span class="odds-count">(7)</span>
+    </div>
+    </div>
+
+</div>
+
+<div class="province-box">
+ <h2 class="province-title">2022 Ontario General Election</h2><br>
+    
+    <div class="party-row">
+      <div class="bar-container">
+       <div class="seat-bar" style="width: 85.5%; background-color: #009900;">
+       <div class="text-container">
+         <div class="candidate-name">Correct</div>
+         <div class="party-name">Winner in the riding correctly projected</div>
+       </div>
+       </div>
+      </div>
+      <div class="seat-vote-container">
+        <span class="seat-count"><span class="highlight">85.5%</span></span>
+        <span class="odds-count">(106)</span>
+      </div>
+    </div>
+
+    <div class="party-row">
+      <div class="bar-container">
+       <div class="seat-bar" style="width: 14.5%; background-color: #ff0000;">
+       <div class="text-container">
+         <div class="candidate-name">Incorrect</div>
+         <div class="party-name">Winner in the riding incorrectly projected</div>
+       </div>
+       </div>
+      </div>
+      <div class="seat-vote-container">
+        <span class="seat-count"><span class="highlight">14.5%</span></span>
+        <span class="odds-count">(18)</span>
+    </div>
+    </div>
+
+</div>
+
+<div class="province-box">
+ <h2 class="province-title">2021 Canada General Election</h2><br>
+    
+    <div class="party-row">
+      <div class="bar-container">
+       <div class="seat-bar" style="width: 89.9%; background-color: #009900;">
+       <div class="text-container">
+         <div class="candidate-name">Correct</div>
+         <div class="party-name">Winner in the riding correctly projected</div>
+       </div>
+       </div>
+      </div>
+      <div class="seat-vote-container">
+        <span class="seat-count"><span class="highlight">89.9%</span></span>
+        <span class="odds-count">(304)</span>
+      </div>
+    </div>
+
+    <div class="party-row">
+      <div class="bar-container">
+       <div class="seat-bar" style="width: 10.1%; background-color: #ff0000;">
+       <div class="text-container">
+         <div class="candidate-name">Incorrect</div>
+         <div class="party-name">Winner in the riding incorrectly projected</div>
+       </div>
+       </div>
+      </div>
+      <div class="seat-vote-container">
+        <span class="seat-count"><span class="highlight">10.1%</span></span>
+        <span class="odds-count">(34)</span>
+    </div>
+    </div>
+
+</div>
+
+<br>
+
+<div class="province-box">
+ <h2 id="By-Elections" class="province-title">Totals (51 by-elections)</h2><br>
+    
+    <div class="party-row">
+      <div class="bar-container">
+       <div class="seat-bar" style="width: 72.5%; background-color: #009900;">
+       <div class="text-container">
+         <div class="candidate-name">Correct</div>
+         <div class="party-name">Winner in the riding correctly projected</div>
+       </div>
+       </div>
+      </div>
+      <div class="seat-vote-container">
+        <span class="seat-count"><span class="highlight">72.5%</span></span>
+        <span class="odds-count">(37)</span>
+      </div>
+    </div>
+
+    <div class="party-row">
+      <div class="bar-container">
+       <div class="seat-bar" style="width: 27.5%; background-color: #ff0000;">
+       <div class="text-container">
+         <div class="candidate-name">Incorrect</div>
+         <div class="party-name">Winner in the riding incorrectly projected</div>
+       </div>
+       </div>
+      </div>
+      <div class="seat-vote-container">
+        <span class="seat-count"><span class="highlight">27.5%</span></span>
+        <span class="odds-count">(14)</span>
+    </div>
+    </div>
+
+<div class="flourish-embed flourish-chart" data-src="visualisation/22204718"><script src="https://public.flourish.studio/resources/embed.js"></script><noscript><img src="https://public.flourish.studio/visualisation/22204718/thumbnail" width="100%" alt="chart visualization" /></noscript></div>
+</div>
+
+<div class="province-box">
+    <h2 id="Comparison" class="province-title">Record against 338canada and Poliwave</h2>
+        <table>
+         <tr>
+          <th>Election</th>
+          <th>CDNprojections</th>
+          <th>338canada</th>
+          <th>Poliwave</th>
+         </tr>
+         <tr>
+          <th>Totals</th>
+          <td bgcolor="#004c00">89%</td>
+          <td bgcolor="#004c00">89%</td>
+          <td>Unpublished</td>
+         </tr>
+         <tr>
+          <th>QC '26</th>
+          <td bgcolor="#009900">92%</td>
+          <td bgcolor="#004c00">93%</td>
+          <td bgcolor="#00ff00">91%</td>
+         </tr>
+         <tr>
+          <th>YK '25</th>
+          <td bgcolor="#004c00">81%</td>
+          <td></td>
+          <td></td>
+         </tr>
+         <tr>
+          <th>NL '25</th>
+          <td bgcolor="#ffffcc">83%</td>
+          <td></td>
+          <td bgcolor="#ffff00">75%</td>
+         </tr>
+         <tr>
+          <th>Canada '25</th>
+          <td bgcolor="#004c00">88%</td>
+          <td bgcolor="#009900">87%</td>
+          <td bgcolor="#00ff00">86%</td>
+         </tr>
+         <tr>
+          <th>Ontario '25</th>
+          <td bgcolor="#004c00">86%</td>
+          <td bgcolor="#00ff00">83%</td>
+          <td bgcolor="#009900">85%</td>
+         </tr>
+         <tr>
+          <th>Nova Scotia '24</th>
+          <td bgcolor="#009900">95%</td>
+          <td bgcolor="#004c00">98%</td>
+          <td bgcolor="#004c00">98%</td>
+         </tr>
+         <tr>
+          <th>Saskatchewan '24</th>
+          <td bgcolor="#ffffcc">93%</td>
+          <td bgcolor="#009900">92%</td>
+          <td bgcolor="#ffff00">92%</td>
+         </tr>
+         <tr>
+          <th>New Brunswick '24</th>
+          <td bgcolor="#009900">86%</td>
+          <td bgcolor="#00ff00">84%</td>
+          <td bgcolor="#004c00">90%</td>
+         </tr>
+         <tr>
+          <th>British Columbia '24</th>
+          <td bgcolor="#00ff00">83%</td>
+          <td bgcolor="#009900">84%</td>
+          <td bgcolor="#ffffcc">86%</td>
+         </tr>
+         <tr>
+          <th>Manitoba '23</th>
+          <td bgcolor="#009900">86%</td>
+          <td bgcolor="#004c00">91%</td>
+         </tr>
+         <tr>
+          <th>Alberta '23</th>
+          <td bgcolor="#009900">91%</td>
+          <td bgcolor="#004c00">94%</td>
+         </tr>
+         <tr>
+          <th>PEI '23</th>
+          <td bgcolor="#004c00">85%</td>
+         </tr>
+         <tr>
+          <th>Quebec '22</th>
+          <td bgcolor="#004c00">94%</td>
+          <td bgcolor="#004c00">94%</td>
+         </tr>
+         <tr>
+          <th>Ontario '22</th>
+          <td bgcolor="#009900">86%</td>
+          <td bgcolor="#004c00">87%</td>
+         </tr>
+         <tr>
+          <th>Canada '21</th>
+          <td bgcolor="#009900">90%</td>
+          <td bgcolor="#004c00">92%</td>
+         </tr>
+
+        </table>
+
+        <table>
+            <tr>
+                <th bgcolor="#004c00">Most accurate, correct winner</th>
+                <th bgcolor="#009900">2nd most accurate, correct winner</th>
+                <th bgcolor="#00ff00">Least accurate, correct winner</th>
+            </tr>
+            <tr>
+                <td bgcolor="#ffffcc">Most accurate, incorrect winner</td>
+                <td bgcolor="#ffff00">2nd most accurate, incorrect winner</td>
+                <td bgcolor="#999900">Least accurate, incorrect winner</td>
+            </tr>
+        </table>
 </body>
+</html>
