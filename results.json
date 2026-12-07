@@ -3,270 +3,270 @@
     {
       "name": "Brantford-Brant South",
       "pollsReporting": {
-        "reported": 258,
-        "total": 258,
-        "percent": 100
+        "reported": 0,
+        "total": 0,
+        "percent": 0
       },
       "turnout": {
-        "votes": 33137,
+        "votes": 0,
         "electors": 104008,
-        "percent": 31.9
+        "percent": 0
       },
       "parties": [
         {
-          "candidate": "Joy O'Donnell",
+          "candidate": "Liberal Candidate",
           "party": "Liberal",
           "votes": 0,
-          "percent": 0
+          "percent": null
         },
         {
-          "candidate": "Kevin Davis",
+          "candidate": "Conservative Candidate",
           "party": "Conservative",
           "votes": 0,
-          "percent": 0
+          "percent": null
         },
         {
-          "candidate": "Brad Ward",
+          "candidate": "NDP Candidate",
           "party": "NDP",
           "votes": 0,
-          "percent": 0
+          "percent": null
         },
         {
-          "candidate": "Kathryn Kissinger",
+          "candidate": "Green Candidate",
           "party": "Green",
           "votes": 0,
-          "percent": 0
+          "percent": null
         },
         {
           "candidate": "All Others",
           "party": "Other",
-          "votes": 33137,
-          "percent": 100
+          "votes": 0,
+          "percent": null
         }
       ]
     },
     {
       "name": "Laurier-Sainte-Marie",
       "pollsReporting": {
-        "reported": 258,
-        "total": 258,
-        "percent": 100
+        "reported": 0,
+        "total": 0,
+        "percent": 0
       },
       "turnout": {
-        "votes": 33137,
-        "electors": 104008,
-        "percent": 31.9
+        "votes": 0,
+        "electors": 84547,
+        "percent": 0
       },
       "parties": [
         {
-          "candidate": "Joy O'Donnell",
+          "candidate": "Liberal Candidate",
           "party": "Liberal",
           "votes": 0,
-          "percent": 0
+          "percent": null
         },
         {
-          "candidate": "Kevin Davis",
+          "candidate": "Conservative Candidate",
           "party": "Conservative",
           "votes": 0,
-          "percent": 0
+          "percent": null
         },
         {
-          "candidate": "Brad Ward",
+          "candidate": "NDP Candidate",
           "party": "NDP",
           "votes": 0,
-          "percent": 0
+          "percent": null
         },
         {
-          "candidate": "Kathryn Kissinger",
+          "candidate": "Green Candidate",
           "party": "Green",
           "votes": 0,
-          "percent": 0
+          "percent": null
         },
         {
           "candidate": "All Others",
           "party": "Other",
-          "votes": 33137,
-          "percent": 100
+          "votes": 0,
+          "percent": null
         }
       ]
     },
     {
       "name": "Rosemont-La Petite-Patrie",
       "pollsReporting": {
-        "reported": 258,
-        "total": 258,
-        "percent": 100
+        "reported": 0,
+        "total": 0,
+        "percent": 0
       },
       "turnout": {
-        "votes": 33137,
-        "electors": 104008,
-        "percent": 31.9
+        "votes": 0,
+        "electors": 83577,
+        "percent": 0
       },
       "parties": [
         {
-          "candidate": "Joy O'Donnell",
+          "candidate": "Liberal Candidate",
           "party": "Liberal",
           "votes": 0,
-          "percent": 0
+          "percent": null
         },
         {
-          "candidate": "Kevin Davis",
+          "candidate": "Conservative Candidate",
           "party": "Conservative",
           "votes": 0,
-          "percent": 0
+          "percent": null
         },
         {
-          "candidate": "Brad Ward",
+          "candidate": "NDP Candidate",
           "party": "NDP",
           "votes": 0,
-          "percent": 0
+          "percent": null
         },
         {
-          "candidate": "Kathryn Kissinger",
+          "candidate": "Green Candidate",
           "party": "Green",
           "votes": 0,
-          "percent": 0
+          "percent": null
         },
         {
           "candidate": "All Others",
           "party": "Other",
-          "votes": 33137,
-          "percent": 100
+          "votes": 0,
+          "percent": null
         }
       ]
     },
     {
       "name": "Saint-Hyacinthe-Bagot-Acton",
       "pollsReporting": {
-        "reported": 258,
-        "total": 258,
-        "percent": 100
+        "reported": 0,
+        "total": 0,
+        "percent": 0
       },
       "turnout": {
-        "votes": 33137,
-        "electors": 104008,
-        "percent": 31.9
+        "votes": 0,
+        "electors": 85178,
+        "percent": 0
       },
       "parties": [
         {
-          "candidate": "Joy O'Donnell",
+          "candidate": "Liberal Candidate",
           "party": "Liberal",
           "votes": 0,
-          "percent": 0
+          "percent": null
         },
         {
-          "candidate": "Kevin Davis",
+          "candidate": "Conservative Candidate",
           "party": "Conservative",
           "votes": 0,
-          "percent": 0
+          "percent": null
         },
         {
-          "candidate": "Brad Ward",
+          "candidate": "NDP Candidate",
           "party": "NDP",
           "votes": 0,
-          "percent": 0
+          "percent": null
         },
         {
-          "candidate": "Kathryn Kissinger",
+          "candidate": "Green Candidate",
           "party": "Green",
           "votes": 0,
-          "percent": 0
+          "percent": null
         },
         {
           "candidate": "All Others",
           "party": "Other",
-          "votes": 33137,
-          "percent": 100
+          "votes": 0,
+          "percent": null
         }
       ]
     },
     {
       "name": "Scarborough North",
       "pollsReporting": {
-        "reported": 258,
-        "total": 258,
-        "percent": 100
+        "reported": 0,
+        "total": 0,
+        "percent": 0
       },
       "turnout": {
-        "votes": 33137,
-        "electors": 104008,
-        "percent": 31.9
+        "votes": 0,
+        "electors": 77722,
+        "percent": 0
       },
       "parties": [
         {
-          "candidate": "Joy O'Donnell",
+          "candidate": "Liberal Candidate",
           "party": "Liberal",
           "votes": 0,
-          "percent": 0
+          "percent": null
         },
         {
-          "candidate": "Kevin Davis",
+          "candidate": "Conservative Candidate",
           "party": "Conservative",
           "votes": 0,
-          "percent": 0
+          "percent": null
         },
         {
-          "candidate": "Brad Ward",
+          "candidate": "NDP Candidate",
           "party": "NDP",
           "votes": 0,
-          "percent": 0
+          "percent": null
         },
         {
-          "candidate": "Kathryn Kissinger",
+          "candidate": "Green Candidate",
           "party": "Green",
           "votes": 0,
-          "percent": 0
+          "percent": null
         },
         {
           "candidate": "All Others",
           "party": "Other",
-          "votes": 33137,
-          "percent": 100
+          "votes": 0,
+          "percent": null
         }
       ]
     },
     {
       "name": "Yorkton-Melville",
       "pollsReporting": {
-        "reported": 258,
-        "total": 258,
-        "percent": 100
+        "reported": 0,
+        "total": 0,
+        "percent": 0
       },
       "turnout": {
-        "votes": 33137,
-        "electors": 104008,
-        "percent": 31.9
+        "votes": 0,
+        "electors": 55015,
+        "percent": 0
       },
       "parties": [
         {
-          "candidate": "Joy O'Donnell",
+          "candidate": "Liberal Candidate",
           "party": "Liberal",
           "votes": 0,
-          "percent": 0
+          "percent": null
         },
         {
-          "candidate": "Kevin Davis",
+          "candidate": "Conservative Candidate",
           "party": "Conservative",
           "votes": 0,
-          "percent": 0
+          "percent": null
         },
         {
-          "candidate": "Brad Ward",
+          "candidate": "NDP Candidate",
           "party": "NDP",
           "votes": 0,
-          "percent": 0
+          "percent": null
         },
         {
-          "candidate": "Kathryn Kissinger",
+          "candidate": "Green Candidate",
           "party": "Green",
           "votes": 0,
-          "percent": 0
+          "percent": null
         },
         {
           "candidate": "All Others",
           "party": "Other",
-          "votes": 33137,
-          "percent": 100
+          "votes": 0,
+          "percent": null
         }
       ]
     }
