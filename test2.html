@@ -918,21 +918,18 @@
 </div>
 -------------------------------------------------------------------------------------------------------------------------------------------------------------
 <div class="results">
-  <h2 class="title">CDNProjections Brantford-Brant South By-Election Model</h2>
+  <h2 class="title">Brantford-Brant South By-Election Results</h2>
 
   <div class="party-row">
     <img src="https://upload.wikimedia.org/wikipedia/en/8/89/Liberal_Party_of_Canada_Logo_2014.svg" class="party-logo">
     <div class="info">
       <div class="topline">
         <span class="party-name">Joy O'Donnell</span>
-        <span class="highlight">41.27%</span>
-        <span class="vote" id="lib-vote">(0%)</span>
+        <span class="highlight" id="lib-percent">0%</span>
+        <span class="vote" id="lib-votes">(0)</span>
       </div>
       <div class="bar">
-<div class="bar-fill"
-     id="lib-bar"
-     style="background-color:#ac151a;">
-</div>
+        <div class="bar-fill" id="lib-bar" style="background-color:#d71a20;"></div>
       </div>
     </div>
   </div>
@@ -942,11 +939,11 @@
     <div class="info">
       <div class="topline">
         <span class="party-name">Kevin Davis</span>
-        <span class="highlight">40.33%</span>
-        <span class="vote">(44.7%)</span>
+        <span class="highlight" id="con-percent">0%</span>
+        <span class="vote" id="con-votes">(0)</span>
       </div>
       <div class="bar">
-        <div class="bar-fill" style="width: 40.33%; background-color:#0f2643;"></div>
+        <div class="bar-fill" id="con-bar" style="background-color:#d71a20;"></div>
       </div>
     </div>
   </div>
@@ -956,11 +953,11 @@
     <div class="info">
       <div class="topline">
         <span class="party-name">All Others</span>
-        <span class="highlight">8.78%</span>
-        <span class="vote">(<0.1%)</span>
+        <span class="highlight" id="oth-percent">0%</span>
+        <span class="vote" id="oth-votes">(0)</span>
       </div>
       <div class="bar">
-        <div class="bar-fill" style="width: 8.78%; background-color:#666666;"></div>
+        <div class="bar-fill" id="oth-bar" style="background-color:#d71a20;"></div>
       </div>
     </div>
   </div>
@@ -970,11 +967,11 @@
     <div class="info">
       <div class="topline">
         <span class="party-name">Brad Ward</span>
-        <span class="highlight">8.54%</span>
-        <span class="vote">(<0.1%)</span>
+        <span class="highlight" id="ndp-percent">0%</span>
+        <span class="vote" id="ndp-votes">(0)</span>
       </div>
       <div class="bar">
-        <div class="bar-fill" style="width: 8.54%; background-color:#c4681a;"></div>
+        <div class="bar-fill" id="ndp-bar" style="background-color:#d71a20;"></div>
       </div>
     </div>
   </div>
@@ -984,11 +981,11 @@
     <div class="info">
       <div class="topline">
         <span class="party-name">Kathryn Kissinger</span>
-        <span class="highlight">1.08%</span>
-        <span class="vote">(<0.1%)</span>
+        <span class="highlight" id="grn-percent">0%</span>
+        <span class="vote" id="grn-votes">(0)</span>
       </div>
       <div class="bar">
-        <div class="bar-fill" style="width: 1.08%; background-color:#307c2a;"></div>
+        <div class="bar-fill" id="grn-bar" style="background-color:#d71a20;"></div>
       </div>
     </div>
   </div>
@@ -1026,11 +1023,59 @@ fetch('results.json')
   .then(response => response.json())
   .then(data => {
 
-      document.getElementById('lib-vote').textContent =
-          `(${data.Liberal}%)`;
+    document.getElementById('lib-percent').textContent =
+      data.Liberal.percent + '%';
 
-      document.getElementById('lib-bar').style.width =
-          `${data.Liberal}%`;
+    document.getElementById('lib-votes').textContent =
+      '(' + data.Liberal.votes.toLocaleString() + ')';
+
+    document.getElementById('lib-bar').style.width =
+      data.Liberal.percent + '%';
+
+    document.getElementById('con-percent').textContent =
+      data.Conservative.percent + '%';
+
+    document.getElementById('con-votes').textContent =
+      '(' + data.Conservative.votes.toLocaleString() + ')';
+
+    document.getElementById('con-bar').style.width =
+      data.Conservative.percent + '%';
+
+    document.getElementById('bqc-percent').textContent =
+      data.Bloc.percent + '%';
+
+    document.getElementById('bqc-votes').textContent =
+      '(' + data.Bloc.votes.toLocaleString() + ')';
+
+    document.getElementById('bqc-bar').style.width =
+      data.Bloc.percent + '%';
+
+    document.getElementById('ndp-percent').textContent =
+      data.NDP.percent + '%';
+
+    document.getElementById('ndp-votes').textContent =
+      '(' + data.NDP.votes.toLocaleString() + ')';
+
+    document.getElementById('ndp-bar').style.width =
+      data.NDP.percent + '%';
+
+    document.getElementById('grn-percent').textContent =
+      data.Green.percent + '%';
+
+    document.getElementById('grn-votes').textContent =
+      '(' + data.Green.votes.toLocaleString() + ')';
+
+    document.getElementById('grn-bar').style.width =
+      data.Green.percent + '%';
+
+    document.getElementById('oth-percent').textContent =
+      data.Other.percent + '%';
+
+    document.getElementById('oth-votes').textContent =
+      '(' + data.Other.votes.toLocaleString() + ')';
+
+    document.getElementById('oth-bar').style.width =
+      data.Other.percent + '%';
 
   });
 </script>
