@@ -1019,56 +1019,50 @@
 </div>
 
 <script>
-fetch('results.json')
-  .then(response => response.json())
-  .then(data => {
+function updateResults() {
+  fetch('results.json?t=' + Date.now())
+    .then(response => response.json())
+    .then(data => {
 
-    document.getElementById('lib-percent').textContent =
-      data.Liberal.percent + '%';
+      document.getElementById('lib-percent').textContent =
+        data.Liberal.percent + '%';
+      document.getElementById('lib-votes').textContent =
+        '(' + data.Liberal.votes.toLocaleString() + ')';
+      document.getElementById('lib-bar').style.width =
+        data.Liberal.percent + '%';
 
-    document.getElementById('lib-votes').textContent =
-      '(' + data.Liberal.votes.toLocaleString() + ')';
+      document.getElementById('con-percent').textContent =
+        data.Conservative.percent + '%';
+      document.getElementById('con-votes').textContent =
+        '(' + data.Conservative.votes.toLocaleString() + ')';
+      document.getElementById('con-bar').style.width =
+        data.Conservative.percent + '%';
 
-    document.getElementById('lib-bar').style.width =
-      data.Liberal.percent + '%';
+      document.getElementById('ndp-percent').textContent =
+        data.NDP.percent + '%';
+      document.getElementById('ndp-votes').textContent =
+        '(' + data.NDP.votes.toLocaleString() + ')';
+      document.getElementById('ndp-bar').style.width =
+        data.NDP.percent + '%';
 
-    document.getElementById('con-percent').textContent =
-      data.Conservative.percent + '%';
+      document.getElementById('grn-percent').textContent =
+        data.Green.percent + '%';
+      document.getElementById('grn-votes').textContent =
+        '(' + data.Green.votes.toLocaleString() + ')';
+      document.getElementById('grn-bar').style.width =
+        data.Green.percent + '%';
 
-    document.getElementById('con-votes').textContent =
-      '(' + data.Conservative.votes.toLocaleString() + ')';
+      document.getElementById('oth-percent').textContent =
+        data.Other.percent + '%';
+      document.getElementById('oth-votes').textContent =
+        '(' + data.Other.votes.toLocaleString() + ')';
+      document.getElementById('oth-bar').style.width =
+        data.Other.percent + '%';
+    });
+}
 
-    document.getElementById('con-bar').style.width =
-      data.Conservative.percent + '%';
-
-    document.getElementById('ndp-percent').textContent =
-      data.NDP.percent + '%';
-
-    document.getElementById('ndp-votes').textContent =
-      '(' + data.NDP.votes.toLocaleString() + ')';
-
-    document.getElementById('ndp-bar').style.width =
-      data.NDP.percent + '%';
-
-    document.getElementById('grn-percent').textContent =
-      data.Green.percent + '%';
-
-    document.getElementById('grn-votes').textContent =
-      '(' + data.Green.votes.toLocaleString() + ')';
-
-    document.getElementById('grn-bar').style.width =
-      data.Green.percent + '%';
-
-    document.getElementById('oth-percent').textContent =
-      data.Other.percent + '%';
-
-    document.getElementById('oth-votes').textContent =
-      '(' + data.Other.votes.toLocaleString() + ')';
-
-    document.getElementById('oth-bar').style.width =
-      data.Other.percent + '%';
-
-  });
+updateResults();
+setInterval(updateResults, 30000);
 </script>
 
 </body>
