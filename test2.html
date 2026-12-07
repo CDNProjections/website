@@ -237,10 +237,33 @@
   padding: 20px 30px;
 }
 
-.projection-grid {
+.by-election-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.riding-pair {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 40px;
+  align-items: start;
+}
+
+.riding-pair .results {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  box-sizing: border-box;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+@media (max-width: 768px) {
+  .riding-pair {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    margin: 0 10px;
+  }
 }
 
 .results {
@@ -668,22 +691,8 @@
   }
 }
 
-.live-results-stack {
-  display: flex;
-  flex-direction: column;
-  gap: 24px;
-}
-
-.live-results-stack .results {
-  width: 100%;
-  max-width: none;
-  margin: 0;
-  box-sizing: border-box;
-}
-
 </style>
 </head>
-</html>
 
 <body>
 <header class="main-header">
@@ -849,9 +858,9 @@
 </header>
 
 <div class="page-wrapper">
+<div id="by-election-rows" class="by-election-rows">
 
-<div class="projection-grid">
-
+<div class="riding-pair" data-riding="Brantford-Brant South">
 <div class="results">
   <h2 class="title">CDNProjections Brantford-Brant South By-Election Model</h2>
 
@@ -928,11 +937,178 @@
   <p class="updated"><b>Percent of the Vote</b> (Chance of Winning)</p>
   <p class="updated">Last Updated: December 6, 2026</p>
 </div>
+</div>
 
-<div id="live-results-by-elections" class="live-results-stack"></div>
+<div class="riding-pair" data-riding="Laurier-Sainte-Marie">
+<div class="results">
+  <h2 class="title">CDNProjections Laurier-Sainte-Marie By-Election Model</h2>
 
+  <div class="party-row">
+    <img src="https://upload.wikimedia.org/wikipedia/en/8/89/Liberal_Party_of_Canada_Logo_2014.svg" class="party-logo">
+    <div class="info">
+      <div class="topline">
+        <span class="party-name">Guy Cormier</span>
+        <span class="highlight">44.61%</span>
+        <span class="vote">(85.9%)</span>
+      </div>
+      <div class="bar">
+        <div class="bar-fill" style="width: 44.61%; background-color:#ac151a;"></div>
+      </div>
+    </div>
+  </div>
 
+  <div class="party-row">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/4/43/Orange_NDP_logo_English.svg" class="party-logo">
+    <div class="info">
+      <div class="topline">
+        <span class="party-name">Nimâ Machouf</span>
+        <span class="highlight">33.80%</span>
+        <span class="vote">(14.1%)</span>
+      </div>
+      <div class="bar">
+        <div class="bar-fill" style="width: 33.80%; background-color:#c4681a;"></div>
+      </div>
+    </div>
+  </div>
 
+  <div class="party-row">
+    <img src="https://www.blocquebecois.org/wp-content/themes/bloc2021/images/logo-square.svg?ver=1712854112571" class="party-logo">
+    <div class="info">
+      <div class="topline">
+        <span class="party-name">Zumretay Arkin</span>
+        <span class="highlight">13.47%</span>
+        <span class="vote">(<0.1%)</span>
+      </div>
+      <div class="bar">
+        <div class="bar-fill" style="width: 13.47%; background-color:#00a8e7;"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="party-row">
+    <img src="https://cpcassets.conservative.ca/social-icons/conservative-logo-Dark_Blue.svg" class="party-logo">
+    <div class="info">
+      <div class="topline">
+        <span class="party-name">Mathieu Fournier</span>
+        <span class="highlight">5.85%</span>
+        <span class="vote">(<0.1%)</span>
+      </div>
+      <div class="bar">
+        <div class="bar-fill" style="width: 5.85%; background-color:#0f2643;"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="party-row">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/5/5c/Others.svg" class="party-logo">
+    <div class="info">
+      <div class="topline">
+        <span class="party-name">All Others</span>
+        <span class="highlight">2.28%</span>
+        <span class="vote">(<0.1%)</span>
+      </div>
+      <div class="bar">
+        <div class="bar-fill" style="width: 2.28%; background-color:#666666;"></div>
+      </div>
+    </div>
+  </div>
+
+  <p class="updated"><b>Percent of the Vote</b> (Chance of Winning)</p>
+  <p class="updated">Last Updated: December 6, 2026</p>
+</div>
+</div>
+
+<div class="riding-pair" data-riding="Rosemont-La Petite-Patrie">
+<div class="results">
+  <h2 class="title">CDNProjections Rosemont-La Petite-Patrie By-Election Model</h2>
+
+  <div class="party-row">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/4/43/Orange_NDP_logo_English.svg" class="party-logo">
+    <div class="info">
+      <div class="topline">
+        <span class="party-name">Pierre Céré</span>
+        <span class="highlight">36.30%</span>
+        <span class="vote">(55.9%)</span>
+      </div>
+      <div class="bar">
+        <div class="bar-fill" style="width: 36.30%; background-color:#c4681a;"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="party-row">
+    <img src="https://upload.wikimedia.org/wikipedia/en/8/89/Liberal_Party_of_Canada_Logo_2014.svg" class="party-logo">
+    <div class="info">
+      <div class="topline">
+        <span class="party-name">Jean-Sébastien Vallée</span>
+        <span class="highlight">32.47%</span>
+        <span class="vote">(44.1%)</span>
+      </div>
+      <div class="bar">
+        <div class="bar-fill" style="width: 32.47%; background-color:#ac151a;"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="party-row">
+    <img src="https://www.blocquebecois.org/wp-content/themes/bloc2021/images/logo-square.svg?ver=1712854112571" class="party-logo">
+    <div class="info">
+      <div class="topline">
+        <span class="party-name">Alexandre Curzi</span>
+        <span class="highlight">20.23%</span>
+        <span class="vote">(<0.1%)</span>
+      </div>
+      <div class="bar">
+        <div class="bar-fill" style="width: 20.23%; background-color:#00a8e7;"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="party-row">
+    <img src="https://cpcassets.conservative.ca/social-icons/conservative-logo-Dark_Blue.svg" class="party-logo">
+    <div class="info">
+      <div class="topline">
+        <span class="party-name">Osmar Llanos Martinez</span>
+        <span class="highlight">8.09%</span>
+        <span class="vote">(<0.1%)</span>
+      </div>
+      <div class="bar">
+        <div class="bar-fill" style="width: 8.09%; background-color:#0f2643;"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="party-row">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/c/c4/Logo_2025_Green_Party_of_Canada.svg" class="party-logo">
+    <div class="info">
+      <div class="topline">
+        <span class="party-name">Yahia Ghzala</span>
+        <span class="highlight">1.99%</span>
+        <span class="vote">(<0.1%)</span>
+      </div>
+      <div class="bar">
+        <div class="bar-fill" style="width: 1.99%; background-color:#307c2a;"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="party-row">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/5/5c/Others.svg" class="party-logo">
+    <div class="info">
+      <div class="topline">
+        <span class="party-name">All Others</span>
+        <span class="highlight">0.94%</span>
+        <span class="vote">(<0.1%)</span>
+      </div>
+      <div class="bar">
+        <div class="bar-fill" style="width: 0.94%; background-color:#666666;"></div>
+      </div>
+    </div>
+  </div>
+
+  <p class="updated"><b>Percent of the Vote</b> (Chance of Winning)</p>
+  <p class="updated">Last Updated: December 6, 2026</p>
+</div>
 </div>
 
 <script>
