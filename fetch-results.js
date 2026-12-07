@@ -3,12 +3,68 @@ const fs = require('fs');
 const https = require('https');
 
 const ridings = [
-  { id: '2393', name: 'Brantford-Brant South' },
-  { id: '2336', name: 'Laurier-Sainte-Marie' },
-  { id: '2365', name: 'Rosemont-La Petite-Patrie' },
-  { id: '2366', name: 'Saint-Hyacinthe-Bagot-Acton' },
-  { id: '2474', name: 'Scarborough North' },
-  { id: '2528', name: 'Yorkton-Melville' }
+  {
+    id: '2393',
+    name: 'Brantford-Brant South',
+    parties: [
+      { key: 'Liberal', label: 'Liberal', ecName: 'Liberal', candidate: "Joy O'Donnell" },
+      { key: 'Conservative', label: 'Conservative', ecName: 'Conservative', candidate: 'Kevin Davis' },
+      { key: 'NDP', label: 'NDP', ecName: 'NDP-New Democratic Party', candidate: 'Brad Ward' },
+      { key: 'Green', label: 'Green', ecName: 'Green Party', candidate: 'Kathryn Kissinger' }
+    ]
+  },
+  {
+    id: '2336',
+    name: 'Laurier-Sainte-Marie',
+    parties: [
+      { key: 'Liberal', label: 'Liberal', ecName: 'Liberal', candidate: 'Guy Cormier' },
+      { key: 'Bloc', label: 'Bloc', ecName: 'Bloc Québécois', candidate: 'Zumretay Arkin' },
+      { key: 'Conservative', label: 'Conservative', ecName: 'Conservative', candidate: 'Mathieu Fournier' },
+      { key: 'NDP', label: 'NDP', ecName: 'NDP-New Democratic Party', candidate: 'Nimâ Machouf' }
+    ]
+  },
+  {
+    id: '2365',
+    name: 'Rosemont-La Petite-Patrie',
+    parties: [
+      { key: 'Liberal', label: 'Liberal', ecName: 'Liberal', candidate: 'Jean-Sébastien Vallée' },
+      { key: 'Bloc', label: 'Bloc', ecName: 'Bloc Québécois', candidate: '' },
+      { key: 'Conservative', label: 'Conservative', ecName: 'Conservative', candidate: '' },
+      { key: 'NDP', label: 'NDP', ecName: 'NDP-New Democratic Party', candidate: '' },
+      { key: 'Green', label: 'Green', ecName: 'Green Party', candidate: '' }
+    ]
+  },
+  {
+    id: '2366',
+    name: 'Saint-Hyacinthe-Bagot-Acton',
+    parties: [
+      { key: 'Bloc', label: 'Bloc', ecName: 'Bloc Québécois', candidate: 'Caroline Émond' },
+      { key: 'Liberal', label: 'Liberal', ecName: 'Liberal', candidate: 'Chantal Soucy' },
+      { key: 'Conservative', label: 'Conservative', ecName: 'Conservative', candidate: 'Luc Brodeur-Jourdain' },
+      { key: 'NDP', label: 'NDP', ecName: 'NDP-New Democratic Party', candidate: 'Mathieu Boisvert' },
+      { key: 'Green', label: 'Green', ecName: 'Green Party', candidate: 'Martin Grenier' }
+    ]
+  },
+  {
+    id: '2474',
+    name: 'Scarborough North',
+    parties: [
+      { key: 'Liberal', label: 'Liberal', ecName: 'Liberal', candidate: '' },
+      { key: 'Conservative', label: 'Conservative', ecName: 'Conservative', candidate: '' },
+      { key: 'NDP', label: 'NDP', ecName: 'NDP-New Democratic Party', candidate: '' },
+      { key: 'Green', label: 'Green', ecName: 'Green Party', candidate: 'Victoria Jewt' }
+    ]
+  },
+  {
+    id: '2528',
+    name: 'Yorkton-Melville',
+    parties: [
+      { key: 'Conservative', label: 'Conservative', ecName: 'Conservative', candidate: '' },
+      { key: 'Liberal', label: 'Liberal', ecName: 'Liberal', candidate: '' },
+      { key: 'NDP', label: 'NDP', ecName: 'NDP-New Democratic Party', candidate: 'Tammy Bobyk-Jacquemart' },
+      { key: 'Green', label: 'Green', ecName: 'Green Party', candidate: 'Valerie Brooks' }
+    ]
+  }
 ];
 
 function downloadPage(url) {
@@ -117,74 +173,46 @@ const results = {
 };
 
 for (const riding of ridings) {
-
-const html = await downloadPage(
-  `https://enr.elections.ca/ElectoralDistricts.aspx?ed=${riding.id}&lang=e`
-);
+  const html = await downloadPage(
+    `https://enr.elections.ca/ElectoralDistricts.aspx?ed=${riding.id}&lang=e`
+  );
 
   const polls = extractPollsReporting(html);
   const turnout = extractTurnout(html);
-  const totalValidVotes = extractVotes(html);
-  const liberalVotes = extractVotes(html, 'Liberal');
-  const conservativeVotes = extractVotes(html, 'Conservative');
-  const ndpVotes = extractVotes(html, 'NDP-New Democratic Party');
-  const greenVotes = extractVotes(html, 'Green Party');
+  const totalValidVotes = extractTotalValidVotes(html);
+  const divisor = totalValidVotes || 1;
 
-  const otherVotes =
-    totalValidVotes -
-    liberalVotes -
-    conservativeVotes -
-    ndpVotes -
-    greenVotes;
-
-  const totalVotes = totalValidVotes;
-
-  console.log(riding.name);
-  console.log("LIB", liberalVotes);
-  console.log("CON", conservativeVotes);
-  console.log("NDP", ndpVotes);
-  console.log("GRN", greenVotes);
-  
-  results.ridings.push({
-    name: riding.name,
-
-  pollsReporting: polls,
-  turnout: turnout,
-
-    parties: [
-      {
-        candidate: "Liberal Candidate",
-        party: "Liberal",
-        votes: liberalVotes,
-        percent: +(liberalVotes / totalVotes * 100).toFixed(1)
-      },
-      {
-        candidate: "Conservative Candidate",
-        party: "Conservative",
-        votes: conservativeVotes,
-        percent: +(conservativeVotes / totalVotes * 100).toFixed(1)
-      },
-      {
-        candidate: "NDP Candidate",
-        party: "NDP",
-        votes: ndpVotes,
-        percent: +(ndpVotes / totalVotes * 100).toFixed(1)
-      },
-      {
-        candidate: "Green Candidate",
-        party: "Green",
-        votes: greenVotes,
-        percent: +(greenVotes / totalVotes * 100).toFixed(1)
-      },
-      {
-        candidate: "All Others",
-        party: "Other",
-        votes: otherVotes,
-        percent: +(otherVotes / totalValidVotes * 100).toFixed(1)
-      }
-    ]
+  const partyResults = riding.parties.map(p => {
+    const votes = extractVotes(html, p.ecName);
+    return {
+      candidate: p.candidate || p.label,
+      party: p.key,
+      votes,
+      percent: totalValidVotes ? +(votes / divisor * 100).toFixed(1) : 0
+    };
   });
 
+  const trackedVotesSum = partyResults.reduce((sum, p) => sum + p.votes, 0);
+  const otherVotes = Math.max(0, totalValidVotes - trackedVotesSum);
+
+  partyResults.push({
+    candidate: 'All Others',
+    party: 'Other',
+    votes: otherVotes,
+    percent: totalValidVotes ? +(otherVotes / divisor * 100).toFixed(1) : 0
+  });
+
+  console.log(riding.name);
+  partyResults.forEach(p => {
+    console.log(p.party, p.votes);
+  });
+
+  results.ridings.push({
+    name: riding.name,
+    pollsReporting: polls,
+    turnout: turnout,
+    parties: partyResults
+  });
 }
 
 fs.writeFileSync(
