@@ -259,19 +259,13 @@
 }
 
 @media (max-width: 768px) {
-  .riding-pair {
-    grid-template-columns: 1fr;
-    gap: 16px;
-    margin: 0 10px;
+  .riding-pair .results {
+    grid-area: auto;
+    width: 100%;
+    max-width: 100%;
+    padding: 16px;
+    box-sizing: border-box;
   }
-}
-
-.results {
-  background: #ffffff;
-  border-radius: 12px;
-  padding: 20px;
-  max-width: 1000px;
-  margin: auto;
 }
 
 .title {
@@ -342,12 +336,6 @@
   width: 100%;
   border: 1px solid #ccc;
   border-radius: 6px;
-}
-
-@media (max-width: 768px) {
-  #map {
-    height: 500px;
-  }
 }
 
 .leaflet-tooltip-map {
@@ -535,14 +523,6 @@
     grid-template-areas:
         "main-content"
         "sidebar";
-  }
-
-  .results {
-    grid-area: sidebar;
-  }
-
-  .map {
-    grid-area: main-content;
   }
 
   .homepage-grid > * {
