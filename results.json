@@ -1,6 +1,18 @@
 {
-  "Liberal": 50,
-  "Conservative": 35,
-  "NDP": 10,
-  "Green": 5
+  "Liberal": {
+    "percent": 41.27,
+    "votes": 12345
+  },
+  "Conservative": {
+    "percent": 37.52,
+    "votes": 11234
+  },
+  "NDP": {
+    "percent": 12.8,
+    "votes": 3821
+  },
+  "Green": {
+    "percent": 4.1,
+    "votes": 1234
+  }
 }
