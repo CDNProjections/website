@@ -2,6 +2,7 @@
   "ridings": [
     {
       "name": "Brantford-Brant South",
+      "lastChanged": "2026-12-07T23:05:30.438Z",
       "pollsReporting": {
         "reported": 0,
         "total": 0,
@@ -47,6 +48,7 @@
     },
     {
       "name": "Laurier-Sainte-Marie",
+      "lastChanged": "2026-12-07T23:05:30.514Z",
       "pollsReporting": {
         "reported": 0,
         "total": 0,
@@ -92,6 +94,7 @@
     },
     {
       "name": "Rosemont-La Petite-Patrie",
+      "lastChanged": "2026-12-07T23:05:30.588Z",
       "pollsReporting": {
         "reported": 0,
         "total": 0,
@@ -143,6 +146,7 @@
     },
     {
       "name": "Saint-Hyacinthe-Bagot-Acton",
+      "lastChanged": "2026-12-07T23:05:30.667Z",
       "pollsReporting": {
         "reported": 0,
         "total": 0,
@@ -194,6 +198,7 @@
     },
     {
       "name": "Scarborough North",
+      "lastChanged": "2026-12-07T23:05:30.739Z",
       "pollsReporting": {
         "reported": 0,
         "total": 0,
@@ -239,6 +244,7 @@
     },
     {
       "name": "Yorkton-Melville",
+      "lastChanged": "2026-12-07T23:05:30.816Z",
       "pollsReporting": {
         "reported": 0,
         "total": 0,
