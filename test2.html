@@ -943,7 +943,7 @@
         <span class="vote" id="con-votes">(0)</span>
       </div>
       <div class="bar">
-        <div class="bar-fill" id="con-bar" style="background-color:#d71a20;"></div>
+        <div class="bar-fill" id="con-bar" style="background-color:#132f54;"></div>
       </div>
     </div>
   </div>
@@ -957,7 +957,7 @@
         <span class="vote" id="oth-votes">(0)</span>
       </div>
       <div class="bar">
-        <div class="bar-fill" id="oth-bar" style="background-color:#d71a20;"></div>
+        <div class="bar-fill" id="oth-bar" style="background-color:#808080;"></div>
       </div>
     </div>
   </div>
@@ -971,7 +971,7 @@
         <span class="vote" id="ndp-votes">(0)</span>
       </div>
       <div class="bar">
-        <div class="bar-fill" id="ndp-bar" style="background-color:#d71a20;"></div>
+        <div class="bar-fill" id="ndp-bar" style="background-color:#f58220;"></div>
       </div>
     </div>
   </div>
@@ -985,7 +985,7 @@
         <span class="vote" id="grn-votes">(0)</span>
       </div>
       <div class="bar">
-        <div class="bar-fill" id="grn-bar" style="background-color:#d71a20;"></div>
+        <div class="bar-fill" id="grn-bar" style="background-color:#3c9b35;"></div>
       </div>
     </div>
   </div>
@@ -1040,15 +1040,6 @@ fetch('results.json')
 
     document.getElementById('con-bar').style.width =
       data.Conservative.percent + '%';
-
-    document.getElementById('bqc-percent').textContent =
-      data.Bloc.percent + '%';
-
-    document.getElementById('bqc-votes').textContent =
-      '(' + data.Bloc.votes.toLocaleString() + ')';
-
-    document.getElementById('bqc-bar').style.width =
-      data.Bloc.percent + '%';
 
     document.getElementById('ndp-percent').textContent =
       data.NDP.percent + '%';
