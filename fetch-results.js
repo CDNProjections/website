@@ -37,6 +37,46 @@ function extractVotes(html, partyName) {
     'i'
   );
 
+function extractPollsReporting(html) {
+  const match = html.match(
+    /Polls Reporting:[\s\S]*?>(\d+) of (\d+) \((\d+)\s*%\)</i
+  );
+
+  if (!match) {
+    return {
+      reported: 0,
+      total: 0,
+      percent: 0
+    };
+  }
+
+  return {
+    reported: parseInt(match[1], 10),
+    total: parseInt(match[2], 10),
+    percent: parseInt(match[3], 10)
+  };
+}
+
+function extractTurnout(html) {
+  const match = html.match(
+    /(\d[\d,]*) of (\d[\d,]*) registered electors \((\d+(?:\.\d+)?)\s*%\)/i
+  );
+
+  if (!match) {
+    return {
+      votes: 0,
+      electors: 0,
+      percent: 0
+    };
+  }
+
+  return {
+    votes: parseInt(match[1].replace(/,/g, ''), 10),
+    electors: parseInt(match[2].replace(/,/g, ''), 10),
+    percent: parseFloat(match[3])
+  };
+}
+
   const match = html.match(rowRegex);
 
   if (!match) {
@@ -64,6 +104,8 @@ const html = await downloadPage(
   `https://enr.elections.ca/ElectoralDistricts.aspx?ed=${riding.id}&lang=e`
 );
 
+  const polls = extractPollsReporting(html);
+  const turnout = extractTurnout(html);
   const liberalVotes = extractVotes(html, 'Liberal');
   const conservativeVotes = extractVotes(html, 'Conservative');
   const ndpVotes = extractVotes(html, 'NDP-New Democratic Party');
@@ -89,17 +131,8 @@ const html = await downloadPage(
   results.ridings.push({
     name: riding.name,
 
-    pollsReporting: {
-      reported: 258,
-      total: 258,
-      percent: 100
-    },
-
-    turnout: {
-      votes: totalValidVotes,
-      electors: 104008,
-      percent: 31.9
-    },
+  pollsReporting: polls,
+  turnout: turnout,
 
     parties: [
       {
