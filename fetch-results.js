@@ -37,6 +37,21 @@ function extractVotes(html, partyName) {
     'i'
   );
 
+  const match = html.match(rowRegex);
+
+  if (!match) {
+    console.log(`Could not find ${partyName}`);
+    return 0;
+  }
+
+  const votes = match[1]
+    .replace(/<[^>]*>/g, '')
+    .replace(/,/g, '')
+    .trim();
+
+  return parseInt(votes, 10);
+}
+
 function extractPollsReporting(html) {
   const match = html.match(
     /Polls Reporting:[\s\S]*?>(\d+) of (\d+) \((\d+)\s*%\)</i
@@ -77,21 +92,6 @@ function extractTurnout(html) {
   };
 }
 
-  const match = html.match(rowRegex);
-
-  if (!match) {
-    console.log(`Could not find ${partyName}`);
-    return 0;
-  }
-
-  const votes = match[1]
-    .replace(/<[^>]*>/g, '')
-    .replace(/,/g, '')
-    .trim();
-
-  return parseInt(votes, 10);
-}
-
 async function buildResults() {
 
 const results = {
@@ -111,7 +111,6 @@ const html = await downloadPage(
   const ndpVotes = extractVotes(html, 'NDP-New Democratic Party');
   const greenVotes = extractVotes(html, 'Green Party');
 
-  const totalValidVotes = 33137;
 
   const otherVotes =
     totalValidVotes -
@@ -136,25 +135,25 @@ const html = await downloadPage(
 
     parties: [
       {
-        candidate: "Joy O'Donnell",
+        candidate: "Liberal Candidate",
         party: "Liberal",
         votes: liberalVotes,
         percent: +(liberalVotes / totalVotes * 100).toFixed(1)
       },
       {
-        candidate: "Kevin Davis",
+        candidate: "Conservative Candidate",
         party: "Conservative",
         votes: conservativeVotes,
         percent: +(conservativeVotes / totalVotes * 100).toFixed(1)
       },
       {
-        candidate: "Brad Ward",
+        candidate: "NDP Candidate",
         party: "NDP",
         votes: ndpVotes,
         percent: +(ndpVotes / totalVotes * 100).toFixed(1)
       },
       {
-        candidate: "Kathryn Kissinger",
+        candidate: "Green Candidate",
         party: "Green",
         votes: greenVotes,
         percent: +(greenVotes / totalVotes * 100).toFixed(1)
