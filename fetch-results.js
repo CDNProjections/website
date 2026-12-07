@@ -1,6 +1,6 @@
 const fs = require('fs');
 
-
+const https = require('https');
 
 const ridings = [
   { id: '2393', name: 'Brantford-Brant South' },
@@ -10,6 +10,26 @@ const ridings = [
   { id: '2474', name: 'Scarborough North' },
   { id: '2528', name: 'Yorkton-Melville' }
 ];
+
+function downloadPage(url) {
+  return new Promise((resolve, reject) => {
+
+    https.get(url, (res) => {
+
+      let data = '';
+
+      res.on('data', chunk => {
+        data += chunk;
+      });
+
+      res.on('end', () => {
+        resolve(data);
+      });
+
+    }).on('error', reject);
+
+  });
+}
 
 function extractVotes(html, partyName) {
   const rowRegex = new RegExp(
@@ -32,37 +52,40 @@ function extractVotes(html, partyName) {
   return parseInt(votes, 10);
 }
 
-const liberalVotes = extractVotes(html, 'Liberal');
-const conservativeVotes = extractVotes(html, 'Conservative');
-const ndpVotes = extractVotes(html, 'NDP-New Democratic Party');
-const greenVotes = extractVotes(html, 'Green Party');
-
-console.log("LIB", liberalVotes);
-console.log("CON", conservativeVotes);
-console.log("NDP", ndpVotes);
-console.log("GRN", greenVotes);
-
-const totalValidVotes = 33137;
-
-const otherVotes =
-  totalValidVotes -
-  liberalVotes -
-  conservativeVotes -
-  ndpVotes -
-  greenVotes;
-
-const totalVotes = totalValidVotes;
+async function buildResults() {
 
 const results = {
   ridings: []
 };
 
 for (const riding of ridings) {
-  const html = fs.readFileSync(
-  `sample${riding.id}.html`,
-  'utf8'
+
+const html = await downloadPage(
+  `https://enr.elections.ca/ElectoralDistricts.aspx?ed=${riding.id}&lang=e`
 );
 
+  const liberalVotes = extractVotes(html, 'Liberal');
+  const conservativeVotes = extractVotes(html, 'Conservative');
+  const ndpVotes = extractVotes(html, 'NDP-New Democratic Party');
+  const greenVotes = extractVotes(html, 'Green Party');
+
+  const totalValidVotes = 33137;
+
+  const otherVotes =
+    totalValidVotes -
+    liberalVotes -
+    conservativeVotes -
+    ndpVotes -
+    greenVotes;
+
+  const totalVotes = totalValidVotes;
+
+  console.log(riding.name);
+  console.log("LIB", liberalVotes);
+  console.log("CON", conservativeVotes);
+  console.log("NDP", ndpVotes);
+  console.log("GRN", greenVotes);
+  
   results.ridings.push({
     name: riding.name,
 
@@ -120,3 +143,7 @@ fs.writeFileSync(
 );
 
 console.log(results);
+
+}
+
+buildResults();
