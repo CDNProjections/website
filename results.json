@@ -1,32 +1,49 @@
 {
-  "Liberal": {
-    "votes": 18504,
-    "percent": 55.8
-  },
-  "Conservative": {
-    "votes": 5142,
-    "percent": 15.5
-  },
-  "NDP": {
-    "votes": 8496,
-    "percent": 25.6
-  },
-  "Green": {
-    "votes": 581,
-    "percent": 1.8
-  },
-  "Other": {
-    "votes": 414,
-    "percent": 1.2
-  },
-  "pollsReporting": {
-    "reported": 258,
-    "total": 258,
-    "percent": 100
-  },
-  "turnout": {
-    "votes": 33137,
-    "electors": 104008,
-    "percent": 31.9
-  }
+  "ridings": [
+    {
+      "name": "Brantford-Brant South",
+      "pollsReporting": {
+        "reported": 258,
+        "total": 258,
+        "percent": 100
+      },
+      "turnout": {
+        "votes": 33137,
+        "electors": 104008,
+        "percent": 31.9
+      },
+      "parties": [
+        {
+          "candidate": "Joy O'Donnell",
+          "party": "Liberal",
+          "votes": 18504,
+          "percent": 55.8
+        },
+        {
+          "candidate": "Kevin Davis",
+          "party": "Conservative",
+          "votes": 5142,
+          "percent": 15.5
+        },
+        {
+          "candidate": "Brad Ward",
+          "party": "NDP",
+          "votes": 8496,
+          "percent": 25.6
+        },
+        {
+          "candidate": "Kathryn Kissinger",
+          "party": "Green",
+          "votes": 581,
+          "percent": 1.8
+        },
+        {
+          "candidate": "All Others",
+          "party": "Other",
+          "votes": 414,
+          "percent": 1.2
+        }
+      ]
+    }
+  ]
 }
