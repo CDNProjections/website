@@ -1,31 +1,29 @@
 {
   "Liberal": {
     "votes": 18504,
-    "percent": 56.5
+    "percent": 55.8
   },
   "Conservative": {
     "votes": 5142,
-    "percent": 15.7
+    "percent": 15.5
   },
   "NDP": {
     "votes": 8496,
-    "percent": 26
+    "percent": 25.6
   },
   "Green": {
     "votes": 581,
     "percent": 1.8
   },
   "Other": {
-    "votes": 0,
-    "percent": 0
+    "votes": 414,
+    "percent": 1.2
   },
-  
   "pollsReporting": {
     "reported": 258,
     "total": 258,
     "percent": 100
   },
-
   "turnout": {
     "votes": 33137,
     "electors": 104008,
