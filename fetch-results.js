@@ -1,5 +1,7 @@
 const fs = require('fs');
 
+const html = fs.readFileSync('sample.html', 'utf8');
+
 const ridings = [
   { id: '2393', name: 'Brantford-Brant South' },
   { id: '2336', name: 'Laurier-Sainte-Marie' },
