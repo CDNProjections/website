@@ -28,10 +28,10 @@ const ridings = [
     name: 'Rosemont-La Petite-Patrie',
     parties: [
       { key: 'Liberal', label: 'Liberal', ecName: 'Liberal', candidate: 'Jean-Sébastien Vallée' },
-      { key: 'Bloc', label: 'Bloc', ecName: 'Bloc Québécois', candidate: '' },
-      { key: 'Conservative', label: 'Conservative', ecName: 'Conservative', candidate: '' },
-      { key: 'NDP', label: 'NDP', ecName: 'NDP-New Democratic Party', candidate: '' },
-      { key: 'Green', label: 'Green', ecName: 'Green Party', candidate: '' }
+      { key: 'Bloc', label: 'Bloc', ecName: 'Bloc Québécois', candidate: 'Alexandre Curzi' },
+      { key: 'Conservative', label: 'Conservative', ecName: 'Conservative', candidate: 'Osmar Llanos Martinez' },
+      { key: 'NDP', label: 'NDP', ecName: 'NDP-New Democratic Party', candidate: 'Pierre Céré' },
+      { key: 'Green', label: 'Green', ecName: 'Green Party', candidate: 'Yahia Ghzala' }
     ]
   },
   {
@@ -49,9 +49,9 @@ const ridings = [
     id: '2474',
     name: 'Scarborough North',
     parties: [
-      { key: 'Liberal', label: 'Liberal', ecName: 'Liberal', candidate: '' },
-      { key: 'Conservative', label: 'Conservative', ecName: 'Conservative', candidate: '' },
-      { key: 'NDP', label: 'NDP', ecName: 'NDP-New Democratic Party', candidate: '' },
+      { key: 'Liberal', label: 'Liberal', ecName: 'Liberal', candidate: 'James Li' },
+      { key: 'Conservative', label: 'Conservative', ecName: 'Conservative', candidate: 'Dameon Halstead' },
+      { key: 'NDP', label: 'NDP', ecName: 'NDP-New Democratic Party', candidate: 'Kingsley Kwok' },
       { key: 'Green', label: 'Green', ecName: 'Green Party', candidate: 'Victoria Jewt' }
     ]
   },
@@ -59,8 +59,8 @@ const ridings = [
     id: '2528',
     name: 'Yorkton-Melville',
     parties: [
-      { key: 'Conservative', label: 'Conservative', ecName: 'Conservative', candidate: '' },
-      { key: 'Liberal', label: 'Liberal', ecName: 'Liberal', candidate: '' },
+      { key: 'Conservative', label: 'Conservative', ecName: 'Conservative', candidate: 'Nelson Pohl' },
+      { key: 'Liberal', label: 'Liberal', ecName: 'Liberal', candidate: 'Aaron Kienle' },
       { key: 'NDP', label: 'NDP', ecName: 'NDP-New Democratic Party', candidate: 'Tammy Bobyk-Jacquemart' },
       { key: 'Green', label: 'Green', ecName: 'Green Party', candidate: 'Valerie Brooks' }
     ]
