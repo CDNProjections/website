@@ -1060,6 +1060,12 @@ function updateResults() {
         '(' + data.Other.votes.toLocaleString() + ')';
       document.getElementById('oth-bar').style.width =
         data.Other.percent + '%';
+
+      document.getElementById('polls-reporting').textContent =
+        `${data.pollsReporting.reported} of ${data.pollsReporting.total} (${data.pollsReporting.percent}%)`;
+
+      document.getElementById('turnout').textContent =
+        `${data.turnout.percent}%`;
     });
 }
 
