@@ -1065,7 +1065,7 @@ function updateResults() {
         `${data.pollsReporting.reported} of ${data.pollsReporting.total} (${data.pollsReporting.percent}%)`;
 
       document.getElementById('turnout').textContent =
-        `${data.turnout.percent}%`;
+        `${data.turnout.votes.toLocaleString()} of ${data.turnout.electors.toLocaleString()} (${data.turnout.percent}%)`;
     });
 }
 
