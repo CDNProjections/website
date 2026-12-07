@@ -1,6 +1,6 @@
 const fs = require('fs');
 
-const html = fs.readFileSync('sample.html', 'utf8');
+
 
 const ridings = [
   { id: '2393', name: 'Brantford-Brant South' },
@@ -11,7 +11,7 @@ const ridings = [
   { id: '2528', name: 'Yorkton-Melville' }
 ];
 
-function extractVotes(partyName) {
+function extractVotes(html, partyName) {
   const rowRegex = new RegExp(
     `<td class="td_firstcolumn[^"]*">(?:<strong>)?${partyName}(?:<\\/strong>)?<\\/td>[\\s\\S]*?<td class="td_numeric[^"]*">(.*?)<\\/td>`,
     'i'
@@ -32,10 +32,10 @@ function extractVotes(partyName) {
   return parseInt(votes, 10);
 }
 
-const liberalVotes = extractVotes('Liberal');
-const conservativeVotes = extractVotes('Conservative');
-const ndpVotes = extractVotes('NDP-New Democratic Party');
-const greenVotes = extractVotes('Green Party');
+const liberalVotes = extractVotes(html, 'Liberal');
+const conservativeVotes = extractVotes(html, 'Conservative');
+const ndpVotes = extractVotes(html, 'NDP-New Democratic Party');
+const greenVotes = extractVotes(html, 'Green Party');
 
 console.log("LIB", liberalVotes);
 console.log("CON", conservativeVotes);
@@ -58,6 +58,10 @@ const results = {
 };
 
 for (const riding of ridings) {
+  const html = fs.readFileSync(
+  `sample${riding.id}.html`,
+  'utf8'
+);
 
   results.ridings.push({
     name: riding.name,
