@@ -1,0 +1,79 @@
+<div id="live-results-container"></div>
+
+<script>
+fetch('results.json?t=' + Date.now())
+  .then(response => response.json())
+  .then(data => {
+
+    const container =
+      document.getElementById('live-results-container');
+
+    container.innerHTML = '';
+
+    data.ridings.forEach(riding => {
+
+      const card = document.createElement('div');
+
+      card.className = 'results';
+
+      let partyHtml = '';
+
+      riding.parties.forEach(party => {
+
+        partyHtml += `
+          <div class="party-row">
+            <div class="info">
+              <div class="topline">
+                <span class="party-name">
+                  ${party.candidate}
+                </span>
+
+                <span class="highlight">
+                  ${party.percent}%
+                </span>
+
+                <span class="vote">
+                  (${party.votes.toLocaleString()})
+                </span>
+
+              </div>
+
+              <div class="bar">
+                <div
+                  class="bar-fill"
+                  style="width:${party.percent}%;
+                  background-color:#808080;">
+                </div>
+              </div>
+
+            </div>
+          </div>
+        `;
+      });
+
+      card.innerHTML = `
+        <h2 class="title">${riding.name}</h2>
+
+        ${partyHtml}
+
+        <p class="updated">
+          Polls Reporting:
+          ${riding.pollsReporting.reported}
+          of
+          ${riding.pollsReporting.total}
+          (${riding.pollsReporting.percent}%)
+        </p>
+
+        <p class="updated">
+          Turnout:
+          ${riding.turnout.votes.toLocaleString()}
+          of
+          ${riding.turnout.electors.toLocaleString()}
+          (${riding.turnout.percent}%)
+        </p>
+      `;
+
+      container.appendChild(card);
+    });
+  });
+</script>
