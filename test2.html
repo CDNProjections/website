@@ -554,6 +554,7 @@
     margin: 0 auto;
     padding: 0px 0px;
   }
+}
 
 @media (max-width: 768px) {
   .main-header {
@@ -671,23 +672,92 @@
   }
 }
 
+/* Prevent grid items from overflowing mobile viewports */
+.riding-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 32px;
+  align-items: start;
+}
+
+.riding-pair > * {
+  min-width: 0;
+}
+
 @media (max-width: 768px) {
-  .flourish-embed[data-src="visualisation/29608498"] {
-    height: 400px !important;
-    max-height: 400px !important;
+  /* 1. Fix header & social icons overlapping logo */
+  .header-container {
+    padding: 12px 16px;
+    flex-direction: column;
+    gap: 10px;
   }
 
-  .flourish-embed[data-src="visualisation/29608498"] iframe {
-    height: 400px !important;
+  .social-icons {
+    position: static;
+    right: auto;
+    width: auto;
+    margin-top: 4px;
+    justify-content: center;
   }
 
-  .flourish-embed[data-src="visualisation/29607733"] {
-    height: 400px !important;
-    max-height: 400px !important;
+  .social-icons img {
+    width: 26px;
+    height: 26px;
   }
 
-  .flourish-embed[data-src="visualisation/29607733"] iframe {
-    height: 400px !important;
+  /* 2. Give page-wrapper proper side padding so cards don't touch screen edges */
+  .page-wrapper {
+    width: 100%;
+    max-width: 100%;
+    padding: 12px;
+    box-sizing: border-box;
+  }
+
+  /* 3. Stack projection + live results cleanly in 1 column */
+  .riding-pair,
+  .projection-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+    margin: 0;
+  }
+
+  .riding-pair .results,
+  .results {
+    width: 100%;
+    max-width: 100%;
+    padding: 16px;
+    box-sizing: border-box;
+  }
+
+  .title {
+    font-size: 22px;
+    margin-bottom: 16px;
+    overflow-wrap: break-word;
+  }
+
+  /* 4. Allow candidate topline to wrap cleanly on small phones */
+  .party-logo {
+    width: 32px;
+    height: 32px;
+    flex-shrink: 0;
+  }
+
+  .info {
+    min-width: 0;
+  }
+
+  .topline {
+    flex-wrap: wrap;
+    gap: 4px 8px;
+    font-size: 16px;
+  }
+
+  .highlight {
+    font-size: 19px;
+  }
+
+  .vote {
+    font-size: 14px;
   }
 }
 
