@@ -3,17 +3,24 @@ const fs = require('fs');
 const html = fs.readFileSync('sample.html', 'utf8');
 
 function extractVotes(partyName) {
-  const index = html.indexOf(partyName);
-  
-  if (index === -1) return 0;
+  const rowRegex = new RegExp(
+    `<td class="td_firstcolumn[^"]*">(?:<strong>)?${partyName}(?:<\\/strong>)?<\\/td>[\\s\\S]*?<td class="td_numeric[^"]*">(.*?)<\\/td>`,
+    'i'
+  );
 
-  const section = html.substring(index, index + 2000);
-  
-  const matches = section.match(/td_numeric[^>]*>([\d,]+)</);
+  const match = html.match(rowRegex);
 
-  if (!matches) return 0;
+  if (!match) {
+    console.log(`Could not find ${partyName}`);
+    return 0;
+  }
 
-  return parseInt(matches[1].replace(/,/g, ''), 10);
+  const votes = match[1]
+    .replace(/<[^>]*>/g, '')
+    .replace(/,/g, '')
+    .trim();
+
+  return parseInt(votes, 10);
 }
 
 const liberalVotes = extractVotes('Liberal');
