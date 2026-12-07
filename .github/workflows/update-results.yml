@@ -1,9 +1,6 @@
 name: Update Election Results
 
 on:
-  schedule:
-    - cron: "*/1 * * * *"
-
   workflow_dispatch:
 
 jobs:
@@ -13,6 +10,18 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Test Action
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Run Parser
+        run: node fetch-results.js
+
+      - name: Commit Changes
         run: |
-          echo "Action is running"
+          git config user.name "github-actions"
+          git config user.email "github-actions@github.com"
+
+          git add results.json
+          git commit -m "Update results" || exit 0
+          git push
