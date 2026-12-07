@@ -1,10 +1,7 @@
 const fs = require('fs');
 
-const response = await fetch(
-  'https://enr.elections.ca/ElectoralDistricts.aspx?ed=2393&lang=e'
-);
+const html = fs.readFileSync('sample.html', 'utf8');
 
-const html = await response.text();
 function extractVotes(partyName) {
   const rowRegex = new RegExp(
     `<td class="td_firstcolumn[^"]*">(?:<strong>)?${partyName}(?:<\\/strong>)?<\\/td>[\\s\\S]*?<td class="td_numeric[^"]*">(.*?)<\\/td>`,
@@ -45,6 +42,8 @@ const otherVotes =
   ndpVotes -
   greenVotes;
 
+const totalVotes = totalValidVotes;
+
 const results = {
   Liberal: {
     votes: liberalVotes,
@@ -65,7 +64,7 @@ const results = {
   Other: {
     votes: otherVotes,
     percent: +(otherVotes / totalValidVotes * 100).toFixed(1)
-  }
+  },
   pollsReporting: {
     reported: 258,
     total: 258,
@@ -73,7 +72,7 @@ const results = {
   },
 
   turnout: {
-    votes: totalVotes,
+    votes: totalValidVotes,
     electors: 104008,
     percent: 31.9
   }
