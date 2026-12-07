@@ -1,5 +1,4 @@
 const fs = require('fs');
-
 const https = require('https');
 
 const ridings = [
@@ -69,9 +68,7 @@ const ridings = [
 
 function downloadPage(url) {
   return new Promise((resolve, reject) => {
-
     https.get(url, (res) => {
-
       let data = '';
 
       res.on('data', chunk => {
@@ -81,9 +78,7 @@ function downloadPage(url) {
       res.on('end', () => {
         resolve(data);
       });
-
     }).on('error', reject);
-
   });
 }
 
@@ -105,7 +100,7 @@ function extractVotes(html, partyName) {
     .replace(/,/g, '')
     .trim();
 
-  return parseInt(votes, 10);
+  return parseInt(votes, 10) || 0;
 }
 
 function extractPollsReporting(html) {
@@ -167,95 +162,82 @@ function extractTotalValidVotes(html) {
 }
 
 async function buildResults() {
+  const results = {
+    ridings: []
+  };
 
-const results = {
-  ridings: []
-};
-
-let previousRidings = {};
-try {
-  if (fs.existsSync('results.json')) {
-    const existing = JSON.parse(fs.readFileSync('results.json', 'utf8'));
-    if (Array.isArray(existing.ridings)) {
-      existing.ridings.forEach(r => {
-        previousRidings[r.name] = r;
-      });
+  let previousRidings = {};
+  try {
+    if (fs.existsSync('results.json')) {
+      const existing = JSON.parse(fs.readFileSync('results.json', 'utf8'));
+      if (Array.isArray(existing.ridings)) {
+        existing.ridings.forEach(r => {
+          previousRidings[r.name] = r;
+        });
+      }
     }
+  } catch (err) {
+    console.log('No valid previous results.json found, starting fresh');
   }
-} catch (err) {
-  console.log('No valid previous results.json found, starting fresh');
-}
 
-const prev = previousRidings[riding.name];
+  for (const riding of ridings) {
+    const html = await downloadPage(
+      `https://enr.elections.ca/ElectoralDistricts.aspx?ed=${riding.id}&lang=e`
+    );
 
-const hasChanged =
-  !prev ||
-  JSON.stringify(prev.pollsReporting) !== JSON.stringify(polls) ||
-  JSON.stringify(prev.turnout) !== JSON.stringify(turnout) ||
-  JSON.stringify(prev.parties) !== JSON.stringify(partyResults);
+    const polls = extractPollsReporting(html);
+    const turnout = extractTurnout(html);
+    const totalValidVotes = extractTotalValidVotes(html);
+    const divisor = totalValidVotes || 1;
 
-const lastChanged = hasChanged
-  ? new Date().toISOString()
-  : (prev.lastChanged || new Date().toISOString());
+    const partyResults = riding.parties.map(p => {
+      const votes = extractVotes(html, p.ecName);
+      return {
+        candidate: p.candidate || p.label,
+        party: p.key,
+        votes,
+        percent: totalValidVotes ? +(votes / divisor * 100).toFixed(1) : 0
+      };
+    });
 
-results.ridings.push({
-  name: riding.name,
-  lastChanged,
-  pollsReporting: polls,
-  turnout: turnout,
-  parties: partyResults
-});
+    const trackedVotesSum = partyResults.reduce((sum, p) => sum + p.votes, 0);
+    const otherVotes = Math.max(0, totalValidVotes - trackedVotesSum);
 
-for (const riding of ridings) {
-  const html = await downloadPage(
-    `https://enr.elections.ca/ElectoralDistricts.aspx?ed=${riding.id}&lang=e`
-  );
+    partyResults.push({
+      candidate: 'All Others',
+      party: 'Other',
+      votes: otherVotes,
+      percent: totalValidVotes ? +(otherVotes / divisor * 100).toFixed(1) : 0
+    });
 
-  const polls = extractPollsReporting(html);
-  const turnout = extractTurnout(html);
-  const totalValidVotes = extractTotalValidVotes(html);
-  const divisor = totalValidVotes || 1;
+    console.log(riding.name);
+    partyResults.forEach(p => {
+      console.log(p.party, p.votes);
+    });
 
-  const partyResults = riding.parties.map(p => {
-    const votes = extractVotes(html, p.ecName);
-    return {
-      candidate: p.candidate || p.label,
-      party: p.key,
-      votes,
-      percent: totalValidVotes ? +(votes / divisor * 100).toFixed(1) : 0
-    };
-  });
+    const prev = previousRidings[riding.name];
 
-  const trackedVotesSum = partyResults.reduce((sum, p) => sum + p.votes, 0);
-  const otherVotes = Math.max(0, totalValidVotes - trackedVotesSum);
+    const hasChanged =
+      !prev ||
+      JSON.stringify(prev.pollsReporting) !== JSON.stringify(polls) ||
+      JSON.stringify(prev.turnout) !== JSON.stringify(turnout) ||
+      JSON.stringify(prev.parties) !== JSON.stringify(partyResults);
 
-  partyResults.push({
-    candidate: 'All Others',
-    party: 'Other',
-    votes: otherVotes,
-    percent: totalValidVotes ? +(otherVotes / divisor * 100).toFixed(1) : 0
-  });
+    const lastChanged = hasChanged
+      ? new Date().toISOString()
+      : (prev.lastChanged || new Date().toISOString());
 
-  console.log(riding.name);
-  partyResults.forEach(p => {
-    console.log(p.party, p.votes);
-  });
+    results.ridings.push({
+      name: riding.name,
+      lastChanged,
+      pollsReporting: polls,
+      turnout: turnout,
+      parties: partyResults
+    });
+  }
 
-  results.ridings.push({
-    name: riding.name,
-    pollsReporting: polls,
-    turnout: turnout,
-    parties: partyResults
-  });
-}
-
-fs.writeFileSync(
-  'results.json',
-  JSON.stringify(results, null, 2)
-);
-
-console.log(results);
-
+  fs.writeFileSync('results.json', JSON.stringify(results, null, 2));
+  console.log(results);
 }
 
 buildResults();
