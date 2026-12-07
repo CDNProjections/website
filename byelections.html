@@ -227,9 +227,16 @@
   background: #ffffff;
   border-radius: 12px;
   padding: 20px;
-  max-width: 1000px;
+  max-width: 800px;
   margin: auto;
 }
+
+#live-results-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
 
 .title {
   font-size: 32px;
@@ -239,7 +246,7 @@
 }
 
 .party-row {
-  display: flex;
+  display: block;
   align-items: center;
   gap: 15px;
   padding: 12px 0;
@@ -674,43 +681,47 @@ fetch('results.json?t=' + Date.now())
 
       riding.parties.forEach(party => {
 
-        partyHtml += `
-          <div class="party-row">
-            <div class="info">
-              <div class="topline">
-                <span class="party-name">
-                  ${party.candidate}
-                </span>
+partyHtml += `
+  <div class="party-row">
 
-                <span class="highlight">
-                  ${party.percent}%
-                </span>
+    <div class="info">
 
-                <span class="vote">
-                  (${party.votes.toLocaleString()})
-                </span>
+      <div class="topline">
+        <span class="party-name">
+          ${party.candidate}
+        </span>
 
-              </div>
+        <span class="highlight">
+          ${party.percent}%
+        </span>
 
-              <div class="bar">
-                <div
-                  class="bar-fill"
-                  style="width:${party.percent}%;
-                  background-color:${
-                    party.party === 'Liberal' ? '#d71a20' :
-                    party.party === 'Conservative' ? '#132f54' :
-                    party.party === 'NDP' ? '#f58220' :
-                    party.party === 'Green' ? '#3c9b35' :
-                    '#808080'
-                  };"
-                </div>
-              </div>
+        <span class="vote">
+          (${party.votes.toLocaleString()})
+        </span>
 
-            </div>
-          </div>
-        `;
-      });
+      </div>
 
+      <div class="bar">
+        <div
+          class="bar-fill"
+          style="
+            width:${party.percent}%;
+            background-color:${
+              party.party === 'Liberal' ? '#d71a20' :
+              party.party === 'Conservative' ? '#132f54' :
+              party.party === 'NDP' ? '#f58220' :
+              party.party === 'Green' ? '#3c9b35' :
+              '#808080'
+            };
+          ">
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+`;
+          
       card.innerHTML = `
         <h2 class="title">${riding.name}</h2>
 
