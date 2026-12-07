@@ -92,6 +92,24 @@ function extractTurnout(html) {
   };
 }
 
+function extractTotalValidVotes(html) {
+  const match = html.match(
+    /Total number of valid votes:[\s\S]*?<td[^>]*class="td_numeric[^"]*"[^>]*>([\s\S]*?)<\/td>/i
+  );
+
+  if (!match) {
+    console.log('Could not find Total number of valid votes');
+    return 0;
+  }
+
+  const votes = match[1]
+    .replace(/<[^>]*>/g, '')
+    .replace(/,/g, '')
+    .trim();
+
+  return parseInt(votes, 10) || 0;
+}
+
 async function buildResults() {
 
 const results = {
@@ -106,11 +124,11 @@ const html = await downloadPage(
 
   const polls = extractPollsReporting(html);
   const turnout = extractTurnout(html);
+  const totalValidVotes = extractVotes(html);
   const liberalVotes = extractVotes(html, 'Liberal');
   const conservativeVotes = extractVotes(html, 'Conservative');
   const ndpVotes = extractVotes(html, 'NDP-New Democratic Party');
   const greenVotes = extractVotes(html, 'Green Party');
-
 
   const otherVotes =
     totalValidVotes -
