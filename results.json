@@ -14,34 +14,34 @@
       },
       "parties": [
         {
-          "candidate": "Liberal Candidate",
+          "candidate": "Joy O'Donnell",
           "party": "Liberal",
           "votes": 0,
-          "percent": null
+          "percent": 0
         },
         {
-          "candidate": "Conservative Candidate",
+          "candidate": "Kevin Davis",
           "party": "Conservative",
           "votes": 0,
-          "percent": null
+          "percent": 0
         },
         {
-          "candidate": "NDP Candidate",
+          "candidate": "Brad Ward",
           "party": "NDP",
           "votes": 0,
-          "percent": null
+          "percent": 0
         },
         {
-          "candidate": "Green Candidate",
+          "candidate": "Kathryn Kissinger",
           "party": "Green",
           "votes": 0,
-          "percent": null
+          "percent": 0
         },
         {
           "candidate": "All Others",
           "party": "Other",
           "votes": 0,
-          "percent": null
+          "percent": 0
         }
       ]
     },
@@ -59,34 +59,34 @@
       },
       "parties": [
         {
-          "candidate": "Liberal Candidate",
+          "candidate": "Guy Cormier",
           "party": "Liberal",
           "votes": 0,
-          "percent": null
+          "percent": 0
         },
         {
-          "candidate": "Conservative Candidate",
+          "candidate": "Zumretay Arkin",
+          "party": "Bloc",
+          "votes": 0,
+          "percent": 0
+        },
+        {
+          "candidate": "Mathieu Fournier",
           "party": "Conservative",
           "votes": 0,
-          "percent": null
+          "percent": 0
         },
         {
-          "candidate": "NDP Candidate",
+          "candidate": "Nimâ Machouf",
           "party": "NDP",
           "votes": 0,
-          "percent": null
-        },
-        {
-          "candidate": "Green Candidate",
-          "party": "Green",
-          "votes": 0,
-          "percent": null
+          "percent": 0
         },
         {
           "candidate": "All Others",
           "party": "Other",
           "votes": 0,
-          "percent": null
+          "percent": 0
         }
       ]
     },
@@ -104,34 +104,40 @@
       },
       "parties": [
         {
-          "candidate": "Liberal Candidate",
+          "candidate": "Jean-Sébastien Vallée",
           "party": "Liberal",
           "votes": 0,
-          "percent": null
+          "percent": 0
         },
         {
-          "candidate": "Conservative Candidate",
+          "candidate": "Bloc",
+          "party": "Bloc",
+          "votes": 0,
+          "percent": 0
+        },
+        {
+          "candidate": "Conservative",
           "party": "Conservative",
           "votes": 0,
-          "percent": null
+          "percent": 0
         },
         {
-          "candidate": "NDP Candidate",
+          "candidate": "NDP",
           "party": "NDP",
           "votes": 0,
-          "percent": null
+          "percent": 0
         },
         {
-          "candidate": "Green Candidate",
+          "candidate": "Green",
           "party": "Green",
           "votes": 0,
-          "percent": null
+          "percent": 0
         },
         {
           "candidate": "All Others",
           "party": "Other",
           "votes": 0,
-          "percent": null
+          "percent": 0
         }
       ]
     },
@@ -149,34 +155,40 @@
       },
       "parties": [
         {
-          "candidate": "Liberal Candidate",
+          "candidate": "Caroline Émond",
+          "party": "Bloc",
+          "votes": 0,
+          "percent": 0
+        },
+        {
+          "candidate": "Chantal Soucy",
           "party": "Liberal",
           "votes": 0,
-          "percent": null
+          "percent": 0
         },
         {
-          "candidate": "Conservative Candidate",
+          "candidate": "Luc Brodeur-Jourdain",
           "party": "Conservative",
           "votes": 0,
-          "percent": null
+          "percent": 0
         },
         {
-          "candidate": "NDP Candidate",
+          "candidate": "Mathieu Boisvert",
           "party": "NDP",
           "votes": 0,
-          "percent": null
+          "percent": 0
         },
         {
-          "candidate": "Green Candidate",
+          "candidate": "Martin Grenier",
           "party": "Green",
           "votes": 0,
-          "percent": null
+          "percent": 0
         },
         {
           "candidate": "All Others",
           "party": "Other",
           "votes": 0,
-          "percent": null
+          "percent": 0
         }
       ]
     },
@@ -194,34 +206,34 @@
       },
       "parties": [
         {
-          "candidate": "Liberal Candidate",
+          "candidate": "Liberal",
           "party": "Liberal",
           "votes": 0,
-          "percent": null
+          "percent": 0
         },
         {
-          "candidate": "Conservative Candidate",
+          "candidate": "Conservative",
           "party": "Conservative",
           "votes": 0,
-          "percent": null
+          "percent": 0
         },
         {
-          "candidate": "NDP Candidate",
+          "candidate": "NDP",
           "party": "NDP",
           "votes": 0,
-          "percent": null
+          "percent": 0
         },
         {
-          "candidate": "Green Candidate",
+          "candidate": "Victoria Jewt",
           "party": "Green",
           "votes": 0,
-          "percent": null
+          "percent": 0
         },
         {
           "candidate": "All Others",
           "party": "Other",
           "votes": 0,
-          "percent": null
+          "percent": 0
         }
       ]
     },
@@ -239,34 +251,34 @@
       },
       "parties": [
         {
-          "candidate": "Liberal Candidate",
-          "party": "Liberal",
-          "votes": 0,
-          "percent": null
-        },
-        {
-          "candidate": "Conservative Candidate",
+          "candidate": "Conservative",
           "party": "Conservative",
           "votes": 0,
-          "percent": null
+          "percent": 0
         },
         {
-          "candidate": "NDP Candidate",
+          "candidate": "Liberal",
+          "party": "Liberal",
+          "votes": 0,
+          "percent": 0
+        },
+        {
+          "candidate": "Tammy Bobyk-Jacquemart",
           "party": "NDP",
           "votes": 0,
-          "percent": null
+          "percent": 0
         },
         {
-          "candidate": "Green Candidate",
+          "candidate": "Valerie Brooks",
           "party": "Green",
           "votes": 0,
-          "percent": null
+          "percent": 0
         },
         {
           "candidate": "All Others",
           "party": "Other",
           "votes": 0,
-          "percent": null
+          "percent": 0
         }
       ]
     }
