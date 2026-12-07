@@ -36,10 +36,13 @@ console.log("CON", conservativeVotes);
 console.log("NDP", ndpVotes);
 console.log("GRN", greenVotes);
 
-const totalVotes =
-  liberalVotes +
-  conservativeVotes +
-  ndpVotes +
+const totalValidVotes = 33137;
+
+const otherVotes =
+  totalValidVotes -
+  liberalVotes -
+  conservativeVotes -
+  ndpVotes -
   greenVotes;
 
 const results = {
@@ -60,8 +63,8 @@ const results = {
     percent: +(greenVotes / totalVotes * 100).toFixed(1)
   },
   Other: {
-    votes: 0,
-    percent: 0
+    votes: otherVotes,
+    percent: +(otherVotes / totalValidVotes * 100).toFixed(1)
   }
   pollsReporting: {
     reported: 258,
