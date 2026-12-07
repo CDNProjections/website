@@ -45,5 +45,50 @@
         }
       ]
     }
+,
+      "name": "Laurier-Sainte-Marie",
+      "pollsReporting": {
+        "reported": 100,
+        "total": 100,
+        "percent": 100
+      },
+      "turnout": {
+        "votes": 20000,
+        "electors": 7000,
+        "percent": 28.6
+      },
+      "parties": [
+        {
+          "candidate": "Liberal Candidate",
+          "party": "Liberal",
+          "votes": 10000,
+          "percent": 50.0
+        },
+        {
+          "candidate": "Kevin Davis",
+          "party": "Conservative",
+          "votes": 5142,
+          "percent": 15.5
+        },
+        {
+          "candidate": "Brad Ward",
+          "party": "NDP",
+          "votes": 8496,
+          "percent": 25.6
+        },
+        {
+          "candidate": "Kathryn Kissinger",
+          "party": "Green",
+          "votes": 581,
+          "percent": 1.8
+        },
+        {
+          "candidate": "All Others",
+          "party": "Other",
+          "votes": 414,
+          "percent": 1.2
+        }
+      ]
+    }
   ]
 }
