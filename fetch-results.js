@@ -172,6 +172,40 @@ const results = {
   ridings: []
 };
 
+let previousRidings = {};
+try {
+  if (fs.existsSync('results.json')) {
+    const existing = JSON.parse(fs.readFileSync('results.json', 'utf8'));
+    if (Array.isArray(existing.ridings)) {
+      existing.ridings.forEach(r => {
+        previousRidings[r.name] = r;
+      });
+    }
+  }
+} catch (err) {
+  console.log('No valid previous results.json found, starting fresh');
+}
+
+const prev = previousRidings[riding.name];
+
+const hasChanged =
+  !prev ||
+  JSON.stringify(prev.pollsReporting) !== JSON.stringify(polls) ||
+  JSON.stringify(prev.turnout) !== JSON.stringify(turnout) ||
+  JSON.stringify(prev.parties) !== JSON.stringify(partyResults);
+
+const lastChanged = hasChanged
+  ? new Date().toISOString()
+  : (prev.lastChanged || new Date().toISOString());
+
+results.ridings.push({
+  name: riding.name,
+  lastChanged,
+  pollsReporting: polls,
+  turnout: turnout,
+  parties: partyResults
+});
+
 for (const riding of ridings) {
   const html = await downloadPage(
     `https://enr.elections.ca/ElectoralDistricts.aspx?ed=${riding.id}&lang=e`
