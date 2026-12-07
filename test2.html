@@ -1399,6 +1399,17 @@ function updateResults() {
         const pairRow = document.querySelector(`.riding-pair[data-riding="${riding.name}"]`);
         if (!pairRow) return;
 
+        // Read the exact candidate order from the left-hand projection card
+        const projectionOrder = Array.from(
+          pairRow.querySelectorAll('.results:not(.live-card) .party-name')
+        ).map(el => el.textContent.trim());
+
+        const sortedParties = [...(riding.parties || [])].sort((a, b) => {
+          const indexA = projectionOrder.indexOf(a.candidate);
+          const indexB = projectionOrder.indexOf(b.candidate);
+          return (indexA === -1 ? 999 : indexA) - (indexB === -1 ? 999 : indexB);
+        });
+
         let liveCard = pairRow.querySelector('.live-card');
         if (!liveCard) {
           liveCard = document.createElement('div');
@@ -1406,7 +1417,7 @@ function updateResults() {
           pairRow.appendChild(liveCard);
         }
 
-        const rowsHtml = (riding.parties || []).map(party => {
+        const rowsHtml = sortedParties.map(party => {
           const meta = PARTY_META[party.party] || PARTY_META.Other;
           const pct = Number(party.percent) || 0;
           const votes = Number(party.votes) || 0;
