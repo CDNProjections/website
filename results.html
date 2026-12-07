@@ -1498,12 +1498,21 @@ function updateResults() {
         const polls = riding.pollsReporting || { reported: 0, total: 0, percent: 0 };
         const turnout = riding.turnout || { votes: 0, electors: 0, percent: 0 };
 
+        const changedText = riding.lastChanged
+          ? new Date(riding.lastChanged).toLocaleTimeString([], {
+              hour: 'numeric',
+              minute: '2-digit',
+              second: '2-digit'
+            })
+          : 'Waiting for results';
+
         liveCard.innerHTML = `
           <h2 class="title">${riding.name} Results</h2>
           ${rowsHtml}
           <p class="updated"><b>Percent of the Vote</b> (Number of Votes)</p>
           <p class="updated">Polls Reporting: ${polls.reported} of ${polls.total} (${polls.percent}%)</p>
           <p class="updated">Turnout: ${Number(turnout.votes).toLocaleString()} of ${Number(turnout.electors).toLocaleString()} (${turnout.percent}%)</p>
+          <p class="updated">Last Updated: ${changedText}</p>
         `;
       });
     })
