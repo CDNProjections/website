@@ -60,6 +60,17 @@ const results = {
     votes: 0,
     percent: 0
   }
+  pollsReporting: {
+    reported: 258,
+    total: 258,
+    percent: 100
+  },
+
+  turnout: {
+    votes: totalVotes,
+    electors: 104008,
+    percent: 31.9
+  }
 };
 
 fs.writeFileSync(
