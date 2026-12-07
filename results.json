@@ -46,6 +46,7 @@
       ]
     }
 ,
+    {
       "name": "Laurier-Sainte-Marie",
       "pollsReporting": {
         "reported": 100,
