@@ -1,6 +1,13 @@
 const fs = require('fs');
 
-const html = fs.readFileSync('sample.html', 'utf8');
+const ridings = [
+  { id: '2393', name: 'Brantford-Brant South' },
+  { id: '2336', name: 'Laurier-Sainte-Marie' },
+  { id: '2365', name: 'Rosemont-La Petite-Patrie' },
+  { id: '2366', name: 'Saint-Hyacinthe-Bagot-Acton' },
+  { id: '2474', name: 'Scarborough North' },
+  { id: '2528', name: 'Yorkton-Melville' }
+];
 
 function extractVotes(partyName) {
   const rowRegex = new RegExp(
@@ -45,38 +52,61 @@ const otherVotes =
 const totalVotes = totalValidVotes;
 
 const results = {
-  Liberal: {
-    votes: liberalVotes,
-    percent: +(liberalVotes / totalVotes * 100).toFixed(1)
-  },
-  Conservative: {
-    votes: conservativeVotes,
-    percent: +(conservativeVotes / totalVotes * 100).toFixed(1)
-  },
-  NDP: {
-    votes: ndpVotes,
-    percent: +(ndpVotes / totalVotes * 100).toFixed(1)
-  },
-  Green: {
-    votes: greenVotes,
-    percent: +(greenVotes / totalVotes * 100).toFixed(1)
-  },
-  Other: {
-    votes: otherVotes,
-    percent: +(otherVotes / totalValidVotes * 100).toFixed(1)
-  },
-  pollsReporting: {
-    reported: 258,
-    total: 258,
-    percent: 100
-  },
-
-  turnout: {
-    votes: totalValidVotes,
-    electors: 104008,
-    percent: 31.9
-  }
+  ridings: []
 };
+
+for (const riding of ridings) {
+
+  results.ridings.push({
+    name: riding.name,
+
+    pollsReporting: {
+      reported: 258,
+      total: 258,
+      percent: 100
+    },
+
+    turnout: {
+      votes: totalValidVotes,
+      electors: 104008,
+      percent: 31.9
+    },
+
+    parties: [
+      {
+        candidate: "Joy O'Donnell",
+        party: "Liberal",
+        votes: liberalVotes,
+        percent: +(liberalVotes / totalVotes * 100).toFixed(1)
+      },
+      {
+        candidate: "Kevin Davis",
+        party: "Conservative",
+        votes: conservativeVotes,
+        percent: +(conservativeVotes / totalVotes * 100).toFixed(1)
+      },
+      {
+        candidate: "Brad Ward",
+        party: "NDP",
+        votes: ndpVotes,
+        percent: +(ndpVotes / totalVotes * 100).toFixed(1)
+      },
+      {
+        candidate: "Kathryn Kissinger",
+        party: "Green",
+        votes: greenVotes,
+        percent: +(greenVotes / totalVotes * 100).toFixed(1)
+      },
+      {
+        candidate: "All Others",
+        party: "Other",
+        votes: otherVotes,
+        percent: +(otherVotes / totalValidVotes * 100).toFixed(1)
+      }
+    ]
+  });
+
+}
 
 fs.writeFileSync(
   'results.json',
