@@ -2,28 +2,26 @@ const fs = require('fs');
 
 const html = fs.readFileSync('sample.html', 'utf8');
 
-function getVotes(party) {
-  const regex = new RegExp(
-    party + '[\\s\\S]*?td_numeric[^>]*>([0-9,]+)<',
-    'i'
-  );
+function extractVotes(partyName) {
+  const index = html.indexOf(`>${partyName}<`);
 
-  const match = html.match(regex);
+  if (index === -1) return 0;
 
-  if (!match) return 0;
+  const section = html.substring(index, index + 500);
 
-  return parseInt(
-    match[1].replace(/,/g, ''),
-    10
-  );
+  const matches = section.match(/td_numeric[^>]*>([\d,]+)</);
+
+  if (!matches) return 0;
+
+  return parseInt(matches[1].replace(/,/g, ''), 10);
 }
 
-const liberalVotes = getVotes('Liberal');
-const conservativeVotes = getVotes('Conservative');
-const ndpVotes = getVotes('NDP-New Democratic Party');
-const greenVotes = getVotes('Green Party');
+const liberalVotes = extractVotes('Liberal');
+const conservativeVotes = extractVotes('Conservative');
+const ndpVotes = extractVotes('NDP-New Democratic Party');
+const greenVotes = extractVotes('Green Party');
 
-const total =
+const totalVotes =
   liberalVotes +
   conservativeVotes +
   ndpVotes +
@@ -32,19 +30,19 @@ const total =
 const results = {
   Liberal: {
     votes: liberalVotes,
-    percent: +(100 * liberalVotes / total).toFixed(1)
+    percent: +(liberalVotes / totalVotes * 100).toFixed(1)
   },
   Conservative: {
     votes: conservativeVotes,
-    percent: +(100 * conservativeVotes / total).toFixed(1)
+    percent: +(conservativeVotes / totalVotes * 100).toFixed(1)
   },
   NDP: {
     votes: ndpVotes,
-    percent: +(100 * ndpVotes / total).toFixed(1)
+    percent: +(ndpVotes / totalVotes * 100).toFixed(1)
   },
   Green: {
     votes: greenVotes,
-    percent: +(100 * greenVotes / total).toFixed(1)
+    percent: +(greenVotes / totalVotes * 100).toFixed(1)
   },
   Other: {
     votes: 0,
