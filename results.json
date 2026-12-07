@@ -14,5 +14,9 @@
   "Green": {
     "percent": 4.1,
     "votes": 1234
+  },
+  "Other": {
+    "percent": 4.31,
+    "votes": 987
   }
 }
