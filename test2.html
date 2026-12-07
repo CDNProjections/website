@@ -668,6 +668,18 @@
   }
 }
 
+.live-results-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.live-results-stack .results {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  box-sizing: border-box;
+}
 
 </style>
 </head>
@@ -917,156 +929,86 @@
   <p class="updated">Last Updated: December 6, 2026</p>
 </div>
 
-<div class="results">
-  <h2 class="title">Brantford-Brant South By-Election Results</h2>
+<div id="live-results-by-elections" class="live-results-stack"></div>
 
-  <div class="party-row">
-    <img src="https://upload.wikimedia.org/wikipedia/en/8/89/Liberal_Party_of_Canada_Logo_2014.svg" class="party-logo">
-    <div class="info">
-      <div class="topline">
-        <span class="party-name">Joy O'Donnell</span>
-        <span class="highlight" id="lib-percent">0%</span>
-        <span class="vote" id="lib-votes">(0)</span>
-      </div>
-      <div class="bar">
-        <div class="bar-fill" id="lib-bar" style="background-color:#d71a20;"></div>
-      </div>
-    </div>
-  </div>
 
-  <div class="party-row">
-    <img src="https://cpcassets.conservative.ca/social-icons/conservative-logo-Dark_Blue.svg" class="party-logo">
-    <div class="info">
-      <div class="topline">
-        <span class="party-name">Kevin Davis</span>
-        <span class="highlight" id="con-percent">0%</span>
-        <span class="vote" id="con-votes">(0)</span>
-      </div>
-      <div class="bar">
-        <div class="bar-fill" id="con-bar" style="background-color:#132f54;"></div>
-      </div>
-    </div>
-  </div>
-
-  <div class="party-row">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/5/5c/Others.svg" class="party-logo">
-    <div class="info">
-      <div class="topline">
-        <span class="party-name">All Others</span>
-        <span class="highlight" id="oth-percent">0%</span>
-        <span class="vote" id="oth-votes">(0)</span>
-      </div>
-      <div class="bar">
-        <div class="bar-fill" id="oth-bar" style="background-color:#808080;"></div>
-      </div>
-    </div>
-  </div>
-
-  <div class="party-row">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/4/43/Orange_NDP_logo_English.svg" class="party-logo">
-    <div class="info">
-      <div class="topline">
-        <span class="party-name">Brad Ward</span>
-        <span class="highlight" id="ndp-percent">0%</span>
-        <span class="vote" id="ndp-votes">(0)</span>
-      </div>
-      <div class="bar">
-        <div class="bar-fill" id="ndp-bar" style="background-color:#f58220;"></div>
-      </div>
-    </div>
-  </div>
-
-  <div class="party-row">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/c/c4/Logo_2025_Green_Party_of_Canada.svg" class="party-logo">
-    <div class="info">
-      <div class="topline">
-        <span class="party-name">Kathryn Kissinger</span>
-        <span class="highlight" id="grn-percent">0%</span>
-        <span class="vote" id="grn-votes">(0)</span>
-      </div>
-      <div class="bar">
-        <div class="bar-fill" id="grn-bar" style="background-color:#3c9b35;"></div>
-      </div>
-    </div>
-  </div>
-
-  <p class="updated"><b>Percent of the Vote</b> (Number of Votes)</p>
-  <p class="updated">Polls Reporting: <span id="polls-reporting">0 of 0 (0%)</span>
-  <p class="updated">Turnout: <span id="turnout">0%</span></p>
-
-</div>
-
-<div class="card">
-  <h3 class="card-title">Canada - 100 Simulated Results of the next Election</h3>
-<div class="flourish-embed flourish-scatter" data-src="visualisation/29590630"><script src="https://public.flourish.studio/resources/embed.js"></script><noscript><img src="https://public.flourish.studio/visualisation/29590630/thumbnail" width="100%" alt="scatter visualization" /></noscript></div>
-</div>
-
-<div class="card">
-  <h3 class="card-title">Canada - Regional Breakdowns</h3>
-<div class="flourish-embed flourish-parliament" data-src="visualisation/29608112"><script src="https://public.flourish.studio/resources/embed.js"></script><noscript><img src="https://public.flourish.studio/visualisation/29608112/thumbnail" width="100%" alt="parliament visualization" /></noscript></div>
-</div>
-
-</div>
-
-<div class="card">
-  <h3 class="card-title">Canada - Historical Timeline of Projections</h3>
-<div class="flourish-embed flourish-chart" data-src="visualisation/29607733" data-height="800px"><script src="https://public.flourish.studio/resources/embed.js"></script><noscript><img src="https://public.flourish.studio/visualisation/29607733/thumbnail" width="100%" height="400px" alt="chart visualization" /></noscript></div>
-</div>
-
-<div class="card">
-  <h3 class="card-title">Canada - Federal Polling</h3>
-<div class="flourish-embed flourish-chart" data-src="visualisation/29608498" data-height="800px"><script src="https://public.flourish.studio/resources/embed.js"></script><noscript><img src="https://public.flourish.studio/visualisation/29608498/thumbnail" width="100%" height="400px" alt="chart visualization" /></noscript></div>
-</div>
 
 </div>
 
 <script>
+const PARTY_META = {
+  Liberal: {
+    logo: 'https://upload.wikimedia.org/wikipedia/en/8/89/Liberal_Party_of_Canada_Logo_2014.svg',
+    color: '#d71a20'
+  },
+  Conservative: {
+    logo: 'https://cpcassets.conservative.ca/social-icons/conservative-logo-Dark_Blue.svg',
+    color: '#132f54'
+  },
+  NDP: {
+    logo: 'https://upload.wikimedia.org/wikipedia/commons/4/43/Orange_NDP_logo_English.svg',
+    color: '#f58220'
+  },
+  Green: {
+    logo: 'https://upload.wikimedia.org/wikipedia/commons/c/c4/Logo_2025_Green_Party_of_Canada.svg',
+    color: '#3c9b35'
+  },
+  Other: {
+    logo: 'https://upload.wikimedia.org/wikipedia/commons/5/5c/Others.svg',
+    color: '#808080'
+  }
+};
+
 function updateResults() {
   fetch('results.json?t=' + Date.now())
     .then(response => response.json())
     .then(data => {
+      const container = document.getElementById('live-results-by-elections');
+      if (!container || !Array.isArray(data.ridings)) return;
 
-      document.getElementById('lib-percent').textContent =
-        data.Liberal.percent + '%';
-      document.getElementById('lib-votes').textContent =
-        '(' + data.Liberal.votes.toLocaleString() + ')';
-      document.getElementById('lib-bar').style.width =
-        data.Liberal.percent + '%';
+      container.innerHTML = '';
 
-      document.getElementById('con-percent').textContent =
-        data.Conservative.percent + '%';
-      document.getElementById('con-votes').textContent =
-        '(' + data.Conservative.votes.toLocaleString() + ')';
-      document.getElementById('con-bar').style.width =
-        data.Conservative.percent + '%';
+      data.ridings.forEach(riding => {
+        const card = document.createElement('div');
+        card.className = 'results';
 
-      document.getElementById('ndp-percent').textContent =
-        data.NDP.percent + '%';
-      document.getElementById('ndp-votes').textContent =
-        '(' + data.NDP.votes.toLocaleString() + ')';
-      document.getElementById('ndp-bar').style.width =
-        data.NDP.percent + '%';
+        const rowsHtml = (riding.parties || []).map(party => {
+          const meta = PARTY_META[party.party] || PARTY_META.Other;
+          const pct = Number(party.percent) || 0;
+          const votes = Number(party.votes) || 0;
 
-      document.getElementById('grn-percent').textContent =
-        data.Green.percent + '%';
-      document.getElementById('grn-votes').textContent =
-        '(' + data.Green.votes.toLocaleString() + ')';
-      document.getElementById('grn-bar').style.width =
-        data.Green.percent + '%';
+          return `
+            <div class="party-row">
+              <img src="${meta.logo}" class="party-logo" alt="${party.party}">
+              <div class="info">
+                <div class="topline">
+                  <span class="party-name">${party.candidate}</span>
+                  <span class="highlight">${pct}%</span>
+                  <span class="vote">(${votes.toLocaleString()})</span>
+                </div>
+                <div class="bar">
+                  <div class="bar-fill" style="width: ${pct}%; background-color: ${meta.color};"></div>
+                </div>
+              </div>
+            </div>
+          `;
+        }).join('');
 
-      document.getElementById('oth-percent').textContent =
-        data.Other.percent + '%';
-      document.getElementById('oth-votes').textContent =
-        '(' + data.Other.votes.toLocaleString() + ')';
-      document.getElementById('oth-bar').style.width =
-        data.Other.percent + '%';
+        const polls = riding.pollsReporting || { reported: 0, total: 0, percent: 0 };
+        const turnout = riding.turnout || { votes: 0, electors: 0, percent: 0 };
 
-      document.getElementById('polls-reporting').textContent =
-        `${data.pollsReporting.reported} of ${data.pollsReporting.total} (${data.pollsReporting.percent}%)`;
+        card.innerHTML = `
+          <h2 class="title">${riding.name} Results</h2>
+          ${rowsHtml}
+          <p class="updated"><b>Percent of the Vote</b> (Number of Votes)</p>
+          <p class="updated">Polls Reporting: ${polls.reported} of ${polls.total} (${polls.percent}%)</p>
+          <p class="updated">Turnout: ${Number(turnout.votes).toLocaleString()} of ${Number(turnout.electors).toLocaleString()} (${turnout.percent}%)</p>
+        `;
 
-      document.getElementById('turnout').textContent =
-        `${data.turnout.votes.toLocaleString()} of ${data.turnout.electors.toLocaleString()} (${data.turnout.percent}%)`;
-    });
+        container.appendChild(card);
+      });
+    })
+    .catch(err => console.error('Error loading results.json:', err));
 }
 
 updateResults();
