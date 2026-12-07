@@ -1,7 +1,10 @@
 const fs = require('fs');
 
-const html = fs.readFileSync('sample.html', 'utf8');
+const response = await fetch(
+  'https://enr.elections.ca/ElectoralDistricts.aspx?ed=2393&lang=e'
+);
 
+const html = await response.text();
 function extractVotes(partyName) {
   const rowRegex = new RegExp(
     `<td class="td_firstcolumn[^"]*">(?:<strong>)?${partyName}(?:<\\/strong>)?<\\/td>[\\s\\S]*?<td class="td_numeric[^"]*">(.*?)<\\/td>`,
