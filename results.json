@@ -244,46 +244,46 @@
     },
     {
       "name": "Yorkton-Melville",
-      "lastChanged": "2026-12-08T07:28:33.130Z",
+      "lastChanged": "2026-12-08T07:39:45.845Z",
       "pollsReporting": {
-        "reported": 191,
+        "reported": 194,
         "total": 198,
-        "percent": 96.46
+        "percent": 97.98
       },
       "turnout": {
-        "votes": 23068,
+        "votes": 23153,
         "electors": 55015,
-        "percent": 41.93
+        "percent": 42.08
       },
       "parties": [
         {
           "candidate": "Nelson Pohl",
           "party": "Conservative",
-          "votes": 14493,
-          "percent": 62.8
+          "votes": 14496,
+          "percent": 62.6
         },
         {
           "candidate": "Aaron Kienle",
           "party": "Liberal",
-          "votes": 6475,
-          "percent": 28.1
+          "votes": 6541,
+          "percent": 28.3
         },
         {
           "candidate": "Tammy Bobyk-Jacquemart",
           "party": "NDP",
-          "votes": 1399,
+          "votes": 1410,
           "percent": 6.1
         },
         {
           "candidate": "Valerie Brooks",
           "party": "Green",
-          "votes": 350,
+          "votes": 352,
           "percent": 1.5
         },
         {
           "candidate": "All Others",
           "party": "Other",
-          "votes": 351,
+          "votes": 354,
           "percent": 1.5
         }
       ]
