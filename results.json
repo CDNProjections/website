@@ -2,46 +2,46 @@
   "ridings": [
     {
       "name": "Brantford-Brant South",
-      "lastChanged": "2026-12-08T05:56:29.526Z",
+      "lastChanged": "2026-12-08T05:57:32.559Z",
       "pollsReporting": {
-        "reported": 219,
+        "reported": 220,
         "total": 225,
-        "percent": 97.33
+        "percent": 97.78
       },
       "turnout": {
-        "votes": 38497,
+        "votes": 38647,
         "electors": 104008,
-        "percent": 37.01
+        "percent": 37.16
       },
       "parties": [
         {
           "candidate": "Joy O'Donnell",
           "party": "Liberal",
-          "votes": 17152,
-          "percent": 44.6
+          "votes": 17206,
+          "percent": 44.5
         },
         {
           "candidate": "Kevin Davis",
           "party": "Conservative",
-          "votes": 13259,
-          "percent": 34.4
+          "votes": 13334,
+          "percent": 34.5
         },
         {
           "candidate": "Brad Ward",
           "party": "NDP",
-          "votes": 1163,
+          "votes": 1164,
           "percent": 3
         },
         {
           "candidate": "Kathryn Kissinger",
           "party": "Green",
-          "votes": 379,
+          "votes": 380,
           "percent": 1
         },
         {
           "candidate": "All Others",
           "party": "Other",
-          "votes": 6544,
+          "votes": 6563,
           "percent": 17
         }
       ]
@@ -146,53 +146,53 @@
     },
     {
       "name": "Saint-Hyacinthe-Bagot-Acton",
-      "lastChanged": "2026-12-08T05:54:25.992Z",
+      "lastChanged": "2026-12-08T05:57:32.803Z",
       "pollsReporting": {
-        "reported": 230,
+        "reported": 231,
         "total": 232,
-        "percent": 99.14
+        "percent": 99.57
       },
       "turnout": {
-        "votes": 33031,
+        "votes": 33358,
         "electors": 85178,
-        "percent": 38.78
+        "percent": 39.16
       },
       "parties": [
         {
           "candidate": "Caroline Émond",
           "party": "Bloc",
-          "votes": 11501,
-          "percent": 34.8
+          "votes": 11640,
+          "percent": 34.9
         },
         {
           "candidate": "Chantal Soucy",
           "party": "Liberal",
-          "votes": 15660,
-          "percent": 47.4
+          "votes": 15790,
+          "percent": 47.3
         },
         {
           "candidate": "Luc Brodeur-Jourdain",
           "party": "Conservative",
-          "votes": 4774,
-          "percent": 14.5
+          "votes": 4820,
+          "percent": 14.4
         },
         {
           "candidate": "Mathieu Boisvert",
           "party": "NDP",
-          "votes": 524,
+          "votes": 529,
           "percent": 1.6
         },
         {
           "candidate": "Martin Grenier",
           "party": "Green",
-          "votes": 456,
+          "votes": 463,
           "percent": 1.4
         },
         {
           "candidate": "All Others",
           "party": "Other",
           "votes": 116,
-          "percent": 0.4
+          "percent": 0.3
         }
       ]
     },
