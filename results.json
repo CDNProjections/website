@@ -94,53 +94,53 @@
     },
     {
       "name": "Rosemont-La Petite-Patrie",
-      "lastChanged": "2026-12-08T03:12:01.359Z",
+      "lastChanged": "2026-12-08T03:15:06.846Z",
       "pollsReporting": {
-        "reported": 5,
+        "reported": 8,
         "total": 215,
-        "percent": 2.33
+        "percent": 3.72
       },
       "turnout": {
-        "votes": 411,
+        "votes": 638,
         "electors": 83577,
-        "percent": 0.49
+        "percent": 0.76
       },
       "parties": [
         {
           "candidate": "Jean-Sébastien Vallée",
           "party": "Liberal",
-          "votes": 124,
-          "percent": 30.2
+          "votes": 187,
+          "percent": 29.3
         },
         {
           "candidate": "Alexandre Curzi",
           "party": "Bloc",
-          "votes": 99,
-          "percent": 24.1
+          "votes": 152,
+          "percent": 23.8
         },
         {
           "candidate": "Osmar Llanos Martinez",
           "party": "Conservative",
-          "votes": 6,
-          "percent": 1.5
+          "votes": 11,
+          "percent": 1.7
         },
         {
           "candidate": "Pierre Céré",
           "party": "NDP",
-          "votes": 166,
-          "percent": 40.4
+          "votes": 268,
+          "percent": 42
         },
         {
           "candidate": "Yahia Ghzala",
           "party": "Green",
-          "votes": 8,
-          "percent": 1.9
+          "votes": 11,
+          "percent": 1.7
         },
         {
           "candidate": "All Others",
           "party": "Other",
-          "votes": 8,
-          "percent": 1.9
+          "votes": 9,
+          "percent": 1.4
         }
       ]
     },
