@@ -2,47 +2,47 @@
   "ridings": [
     {
       "name": "Brantford-Brant South",
-      "lastChanged": "2026-12-08T03:16:08.542Z",
+      "lastChanged": "2026-12-08T03:20:15.568Z",
       "pollsReporting": {
-        "reported": 15,
+        "reported": 20,
         "total": 225,
-        "percent": 6.67
+        "percent": 8.89
       },
       "turnout": {
-        "votes": 1885,
+        "votes": 2280,
         "electors": 104008,
-        "percent": 1.81
+        "percent": 2.19
       },
       "parties": [
         {
           "candidate": "Joy O'Donnell",
           "party": "Liberal",
-          "votes": 979,
-          "percent": 51.9
+          "votes": 1172,
+          "percent": 51.4
         },
         {
           "candidate": "Kevin Davis",
           "party": "Conservative",
-          "votes": 547,
-          "percent": 29
+          "votes": 669,
+          "percent": 29.3
         },
         {
           "candidate": "Brad Ward",
           "party": "NDP",
-          "votes": 60,
-          "percent": 3.2
+          "votes": 67,
+          "percent": 2.9
         },
         {
           "candidate": "Kathryn Kissinger",
           "party": "Green",
-          "votes": 20,
+          "votes": 24,
           "percent": 1.1
         },
         {
           "candidate": "All Others",
           "party": "Other",
-          "votes": 279,
-          "percent": 14.8
+          "votes": 348,
+          "percent": 15.3
         }
       ]
     },
@@ -244,46 +244,46 @@
     },
     {
       "name": "Yorkton-Melville",
-      "lastChanged": "2026-12-08T03:18:12.217Z",
+      "lastChanged": "2026-12-08T03:20:15.697Z",
       "pollsReporting": {
-        "reported": 45,
+        "reported": 50,
         "total": 198,
-        "percent": 22.73
+        "percent": 25.25
       },
       "turnout": {
-        "votes": 3590,
+        "votes": 4088,
         "electors": 55015,
-        "percent": 6.53
+        "percent": 7.43
       },
       "parties": [
         {
           "candidate": "Nelson Pohl",
           "party": "Conservative",
-          "votes": 2597,
-          "percent": 72.3
+          "votes": 2906,
+          "percent": 71.1
         },
         {
           "candidate": "Aaron Kienle",
           "party": "Liberal",
-          "votes": 690,
-          "percent": 19.2
+          "votes": 816,
+          "percent": 20
         },
         {
           "candidate": "Tammy Bobyk-Jacquemart",
           "party": "NDP",
-          "votes": 194,
-          "percent": 5.4
+          "votes": 238,
+          "percent": 5.8
         },
         {
           "candidate": "Valerie Brooks",
           "party": "Green",
-          "votes": 53,
+          "votes": 61,
           "percent": 1.5
         },
         {
           "candidate": "All Others",
           "party": "Other",
-          "votes": 56,
+          "votes": 67,
           "percent": 1.6
         }
       ]
