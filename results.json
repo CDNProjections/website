@@ -2,46 +2,46 @@
   "ridings": [
     {
       "name": "Brantford-Brant South",
-      "lastChanged": "2026-12-08T04:09:48.120Z",
+      "lastChanged": "2026-12-08T04:11:53.747Z",
       "pollsReporting": {
-        "reported": 135,
+        "reported": 140,
         "total": 225,
-        "percent": 60
+        "percent": 62.22
       },
       "turnout": {
-        "votes": 20711,
+        "votes": 21392,
         "electors": 104008,
-        "percent": 19.91
+        "percent": 20.57
       },
       "parties": [
         {
           "candidate": "Joy O'Donnell",
           "party": "Liberal",
-          "votes": 9149,
+          "votes": 9452,
           "percent": 44.2
         },
         {
           "candidate": "Kevin Davis",
           "party": "Conservative",
-          "votes": 7194,
-          "percent": 34.7
+          "votes": 7438,
+          "percent": 34.8
         },
         {
           "candidate": "Brad Ward",
           "party": "NDP",
-          "votes": 687,
+          "votes": 708,
           "percent": 3.3
         },
         {
           "candidate": "Kathryn Kissinger",
           "party": "Green",
-          "votes": 193,
+          "votes": 197,
           "percent": 0.9
         },
         {
           "candidate": "All Others",
           "party": "Other",
-          "votes": 3488,
+          "votes": 3597,
           "percent": 16.8
         }
       ]
@@ -198,92 +198,92 @@
     },
     {
       "name": "Scarborough North",
-      "lastChanged": "2026-12-08T04:09:48.459Z",
+      "lastChanged": "2026-12-08T04:11:54.080Z",
       "pollsReporting": {
-        "reported": 160,
+        "reported": 165,
         "total": 205,
-        "percent": 78.05
+        "percent": 80.49
       },
       "turnout": {
-        "votes": 12265,
+        "votes": 12599,
         "electors": 77722,
-        "percent": 15.78
+        "percent": 16.21
       },
       "parties": [
         {
           "candidate": "James Li",
           "party": "Liberal",
-          "votes": 8953,
+          "votes": 9203,
           "percent": 73
         },
         {
           "candidate": "Dameon Halstead",
           "party": "Conservative",
-          "votes": 2031,
-          "percent": 16.6
+          "votes": 2081,
+          "percent": 16.5
         },
         {
           "candidate": "Kingsley Kwok",
           "party": "NDP",
-          "votes": 965,
+          "votes": 990,
           "percent": 7.9
         },
         {
           "candidate": "Victoria Jewt",
           "party": "Green",
-          "votes": 183,
+          "votes": 189,
           "percent": 1.5
         },
         {
           "candidate": "All Others",
           "party": "Other",
-          "votes": 133,
+          "votes": 136,
           "percent": 1.1
         }
       ]
     },
     {
       "name": "Yorkton-Melville",
-      "lastChanged": "2026-12-08T04:08:45.728Z",
+      "lastChanged": "2026-12-08T04:11:54.162Z",
       "pollsReporting": {
-        "reported": 127,
+        "reported": 130,
         "total": 198,
-        "percent": 64.14
+        "percent": 65.66
       },
       "turnout": {
-        "votes": 11552,
+        "votes": 11840,
         "electors": 55015,
-        "percent": 21
+        "percent": 21.52
       },
       "parties": [
         {
           "candidate": "Nelson Pohl",
           "party": "Conservative",
-          "votes": 7861,
-          "percent": 68
+          "votes": 8059,
+          "percent": 68.1
         },
         {
           "candidate": "Aaron Kienle",
           "party": "Liberal",
-          "votes": 2627,
+          "votes": 2692,
           "percent": 22.7
         },
         {
           "candidate": "Tammy Bobyk-Jacquemart",
           "party": "NDP",
-          "votes": 700,
+          "votes": 720,
           "percent": 6.1
         },
         {
           "candidate": "Valerie Brooks",
           "party": "Green",
-          "votes": 194,
+          "votes": 197,
           "percent": 1.7
         },
         {
           "candidate": "All Others",
           "party": "Other",
-          "votes": 170,
+          "votes": 172,
           "percent": 1.5
         }
       ]
