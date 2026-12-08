@@ -94,104 +94,104 @@
     },
     {
       "name": "Rosemont-La Petite-Patrie",
-      "lastChanged": "2026-12-08T04:49:30.110Z",
+      "lastChanged": "2026-12-08T04:53:39.562Z",
       "pollsReporting": {
-        "reported": 187,
+        "reported": 189,
         "total": 215,
-        "percent": 86.98
+        "percent": 87.91
       },
       "turnout": {
-        "votes": 26891,
+        "votes": 27144,
         "electors": 83577,
-        "percent": 32.18
+        "percent": 32.48
       },
       "parties": [
         {
           "candidate": "Jean-Sébastien Vallée",
           "party": "Liberal",
-          "votes": 7026,
+          "votes": 7093,
           "percent": 26.1
         },
         {
           "candidate": "Alexandre Curzi",
           "party": "Bloc",
-          "votes": 6739,
+          "votes": 6819,
           "percent": 25.1
         },
         {
           "candidate": "Osmar Llanos Martinez",
           "party": "Conservative",
-          "votes": 438,
+          "votes": 442,
           "percent": 1.6
         },
         {
           "candidate": "Pierre Céré",
           "party": "NDP",
-          "votes": 12107,
+          "votes": 12206,
           "percent": 45
         },
         {
           "candidate": "Yahia Ghzala",
           "party": "Green",
-          "votes": 406,
+          "votes": 407,
           "percent": 1.5
         },
         {
           "candidate": "All Others",
           "party": "Other",
-          "votes": 175,
+          "votes": 177,
           "percent": 0.7
         }
       ]
     },
     {
       "name": "Saint-Hyacinthe-Bagot-Acton",
-      "lastChanged": "2026-12-08T04:47:24.677Z",
+      "lastChanged": "2026-12-08T04:53:39.642Z",
       "pollsReporting": {
-        "reported": 221,
+        "reported": 222,
         "total": 232,
-        "percent": 95.26
+        "percent": 95.69
       },
       "turnout": {
-        "votes": 25962,
+        "votes": 26658,
         "electors": 85178,
-        "percent": 30.48
+        "percent": 31.3
       },
       "parties": [
         {
           "candidate": "Caroline Émond",
           "party": "Bloc",
-          "votes": 9039,
-          "percent": 34.8
+          "votes": 9254,
+          "percent": 34.7
         },
         {
           "candidate": "Chantal Soucy",
           "party": "Liberal",
-          "votes": 11971,
-          "percent": 46.1
+          "votes": 12339,
+          "percent": 46.3
         },
         {
           "candidate": "Luc Brodeur-Jourdain",
           "party": "Conservative",
-          "votes": 4038,
-          "percent": 15.6
+          "votes": 4132,
+          "percent": 15.5
         },
         {
           "candidate": "Mathieu Boisvert",
           "party": "NDP",
-          "votes": 430,
-          "percent": 1.7
+          "votes": 438,
+          "percent": 1.6
         },
         {
           "candidate": "Martin Grenier",
           "party": "Green",
-          "votes": 387,
+          "votes": 396,
           "percent": 1.5
         },
         {
           "candidate": "All Others",
           "party": "Other",
-          "votes": 97,
+          "votes": 99,
           "percent": 0.4
         }
       ]
