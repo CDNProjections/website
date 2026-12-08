@@ -48,46 +48,46 @@
     },
     {
       "name": "Laurier-Sainte-Marie",
-      "lastChanged": "2026-12-08T03:59:19.811Z",
+      "lastChanged": "2026-12-08T04:01:25.654Z",
       "pollsReporting": {
-        "reported": 70,
+        "reported": 75,
         "total": 204,
-        "percent": 34.31
+        "percent": 36.76
       },
       "turnout": {
-        "votes": 5604,
+        "votes": 6125,
         "electors": 84547,
-        "percent": 6.63
+        "percent": 7.24
       },
       "parties": [
         {
           "candidate": "Guy Cormier",
           "party": "Liberal",
-          "votes": 2007,
-          "percent": 35.8
+          "votes": 2185,
+          "percent": 35.7
         },
         {
           "candidate": "Zumretay Arkin",
           "party": "Bloc",
-          "votes": 943,
-          "percent": 16.8
+          "votes": 1033,
+          "percent": 16.9
         },
         {
           "candidate": "Mathieu Fournier",
           "party": "Conservative",
-          "votes": 203,
-          "percent": 3.6
+          "votes": 214,
+          "percent": 3.5
         },
         {
           "candidate": "Nimâ Machouf",
           "party": "NDP",
-          "votes": 2359,
-          "percent": 42.1
+          "votes": 2596,
+          "percent": 42.4
         },
         {
           "candidate": "All Others",
           "party": "Other",
-          "votes": 92,
+          "votes": 97,
           "percent": 1.6
         }
       ]
@@ -198,46 +198,46 @@
     },
     {
       "name": "Scarborough North",
-      "lastChanged": "2026-12-08T03:59:20.056Z",
+      "lastChanged": "2026-12-08T04:01:25.900Z",
       "pollsReporting": {
-        "reported": 115,
+        "reported": 125,
         "total": 205,
-        "percent": 56.1
+        "percent": 60.98
       },
       "turnout": {
-        "votes": 9667,
+        "votes": 10216,
         "electors": 77722,
-        "percent": 12.44
+        "percent": 13.14
       },
       "parties": [
         {
           "candidate": "James Li",
           "party": "Liberal",
-          "votes": 7131,
-          "percent": 73.8
+          "votes": 7510,
+          "percent": 73.5
         },
         {
           "candidate": "Dameon Halstead",
           "party": "Conservative",
-          "votes": 1532,
-          "percent": 15.8
+          "votes": 1642,
+          "percent": 16.1
         },
         {
           "candidate": "Kingsley Kwok",
           "party": "NDP",
-          "votes": 754,
-          "percent": 7.8
+          "votes": 803,
+          "percent": 7.9
         },
         {
           "candidate": "Victoria Jewt",
           "party": "Green",
-          "votes": 145,
+          "votes": 151,
           "percent": 1.5
         },
         {
           "candidate": "All Others",
           "party": "Other",
-          "votes": 105,
+          "votes": 110,
           "percent": 1.1
         }
       ]
