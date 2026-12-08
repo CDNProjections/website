@@ -48,98 +48,98 @@
     },
     {
       "name": "Laurier-Sainte-Marie",
-      "lastChanged": "2026-12-08T04:40:08.777Z",
+      "lastChanged": "2026-12-08T04:41:11.626Z",
       "pollsReporting": {
-        "reported": 140,
+        "reported": 145,
         "total": 204,
-        "percent": 68.63
+        "percent": 71.08
       },
       "turnout": {
-        "votes": 12292,
+        "votes": 12752,
         "electors": 84547,
-        "percent": 14.54
+        "percent": 15.08
       },
       "parties": [
         {
           "candidate": "Guy Cormier",
           "party": "Liberal",
-          "votes": 4168,
-          "percent": 33.9
+          "votes": 4331,
+          "percent": 34
         },
         {
           "candidate": "Zumretay Arkin",
           "party": "Bloc",
-          "votes": 1906,
-          "percent": 15.5
+          "votes": 1961,
+          "percent": 15.4
         },
         {
           "candidate": "Mathieu Fournier",
           "party": "Conservative",
-          "votes": 393,
+          "votes": 409,
           "percent": 3.2
         },
         {
           "candidate": "Nimâ Machouf",
           "party": "NDP",
-          "votes": 5662,
+          "votes": 5883,
           "percent": 46.1
         },
         {
           "candidate": "All Others",
           "party": "Other",
-          "votes": 163,
+          "votes": 168,
           "percent": 1.3
         }
       ]
     },
     {
       "name": "Rosemont-La Petite-Patrie",
-      "lastChanged": "2026-12-08T04:37:00.545Z",
+      "lastChanged": "2026-12-08T04:41:11.708Z",
       "pollsReporting": {
-        "reported": 180,
+        "reported": 183,
         "total": 215,
-        "percent": 83.72
+        "percent": 85.12
       },
       "turnout": {
-        "votes": 24801,
+        "votes": 25467,
         "electors": 83577,
-        "percent": 29.67
+        "percent": 30.47
       },
       "parties": [
         {
           "candidate": "Jean-Sébastien Vallée",
           "party": "Liberal",
-          "votes": 6384,
-          "percent": 25.7
+          "votes": 6576,
+          "percent": 25.8
         },
         {
           "candidate": "Alexandre Curzi",
           "party": "Bloc",
-          "votes": 6069,
-          "percent": 24.5
+          "votes": 6268,
+          "percent": 24.6
         },
         {
           "candidate": "Osmar Llanos Martinez",
           "party": "Conservative",
-          "votes": 404,
+          "votes": 413,
           "percent": 1.6
         },
         {
           "candidate": "Pierre Céré",
           "party": "NDP",
-          "votes": 11406,
-          "percent": 46
+          "votes": 11656,
+          "percent": 45.8
         },
         {
           "candidate": "Yahia Ghzala",
           "party": "Green",
-          "votes": 374,
+          "votes": 384,
           "percent": 1.5
         },
         {
           "candidate": "All Others",
           "party": "Other",
-          "votes": 164,
+          "votes": 170,
           "percent": 0.7
         }
       ]
