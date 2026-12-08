@@ -48,46 +48,46 @@
     },
     {
       "name": "Laurier-Sainte-Marie",
-      "lastChanged": "2026-12-08T04:51:33.860Z",
+      "lastChanged": "2026-12-08T04:52:36.705Z",
       "pollsReporting": {
-        "reported": 170,
+        "reported": 174,
         "total": 204,
-        "percent": 83.33
+        "percent": 85.29
       },
       "turnout": {
-        "votes": 15557,
+        "votes": 15783,
         "electors": 84547,
-        "percent": 18.4
+        "percent": 18.67
       },
       "parties": [
         {
           "candidate": "Guy Cormier",
           "party": "Liberal",
-          "votes": 5129,
-          "percent": 33
+          "votes": 5199,
+          "percent": 32.9
         },
         {
           "candidate": "Zumretay Arkin",
           "party": "Bloc",
-          "votes": 2393,
-          "percent": 15.4
+          "votes": 2443,
+          "percent": 15.5
         },
         {
           "candidate": "Mathieu Fournier",
           "party": "Conservative",
-          "votes": 460,
+          "votes": 475,
           "percent": 3
         },
         {
           "candidate": "Nimâ Machouf",
           "party": "NDP",
-          "votes": 7372,
-          "percent": 47.4
+          "votes": 7462,
+          "percent": 47.3
         },
         {
           "candidate": "All Others",
           "party": "Other",
-          "votes": 203,
+          "votes": 204,
           "percent": 1.3
         }
       ]
@@ -198,40 +198,40 @@
     },
     {
       "name": "Scarborough North",
-      "lastChanged": "2026-12-08T04:45:21.098Z",
+      "lastChanged": "2026-12-08T04:52:36.949Z",
       "pollsReporting": {
-        "reported": 202,
+        "reported": 203,
         "total": 205,
-        "percent": 98.54
+        "percent": 99.02
       },
       "turnout": {
-        "votes": 15009,
+        "votes": 15126,
         "electors": 77722,
-        "percent": 19.31
+        "percent": 19.46
       },
       "parties": [
         {
           "candidate": "James Li",
           "party": "Liberal",
-          "votes": 10928,
-          "percent": 72.8
+          "votes": 11029,
+          "percent": 72.9
         },
         {
           "candidate": "Dameon Halstead",
           "party": "Conservative",
-          "votes": 2547,
-          "percent": 17
+          "votes": 2561,
+          "percent": 16.9
         },
         {
           "candidate": "Kingsley Kwok",
           "party": "NDP",
           "votes": 1171,
-          "percent": 7.8
+          "percent": 7.7
         },
         {
           "candidate": "Victoria Jewt",
           "party": "Green",
-          "votes": 214,
+          "votes": 216,
           "percent": 1.4
         },
         {
@@ -244,34 +244,34 @@
     },
     {
       "name": "Yorkton-Melville",
-      "lastChanged": "2026-12-08T04:45:21.180Z",
+      "lastChanged": "2026-12-08T04:52:37.036Z",
       "pollsReporting": {
-        "reported": 172,
+        "reported": 173,
         "total": 198,
-        "percent": 86.87
+        "percent": 87.37
       },
       "turnout": {
-        "votes": 20991,
+        "votes": 21058,
         "electors": 55015,
-        "percent": 38.16
+        "percent": 38.28
       },
       "parties": [
         {
           "candidate": "Nelson Pohl",
           "party": "Conservative",
-          "votes": 13451,
+          "votes": 13503,
           "percent": 64.1
         },
         {
           "candidate": "Aaron Kienle",
           "party": "Liberal",
-          "votes": 5743,
-          "percent": 27.4
+          "votes": 5753,
+          "percent": 27.3
         },
         {
           "candidate": "Tammy Bobyk-Jacquemart",
           "party": "NDP",
-          "votes": 1210,
+          "votes": 1215,
           "percent": 5.8
         },
         {
