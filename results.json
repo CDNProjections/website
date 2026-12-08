@@ -94,53 +94,53 @@
     },
     {
       "name": "Rosemont-La Petite-Patrie",
-      "lastChanged": "2026-12-08T03:33:09.537Z",
+      "lastChanged": "2026-12-08T03:34:12.280Z",
       "pollsReporting": {
-        "reported": 50,
+        "reported": 55,
         "total": 215,
-        "percent": 23.26
+        "percent": 25.58
       },
       "turnout": {
-        "votes": 5290,
+        "votes": 5821,
         "electors": 83577,
-        "percent": 6.33
+        "percent": 6.96
       },
       "parties": [
         {
           "candidate": "Jean-Sébastien Vallée",
           "party": "Liberal",
-          "votes": 1608,
-          "percent": 30.4
+          "votes": 1748,
+          "percent": 30
         },
         {
           "candidate": "Alexandre Curzi",
           "party": "Bloc",
-          "votes": 1370,
-          "percent": 25.9
+          "votes": 1466,
+          "percent": 25.2
         },
         {
           "candidate": "Osmar Llanos Martinez",
           "party": "Conservative",
-          "votes": 97,
+          "votes": 106,
           "percent": 1.8
         },
         {
           "candidate": "Pierre Céré",
           "party": "NDP",
-          "votes": 2083,
-          "percent": 39.4
+          "votes": 2354,
+          "percent": 40.4
         },
         {
           "candidate": "Yahia Ghzala",
           "party": "Green",
-          "votes": 73,
-          "percent": 1.4
+          "votes": 86,
+          "percent": 1.5
         },
         {
           "candidate": "All Others",
           "party": "Other",
-          "votes": 59,
-          "percent": 1.1
+          "votes": 61,
+          "percent": 1
         }
       ]
     },
@@ -198,92 +198,92 @@
     },
     {
       "name": "Scarborough North",
-      "lastChanged": "2026-12-08T03:33:09.705Z",
+      "lastChanged": "2026-12-08T03:34:12.445Z",
       "pollsReporting": {
-        "reported": 40,
+        "reported": 45,
         "total": 205,
-        "percent": 19.51
+        "percent": 21.95
       },
       "turnout": {
-        "votes": 4453,
+        "votes": 4948,
         "electors": 77722,
-        "percent": 5.73
+        "percent": 6.37
       },
       "parties": [
         {
           "candidate": "James Li",
           "party": "Liberal",
-          "votes": 3335,
-          "percent": 74.9
+          "votes": 3710,
+          "percent": 75
         },
         {
           "candidate": "Dameon Halstead",
           "party": "Conservative",
-          "votes": 657,
-          "percent": 14.8
+          "votes": 724,
+          "percent": 14.6
         },
         {
           "candidate": "Kingsley Kwok",
           "party": "NDP",
-          "votes": 333,
-          "percent": 7.5
+          "votes": 379,
+          "percent": 7.7
         },
         {
           "candidate": "Victoria Jewt",
           "party": "Green",
-          "votes": 83,
-          "percent": 1.9
+          "votes": 90,
+          "percent": 1.8
         },
         {
           "candidate": "All Others",
           "party": "Other",
           "votes": 45,
-          "percent": 1
+          "percent": 0.9
         }
       ]
     },
     {
       "name": "Yorkton-Melville",
-      "lastChanged": "2026-12-08T03:32:06.871Z",
+      "lastChanged": "2026-12-08T03:34:12.528Z",
       "pollsReporting": {
-        "reported": 75,
+        "reported": 78,
         "total": 198,
-        "percent": 37.88
+        "percent": 39.39
       },
       "turnout": {
-        "votes": 6319,
+        "votes": 6573,
         "electors": 55015,
-        "percent": 11.49
+        "percent": 11.95
       },
       "parties": [
         {
           "candidate": "Nelson Pohl",
           "party": "Conservative",
-          "votes": 4458,
+          "votes": 4636,
           "percent": 70.5
         },
         {
           "candidate": "Aaron Kienle",
           "party": "Liberal",
-          "votes": 1308,
-          "percent": 20.7
+          "votes": 1372,
+          "percent": 20.9
         },
         {
           "candidate": "Tammy Bobyk-Jacquemart",
           "party": "NDP",
-          "votes": 360,
-          "percent": 5.7
+          "votes": 369,
+          "percent": 5.6
         },
         {
           "candidate": "Valerie Brooks",
           "party": "Green",
           "votes": 93,
-          "percent": 1.5
+          "percent": 1.4
         },
         {
           "candidate": "All Others",
           "party": "Other",
-          "votes": 100,
+          "votes": 103,
           "percent": 1.6
         }
       ]
