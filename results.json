@@ -2,47 +2,47 @@
   "ridings": [
     {
       "name": "Brantford-Brant South",
-      "lastChanged": "2026-12-08T03:26:52.020Z",
+      "lastChanged": "2026-12-08T03:30:00.488Z",
       "pollsReporting": {
-        "reported": 27,
+        "reported": 30,
         "total": 225,
-        "percent": 12
+        "percent": 13.33
       },
       "turnout": {
-        "votes": 3167,
+        "votes": 3748,
         "electors": 104008,
-        "percent": 3.04
+        "percent": 3.6
       },
       "parties": [
         {
           "candidate": "Joy O'Donnell",
           "party": "Liberal",
-          "votes": 1568,
-          "percent": 49.5
+          "votes": 1814,
+          "percent": 48.4
         },
         {
           "candidate": "Kevin Davis",
           "party": "Conservative",
-          "votes": 979,
-          "percent": 30.9
+          "votes": 1200,
+          "percent": 32
         },
         {
           "candidate": "Brad Ward",
           "party": "NDP",
-          "votes": 88,
-          "percent": 2.8
+          "votes": 108,
+          "percent": 2.9
         },
         {
           "candidate": "Kathryn Kissinger",
           "party": "Green",
-          "votes": 33,
-          "percent": 1
+          "votes": 40,
+          "percent": 1.1
         },
         {
           "candidate": "All Others",
           "party": "Other",
-          "votes": 499,
-          "percent": 15.8
+          "votes": 586,
+          "percent": 15.6
         }
       ]
     },
@@ -94,104 +94,104 @@
     },
     {
       "name": "Rosemont-La Petite-Patrie",
-      "lastChanged": "2026-12-08T03:27:55.025Z",
+      "lastChanged": "2026-12-08T03:30:00.680Z",
       "pollsReporting": {
-        "reported": 40,
+        "reported": 44,
         "total": 215,
-        "percent": 18.6
+        "percent": 20.47
       },
       "turnout": {
-        "votes": 3762,
+        "votes": 4264,
         "electors": 83577,
-        "percent": 4.5
+        "percent": 5.1
       },
       "parties": [
         {
           "candidate": "Jean-Sébastien Vallée",
           "party": "Liberal",
-          "votes": 1098,
-          "percent": 29.2
+          "votes": 1283,
+          "percent": 30.1
         },
         {
           "candidate": "Alexandre Curzi",
           "party": "Bloc",
-          "votes": 952,
-          "percent": 25.3
+          "votes": 1087,
+          "percent": 25.5
         },
         {
           "candidate": "Osmar Llanos Martinez",
           "party": "Conservative",
-          "votes": 76,
-          "percent": 2
+          "votes": 79,
+          "percent": 1.9
         },
         {
           "candidate": "Pierre Céré",
           "party": "NDP",
-          "votes": 1537,
-          "percent": 40.9
+          "votes": 1705,
+          "percent": 40
         },
         {
           "candidate": "Yahia Ghzala",
           "party": "Green",
-          "votes": 50,
-          "percent": 1.3
+          "votes": 59,
+          "percent": 1.4
         },
         {
           "candidate": "All Others",
           "party": "Other",
-          "votes": 49,
-          "percent": 1.3
+          "votes": 51,
+          "percent": 1.2
         }
       ]
     },
     {
       "name": "Saint-Hyacinthe-Bagot-Acton",
-      "lastChanged": "2026-12-08T03:28:57.935Z",
+      "lastChanged": "2026-12-08T03:30:00.770Z",
       "pollsReporting": {
-        "reported": 85,
+        "reported": 90,
         "total": 232,
-        "percent": 36.64
+        "percent": 38.79
       },
       "turnout": {
-        "votes": 6476,
+        "votes": 7319,
         "electors": 85178,
-        "percent": 7.6
+        "percent": 8.59
       },
       "parties": [
         {
           "candidate": "Caroline Émond",
           "party": "Bloc",
-          "votes": 2264,
+          "votes": 2565,
           "percent": 35
         },
         {
           "candidate": "Chantal Soucy",
           "party": "Liberal",
-          "votes": 2971,
-          "percent": 45.9
+          "votes": 3417,
+          "percent": 46.7
         },
         {
           "candidate": "Luc Brodeur-Jourdain",
           "party": "Conservative",
-          "votes": 1003,
-          "percent": 15.5
+          "votes": 1080,
+          "percent": 14.8
         },
         {
           "candidate": "Mathieu Boisvert",
           "party": "NDP",
-          "votes": 105,
+          "votes": 117,
           "percent": 1.6
         },
         {
           "candidate": "Martin Grenier",
           "party": "Green",
-          "votes": 104,
-          "percent": 1.6
+          "votes": 110,
+          "percent": 1.5
         },
         {
           "candidate": "All Others",
           "party": "Other",
-          "votes": 29,
+          "votes": 30,
           "percent": 0.4
         }
       ]
@@ -244,41 +244,41 @@
     },
     {
       "name": "Yorkton-Melville",
-      "lastChanged": "2026-12-08T03:28:58.104Z",
+      "lastChanged": "2026-12-08T03:30:00.939Z",
       "pollsReporting": {
-        "reported": 69,
+        "reported": 70,
         "total": 198,
-        "percent": 34.85
+        "percent": 35.35
       },
       "turnout": {
-        "votes": 5679,
+        "votes": 5750,
         "electors": 55015,
-        "percent": 10.32
+        "percent": 10.45
       },
       "parties": [
         {
           "candidate": "Nelson Pohl",
           "party": "Conservative",
-          "votes": 4013,
+          "votes": 4063,
           "percent": 70.7
         },
         {
           "candidate": "Aaron Kienle",
           "party": "Liberal",
-          "votes": 1169,
-          "percent": 20.6
+          "votes": 1189,
+          "percent": 20.7
         },
         {
           "candidate": "Tammy Bobyk-Jacquemart",
           "party": "NDP",
-          "votes": 322,
-          "percent": 5.7
+          "votes": 323,
+          "percent": 5.6
         },
         {
           "candidate": "Valerie Brooks",
           "party": "Green",
           "votes": 83,
-          "percent": 1.5
+          "percent": 1.4
         },
         {
           "candidate": "All Others",
