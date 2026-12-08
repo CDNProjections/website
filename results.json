@@ -2,92 +2,92 @@
   "ridings": [
     {
       "name": "Brantford-Brant South",
-      "lastChanged": "2026-12-08T03:38:23.245Z",
+      "lastChanged": "2026-12-08T03:40:28.833Z",
       "pollsReporting": {
-        "reported": 50,
+        "reported": 55,
         "total": 225,
-        "percent": 22.22
+        "percent": 24.44
       },
       "turnout": {
-        "votes": 6341,
+        "votes": 7070,
         "electors": 104008,
-        "percent": 6.1
+        "percent": 6.8
       },
       "parties": [
         {
           "candidate": "Joy O'Donnell",
           "party": "Liberal",
-          "votes": 2837,
-          "percent": 44.7
+          "votes": 3123,
+          "percent": 44.2
         },
         {
           "candidate": "Kevin Davis",
           "party": "Conservative",
-          "votes": 2143,
-          "percent": 33.8
+          "votes": 2439,
+          "percent": 34.5
         },
         {
           "candidate": "Brad Ward",
           "party": "NDP",
-          "votes": 214,
+          "votes": 237,
           "percent": 3.4
         },
         {
           "candidate": "Kathryn Kissinger",
           "party": "Green",
-          "votes": 62,
-          "percent": 1
+          "votes": 67,
+          "percent": 0.9
         },
         {
           "candidate": "All Others",
           "party": "Other",
-          "votes": 1085,
-          "percent": 17.1
+          "votes": 1204,
+          "percent": 17
         }
       ]
     },
     {
       "name": "Laurier-Sainte-Marie",
-      "lastChanged": "2026-12-08T03:38:23.327Z",
+      "lastChanged": "2026-12-08T03:40:28.916Z",
       "pollsReporting": {
-        "reported": 40,
+        "reported": 41,
         "total": 204,
-        "percent": 19.61
+        "percent": 20.1
       },
       "turnout": {
-        "votes": 2890,
+        "votes": 2937,
         "electors": 84547,
-        "percent": 3.42
+        "percent": 3.47
       },
       "parties": [
         {
           "candidate": "Guy Cormier",
           "party": "Liberal",
-          "votes": 1072,
-          "percent": 37.1
+          "votes": 1086,
+          "percent": 37
         },
         {
           "candidate": "Zumretay Arkin",
           "party": "Bloc",
-          "votes": 498,
-          "percent": 17.2
+          "votes": 508,
+          "percent": 17.3
         },
         {
           "candidate": "Mathieu Fournier",
           "party": "Conservative",
-          "votes": 109,
+          "votes": 111,
           "percent": 3.8
         },
         {
           "candidate": "Nimâ Machouf",
           "party": "NDP",
-          "votes": 1162,
+          "votes": 1182,
           "percent": 40.2
         },
         {
           "candidate": "All Others",
           "party": "Other",
-          "votes": 49,
+          "votes": 50,
           "percent": 1.7
         }
       ]
@@ -244,46 +244,46 @@
     },
     {
       "name": "Yorkton-Melville",
-      "lastChanged": "2026-12-08T03:37:20.906Z",
+      "lastChanged": "2026-12-08T03:40:29.241Z",
       "pollsReporting": {
-        "reported": 85,
+        "reported": 88,
         "total": 198,
-        "percent": 42.93
+        "percent": 44.44
       },
       "turnout": {
-        "votes": 7351,
+        "votes": 7821,
         "electors": 55015,
-        "percent": 13.36
+        "percent": 14.22
       },
       "parties": [
         {
           "candidate": "Nelson Pohl",
           "party": "Conservative",
-          "votes": 5116,
+          "votes": 5446,
           "percent": 69.6
         },
         {
           "candidate": "Aaron Kienle",
           "party": "Liberal",
-          "votes": 1572,
+          "votes": 1676,
           "percent": 21.4
         },
         {
           "candidate": "Tammy Bobyk-Jacquemart",
           "party": "NDP",
-          "votes": 435,
-          "percent": 5.9
+          "votes": 453,
+          "percent": 5.8
         },
         {
           "candidate": "Valerie Brooks",
           "party": "Green",
-          "votes": 111,
+          "votes": 121,
           "percent": 1.5
         },
         {
           "candidate": "All Others",
           "party": "Other",
-          "votes": 117,
+          "votes": 125,
           "percent": 1.6
         }
       ]
