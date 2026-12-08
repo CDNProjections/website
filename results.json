@@ -146,52 +146,52 @@
     },
     {
       "name": "Saint-Hyacinthe-Bagot-Acton",
-      "lastChanged": "2026-12-08T04:53:39.642Z",
+      "lastChanged": "2026-12-08T04:56:46.131Z",
       "pollsReporting": {
         "reported": 222,
         "total": 232,
         "percent": 95.69
       },
       "turnout": {
-        "votes": 26658,
+        "votes": 26571,
         "electors": 85178,
-        "percent": 31.3
+        "percent": 31.19
       },
       "parties": [
         {
           "candidate": "Caroline Émond",
           "party": "Bloc",
-          "votes": 9254,
+          "votes": 9214,
           "percent": 34.7
         },
         {
           "candidate": "Chantal Soucy",
           "party": "Liberal",
-          "votes": 12339,
+          "votes": 12307,
           "percent": 46.3
         },
         {
           "candidate": "Luc Brodeur-Jourdain",
           "party": "Conservative",
-          "votes": 4132,
+          "votes": 4114,
           "percent": 15.5
         },
         {
           "candidate": "Mathieu Boisvert",
           "party": "NDP",
-          "votes": 438,
+          "votes": 431,
           "percent": 1.6
         },
         {
           "candidate": "Martin Grenier",
           "party": "Green",
-          "votes": 396,
+          "votes": 405,
           "percent": 1.5
         },
         {
           "candidate": "All Others",
           "party": "Other",
-          "votes": 99,
+          "votes": 100,
           "percent": 0.4
         }
       ]
