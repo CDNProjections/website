@@ -48,46 +48,46 @@
     },
     {
       "name": "Laurier-Sainte-Marie",
-      "lastChanged": "2026-12-08T04:18:11.347Z",
+      "lastChanged": "2026-12-08T04:20:17.006Z",
       "pollsReporting": {
-        "reported": 100,
+        "reported": 105,
         "total": 204,
-        "percent": 49.02
+        "percent": 51.47
       },
       "turnout": {
-        "votes": 8829,
+        "votes": 9302,
         "electors": 84547,
-        "percent": 10.44
+        "percent": 11
       },
       "parties": [
         {
           "candidate": "Guy Cormier",
           "party": "Liberal",
-          "votes": 2928,
-          "percent": 33.2
+          "votes": 3051,
+          "percent": 32.8
         },
         {
           "candidate": "Zumretay Arkin",
           "party": "Bloc",
-          "votes": 1469,
+          "votes": 1540,
           "percent": 16.6
         },
         {
           "candidate": "Mathieu Fournier",
           "party": "Conservative",
-          "votes": 257,
-          "percent": 2.9
+          "votes": 265,
+          "percent": 2.8
         },
         {
           "candidate": "Nimâ Machouf",
           "party": "NDP",
-          "votes": 4045,
-          "percent": 45.8
+          "votes": 4311,
+          "percent": 46.3
         },
         {
           "candidate": "All Others",
           "party": "Other",
-          "votes": 130,
+          "votes": 135,
           "percent": 1.5
         }
       ]
