@@ -143,22 +143,20 @@ function extractTurnout(html) {
   };
 }
 
-function extractTotalValidVotes(html) {
+function extractTotalValidVotes(html, fallbackVotes = 0) {
   const match = html.match(
-    /Total number of valid votes:?[\s\S]*?<t[dh][^>]*>([\s\S]*?)<\/t[dh]>/i
+    /Total number of valid votes[\s\S]{0,300}?>\s*([\d,]+)\s*</i
   );
 
-  if (!match) {
-    console.log('Could not find Total number of valid votes');
-    return 0;
+  if (match) {
+    const parsed = parseInt(match[1].replace(/,/g, ''), 10);
+    if (!isNaN(parsed) && parsed > 0) {
+      return parsed;
+    }
   }
 
-  const votes = match[1]
-    .replace(/<[^>]*>/g, '')
-    .replace(/,/g, '')
-    .trim();
-
-  return parseInt(votes, 10) || 0;
+  console.log('Could not find Total number of valid votes, using turnout votes fallback:', fallbackVotes);
+  return fallbackVotes;
 }
 
 async function buildResults() {
@@ -187,7 +185,7 @@ async function buildResults() {
 
     const polls = extractPollsReporting(html);
     const turnout = extractTurnout(html);
-    const totalValidVotes = extractTotalValidVotes(html);
+    const totalValidVotes = extractTotalValidVotes(html, turnout.votes);
     const divisor = totalValidVotes || 1;
 
     const partyResults = riding.parties.map(p => {
