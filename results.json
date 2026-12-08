@@ -48,46 +48,46 @@
     },
     {
       "name": "Laurier-Sainte-Marie",
-      "lastChanged": "2026-12-08T04:43:17.200Z",
+      "lastChanged": "2026-12-08T04:45:20.854Z",
       "pollsReporting": {
-        "reported": 150,
+        "reported": 155,
         "total": 204,
-        "percent": 73.53
+        "percent": 75.98
       },
       "turnout": {
-        "votes": 13114,
+        "votes": 13775,
         "electors": 84547,
-        "percent": 15.51
+        "percent": 16.29
       },
       "parties": [
         {
           "candidate": "Guy Cormier",
           "party": "Liberal",
-          "votes": 4444,
-          "percent": 33.9
+          "votes": 4643,
+          "percent": 33.7
         },
         {
           "candidate": "Zumretay Arkin",
           "party": "Bloc",
-          "votes": 2015,
+          "votes": 2118,
           "percent": 15.4
         },
         {
           "candidate": "Mathieu Fournier",
           "party": "Conservative",
-          "votes": 416,
-          "percent": 3.2
+          "votes": 424,
+          "percent": 3.1
         },
         {
           "candidate": "Nimâ Machouf",
           "party": "NDP",
-          "votes": 6056,
-          "percent": 46.2
+          "votes": 6402,
+          "percent": 46.5
         },
         {
           "candidate": "All Others",
           "party": "Other",
-          "votes": 183,
+          "votes": 188,
           "percent": 1.4
         }
       ]
@@ -198,40 +198,40 @@
     },
     {
       "name": "Scarborough North",
-      "lastChanged": "2026-12-08T04:42:14.649Z",
+      "lastChanged": "2026-12-08T04:45:21.098Z",
       "pollsReporting": {
-        "reported": 201,
+        "reported": 202,
         "total": 205,
-        "percent": 98.05
+        "percent": 98.54
       },
       "turnout": {
-        "votes": 14915,
+        "votes": 15009,
         "electors": 77722,
-        "percent": 19.19
+        "percent": 19.31
       },
       "parties": [
         {
           "candidate": "James Li",
           "party": "Liberal",
-          "votes": 10858,
+          "votes": 10928,
           "percent": 72.8
         },
         {
           "candidate": "Dameon Halstead",
           "party": "Conservative",
-          "votes": 2531,
+          "votes": 2547,
           "percent": 17
         },
         {
           "candidate": "Kingsley Kwok",
           "party": "NDP",
-          "votes": 1165,
+          "votes": 1171,
           "percent": 7.8
         },
         {
           "candidate": "Victoria Jewt",
           "party": "Green",
-          "votes": 212,
+          "votes": 214,
           "percent": 1.4
         },
         {
@@ -244,46 +244,46 @@
     },
     {
       "name": "Yorkton-Melville",
-      "lastChanged": "2026-12-08T04:43:17.537Z",
+      "lastChanged": "2026-12-08T04:45:21.180Z",
       "pollsReporting": {
-        "reported": 170,
+        "reported": 172,
         "total": 198,
-        "percent": 85.86
+        "percent": 86.87
       },
       "turnout": {
-        "votes": 20739,
+        "votes": 20991,
         "electors": 55015,
-        "percent": 37.7
+        "percent": 38.16
       },
       "parties": [
         {
           "candidate": "Nelson Pohl",
           "party": "Conservative",
-          "votes": 13270,
-          "percent": 64
+          "votes": 13451,
+          "percent": 64.1
         },
         {
           "candidate": "Aaron Kienle",
           "party": "Liberal",
-          "votes": 5702,
-          "percent": 27.5
+          "votes": 5743,
+          "percent": 27.4
         },
         {
           "candidate": "Tammy Bobyk-Jacquemart",
           "party": "NDP",
-          "votes": 1191,
-          "percent": 5.7
+          "votes": 1210,
+          "percent": 5.8
         },
         {
           "candidate": "Valerie Brooks",
           "party": "Green",
-          "votes": 296,
+          "votes": 301,
           "percent": 1.4
         },
         {
           "candidate": "All Others",
           "party": "Other",
-          "votes": 280,
+          "votes": 286,
           "percent": 1.4
         }
       ]
