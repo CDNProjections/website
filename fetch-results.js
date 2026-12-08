@@ -105,7 +105,7 @@ function extractVotes(html, partyName) {
 
 function extractPollsReporting(html) {
   const match = html.match(
-    /Polls Reporting:[\s\S]*?>(\d+) of (\d+) \((\d+)\s*%\)</i
+    /Polls Reporting:[\s\S]*?(\d[\d,]*)\s+of\s+(\d[\d,]*)\s*\((\d+(?:\.\d+)?)\s*%\)/i
   );
 
   if (!match) {
@@ -117,9 +117,9 @@ function extractPollsReporting(html) {
   }
 
   return {
-    reported: parseInt(match[1], 10),
-    total: parseInt(match[2], 10),
-    percent: parseInt(match[3], 10)
+    reported: parseInt(match[1].replace(/,/g, ''), 10),
+    total: parseInt(match[2].replace(/,/g, ''), 10),
+    percent: parseFloat(match[3])
   };
 }
 
@@ -145,7 +145,7 @@ function extractTurnout(html) {
 
 function extractTotalValidVotes(html) {
   const match = html.match(
-    /Total number of valid votes:[\s\S]*?<td[^>]*class="td_numeric[^"]*"[^>]*>([\s\S]*?)<\/td>/i
+    /Total number of valid votes:?[\s\S]*?<t[dh][^>]*>([\s\S]*?)<\/t[dh]>/i
   );
 
   if (!match) {
