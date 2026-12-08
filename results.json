@@ -48,46 +48,46 @@
     },
     {
       "name": "Laurier-Sainte-Marie",
-      "lastChanged": "2026-12-08T03:42:34.621Z",
+      "lastChanged": "2026-12-08T03:43:37.342Z",
       "pollsReporting": {
-        "reported": 44,
+        "reported": 45,
         "total": 204,
-        "percent": 21.57
+        "percent": 22.06
       },
       "turnout": {
-        "votes": 3330,
+        "votes": 3426,
         "electors": 84547,
-        "percent": 3.94
+        "percent": 4.05
       },
       "parties": [
         {
           "candidate": "Guy Cormier",
           "party": "Liberal",
-          "votes": 1264,
-          "percent": 38
+          "votes": 1278,
+          "percent": 37.3
         },
         {
           "candidate": "Zumretay Arkin",
           "party": "Bloc",
-          "votes": 556,
+          "votes": 573,
           "percent": 16.7
         },
         {
           "candidate": "Mathieu Fournier",
           "party": "Conservative",
-          "votes": 135,
+          "votes": 139,
           "percent": 4.1
         },
         {
           "candidate": "Nimâ Machouf",
           "party": "NDP",
-          "votes": 1319,
-          "percent": 39.6
+          "votes": 1379,
+          "percent": 40.3
         },
         {
           "candidate": "All Others",
           "party": "Other",
-          "votes": 56,
+          "votes": 57,
           "percent": 1.7
         }
       ]
@@ -146,46 +146,46 @@
     },
     {
       "name": "Saint-Hyacinthe-Bagot-Acton",
-      "lastChanged": "2026-12-08T03:42:34.783Z",
+      "lastChanged": "2026-12-08T03:43:37.516Z",
       "pollsReporting": {
-        "reported": 146,
+        "reported": 150,
         "total": 232,
-        "percent": 62.93
+        "percent": 64.66
       },
       "turnout": {
-        "votes": 14382,
+        "votes": 14731,
         "electors": 85178,
-        "percent": 16.88
+        "percent": 17.29
       },
       "parties": [
         {
           "candidate": "Caroline Émond",
           "party": "Bloc",
-          "votes": 5019,
-          "percent": 34.9
+          "votes": 5152,
+          "percent": 35
         },
         {
           "candidate": "Chantal Soucy",
           "party": "Liberal",
-          "votes": 6617,
-          "percent": 46
+          "votes": 6750,
+          "percent": 45.8
         },
         {
           "candidate": "Luc Brodeur-Jourdain",
           "party": "Conservative",
-          "votes": 2210,
+          "votes": 2274,
           "percent": 15.4
         },
         {
           "candidate": "Mathieu Boisvert",
           "party": "NDP",
-          "votes": 238,
+          "votes": 246,
           "percent": 1.7
         },
         {
           "candidate": "Martin Grenier",
           "party": "Green",
-          "votes": 240,
+          "votes": 251,
           "percent": 1.7
         },
         {
@@ -198,46 +198,46 @@
     },
     {
       "name": "Scarborough North",
-      "lastChanged": "2026-12-08T03:41:32.053Z",
+      "lastChanged": "2026-12-08T03:43:37.597Z",
       "pollsReporting": {
-        "reported": 58,
+        "reported": 65,
         "total": 205,
-        "percent": 28.29
+        "percent": 31.71
       },
       "turnout": {
-        "votes": 6043,
+        "votes": 6565,
         "electors": 77722,
-        "percent": 7.78
+        "percent": 8.45
       },
       "parties": [
         {
           "candidate": "James Li",
           "party": "Liberal",
-          "votes": 4503,
+          "votes": 4893,
           "percent": 74.5
         },
         {
           "candidate": "Dameon Halstead",
           "party": "Conservative",
-          "votes": 919,
-          "percent": 15.2
+          "votes": 1002,
+          "percent": 15.3
         },
         {
           "candidate": "Kingsley Kwok",
           "party": "NDP",
-          "votes": 464,
+          "votes": 505,
           "percent": 7.7
         },
         {
           "candidate": "Victoria Jewt",
           "party": "Green",
-          "votes": 104,
-          "percent": 1.7
+          "votes": 107,
+          "percent": 1.6
         },
         {
           "candidate": "All Others",
           "party": "Other",
-          "votes": 53,
+          "votes": 58,
           "percent": 0.9
         }
       ]
