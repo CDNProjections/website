@@ -244,11 +244,11 @@
     },
     {
       "name": "Yorkton-Melville",
-      "lastChanged": "2026-12-08T07:45:55.384Z",
+      "lastChanged": "2026-12-08T07:56:06.971Z",
       "pollsReporting": {
-        "reported": 195,
+        "reported": 198,
         "total": 198,
-        "percent": 98.48
+        "percent": 100
       },
       "turnout": {
         "votes": 23185,
