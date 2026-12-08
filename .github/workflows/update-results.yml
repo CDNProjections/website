@@ -13,6 +13,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
+    timeout-minutes: 360
 
     steps:
       - uses: actions/checkout@v4
@@ -26,7 +27,7 @@ jobs:
           git config user.name "github-actions"
           git config user.email "github-actions@github.com"
 
-          end_time=$(( $(date +%s) + 540 ))
+          end_time=$(( $(date +%s) + 19800 ))
           while [ "$(date +%s)" -lt "$end_time" ]; do
             node fetch-results.js
             if ! git diff --quiet results.json; then
