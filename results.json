@@ -2,46 +2,46 @@
   "ridings": [
     {
       "name": "Brantford-Brant South",
-      "lastChanged": "2026-12-08T04:58:49.632Z",
+      "lastChanged": "2026-12-08T05:56:29.526Z",
       "pollsReporting": {
-        "reported": 215,
+        "reported": 219,
         "total": 225,
-        "percent": 95.56
+        "percent": 97.33
       },
       "turnout": {
-        "votes": 37158,
+        "votes": 38497,
         "electors": 104008,
-        "percent": 35.73
+        "percent": 37.01
       },
       "parties": [
         {
           "candidate": "Joy O'Donnell",
           "party": "Liberal",
-          "votes": 16481,
-          "percent": 44.4
+          "votes": 17152,
+          "percent": 44.6
         },
         {
           "candidate": "Kevin Davis",
           "party": "Conservative",
-          "votes": 12856,
-          "percent": 34.6
+          "votes": 13259,
+          "percent": 34.4
         },
         {
           "candidate": "Brad Ward",
           "party": "NDP",
-          "votes": 1128,
+          "votes": 1163,
           "percent": 3
         },
         {
           "candidate": "Kathryn Kissinger",
           "party": "Green",
-          "votes": 368,
+          "votes": 379,
           "percent": 1
         },
         {
           "candidate": "All Others",
           "party": "Other",
-          "votes": 6325,
+          "votes": 6544,
           "percent": 17
         }
       ]
