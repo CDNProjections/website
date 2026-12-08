@@ -2,92 +2,92 @@
   "ridings": [
     {
       "name": "Brantford-Brant South",
-      "lastChanged": "2026-12-08T03:56:11.275Z",
+      "lastChanged": "2026-12-08T03:58:16.887Z",
       "pollsReporting": {
-        "reported": 95,
+        "reported": 100,
         "total": 225,
-        "percent": 42.22
+        "percent": 44.44
       },
       "turnout": {
-        "votes": 13588,
+        "votes": 14164,
         "electors": 104008,
-        "percent": 13.06
+        "percent": 13.62
       },
       "parties": [
         {
           "candidate": "Joy O'Donnell",
           "party": "Liberal",
-          "votes": 5897,
-          "percent": 43.4
+          "votes": 6130,
+          "percent": 43.3
         },
         {
           "candidate": "Kevin Davis",
           "party": "Conservative",
-          "votes": 4834,
+          "votes": 5046,
           "percent": 35.6
         },
         {
           "candidate": "Brad Ward",
           "party": "NDP",
-          "votes": 434,
+          "votes": 452,
           "percent": 3.2
         },
         {
           "candidate": "Kathryn Kissinger",
           "party": "Green",
-          "votes": 121,
+          "votes": 127,
           "percent": 0.9
         },
         {
           "candidate": "All Others",
           "party": "Other",
-          "votes": 2302,
-          "percent": 16.9
+          "votes": 2409,
+          "percent": 17
         }
       ]
     },
     {
       "name": "Laurier-Sainte-Marie",
-      "lastChanged": "2026-12-08T03:56:11.368Z",
+      "lastChanged": "2026-12-08T03:58:16.973Z",
       "pollsReporting": {
-        "reported": 56,
+        "reported": 60,
         "total": 204,
-        "percent": 27.45
+        "percent": 29.41
       },
       "turnout": {
-        "votes": 4457,
+        "votes": 4779,
         "electors": 84547,
-        "percent": 5.27
+        "percent": 5.65
       },
       "parties": [
         {
           "candidate": "Guy Cormier",
           "party": "Liberal",
-          "votes": 1680,
-          "percent": 37.7
+          "votes": 1780,
+          "percent": 37.2
         },
         {
           "candidate": "Zumretay Arkin",
           "party": "Bloc",
-          "votes": 757,
-          "percent": 17
+          "votes": 802,
+          "percent": 16.8
         },
         {
           "candidate": "Mathieu Fournier",
           "party": "Conservative",
-          "votes": 174,
+          "votes": 187,
           "percent": 3.9
         },
         {
           "candidate": "Nimâ Machouf",
           "party": "NDP",
-          "votes": 1769,
-          "percent": 39.7
+          "votes": 1931,
+          "percent": 40.4
         },
         {
           "candidate": "All Others",
           "party": "Other",
-          "votes": 77,
+          "votes": 79,
           "percent": 1.7
         }
       ]
@@ -198,40 +198,40 @@
     },
     {
       "name": "Scarborough North",
-      "lastChanged": "2026-12-08T03:56:11.622Z",
+      "lastChanged": "2026-12-08T03:58:17.218Z",
       "pollsReporting": {
-        "reported": 105,
+        "reported": 110,
         "total": 205,
-        "percent": 51.22
+        "percent": 53.66
       },
       "turnout": {
-        "votes": 9114,
+        "votes": 9426,
         "electors": 77722,
-        "percent": 11.73
+        "percent": 12.13
       },
       "parties": [
         {
           "candidate": "James Li",
           "party": "Liberal",
-          "votes": 6727,
+          "votes": 6955,
           "percent": 73.8
         },
         {
           "candidate": "Dameon Halstead",
           "party": "Conservative",
-          "votes": 1432,
-          "percent": 15.7
+          "votes": 1492,
+          "percent": 15.8
         },
         {
           "candidate": "Kingsley Kwok",
           "party": "NDP",
-          "votes": 713,
+          "votes": 734,
           "percent": 7.8
         },
         {
           "candidate": "Victoria Jewt",
           "party": "Green",
-          "votes": 138,
+          "votes": 141,
           "percent": 1.5
         },
         {
