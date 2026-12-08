@@ -198,46 +198,46 @@
     },
     {
       "name": "Scarborough North",
-      "lastChanged": "2026-12-08T04:52:36.949Z",
+      "lastChanged": "2026-12-08T05:12:13.609Z",
       "pollsReporting": {
-        "reported": 203,
+        "reported": 205,
         "total": 205,
-        "percent": 99.02
+        "percent": 100
       },
       "turnout": {
-        "votes": 15126,
+        "votes": 15486,
         "electors": 77722,
-        "percent": 19.46
+        "percent": 19.92
       },
       "parties": [
         {
           "candidate": "James Li",
           "party": "Liberal",
-          "votes": 11029,
-          "percent": 72.9
+          "votes": 11299,
+          "percent": 73
         },
         {
           "candidate": "Dameon Halstead",
           "party": "Conservative",
-          "votes": 2561,
-          "percent": 16.9
+          "votes": 2596,
+          "percent": 16.8
         },
         {
           "candidate": "Kingsley Kwok",
           "party": "NDP",
-          "votes": 1171,
-          "percent": 7.7
+          "votes": 1212,
+          "percent": 7.8
         },
         {
           "candidate": "Victoria Jewt",
           "party": "Green",
-          "votes": 216,
-          "percent": 1.4
+          "votes": 225,
+          "percent": 1.5
         },
         {
           "candidate": "All Others",
           "party": "Other",
-          "votes": 149,
+          "votes": 154,
           "percent": 1
         }
       ]
