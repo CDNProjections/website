@@ -2,47 +2,47 @@
   "ridings": [
     {
       "name": "Brantford-Brant South",
-      "lastChanged": "2026-12-08T04:18:11.259Z",
+      "lastChanged": "2026-12-08T04:19:14.086Z",
       "pollsReporting": {
-        "reported": 155,
+        "reported": 160,
         "total": 225,
-        "percent": 68.89
+        "percent": 71.11
       },
       "turnout": {
-        "votes": 23527,
+        "votes": 24231,
         "electors": 104008,
-        "percent": 22.62
+        "percent": 23.3
       },
       "parties": [
         {
           "candidate": "Joy O'Donnell",
           "party": "Liberal",
-          "votes": 10361,
-          "percent": 44
+          "votes": 10680,
+          "percent": 44.1
         },
         {
           "candidate": "Kevin Davis",
           "party": "Conservative",
-          "votes": 8160,
-          "percent": 34.7
+          "votes": 8426,
+          "percent": 34.8
         },
         {
           "candidate": "Brad Ward",
           "party": "NDP",
-          "votes": 777,
+          "votes": 805,
           "percent": 3.3
         },
         {
           "candidate": "Kathryn Kissinger",
           "party": "Green",
-          "votes": 225,
+          "votes": 235,
           "percent": 1
         },
         {
           "candidate": "All Others",
           "party": "Other",
-          "votes": 4004,
-          "percent": 17
+          "votes": 4085,
+          "percent": 16.9
         }
       ]
     },
@@ -94,52 +94,52 @@
     },
     {
       "name": "Rosemont-La Petite-Patrie",
-      "lastChanged": "2026-12-08T04:17:08.529Z",
+      "lastChanged": "2026-12-08T04:19:14.274Z",
       "pollsReporting": {
-        "reported": 145,
+        "reported": 150,
         "total": 215,
-        "percent": 67.44
+        "percent": 69.77
       },
       "turnout": {
-        "votes": 16833,
+        "votes": 17561,
         "electors": 83577,
-        "percent": 20.14
+        "percent": 21.01
       },
       "parties": [
         {
           "candidate": "Jean-Sébastien Vallée",
           "party": "Liberal",
-          "votes": 4444,
-          "percent": 26.4
+          "votes": 4610,
+          "percent": 26.3
         },
         {
           "candidate": "Alexandre Curzi",
           "party": "Bloc",
-          "votes": 3926,
-          "percent": 23.3
+          "votes": 4113,
+          "percent": 23.4
         },
         {
           "candidate": "Osmar Llanos Martinez",
           "party": "Conservative",
-          "votes": 283,
+          "votes": 297,
           "percent": 1.7
         },
         {
           "candidate": "Pierre Céré",
           "party": "NDP",
-          "votes": 7788,
+          "votes": 8134,
           "percent": 46.3
         },
         {
           "candidate": "Yahia Ghzala",
           "party": "Green",
-          "votes": 269,
+          "votes": 277,
           "percent": 1.6
         },
         {
           "candidate": "All Others",
           "party": "Other",
-          "votes": 123,
+          "votes": 130,
           "percent": 0.7
         }
       ]
@@ -198,40 +198,40 @@
     },
     {
       "name": "Scarborough North",
-      "lastChanged": "2026-12-08T04:18:11.605Z",
+      "lastChanged": "2026-12-08T04:19:14.449Z",
       "pollsReporting": {
-        "reported": 181,
+        "reported": 185,
         "total": 205,
-        "percent": 88.29
+        "percent": 90.24
       },
       "turnout": {
-        "votes": 13563,
+        "votes": 13910,
         "electors": 77722,
-        "percent": 17.45
+        "percent": 17.9
       },
       "parties": [
         {
           "candidate": "James Li",
           "party": "Liberal",
-          "votes": 9914,
-          "percent": 73.1
+          "votes": 10180,
+          "percent": 73.2
         },
         {
           "candidate": "Dameon Halstead",
           "party": "Conservative",
-          "votes": 2262,
+          "votes": 2318,
           "percent": 16.7
         },
         {
           "candidate": "Kingsley Kwok",
           "party": "NDP",
-          "votes": 1051,
+          "votes": 1073,
           "percent": 7.7
         },
         {
           "candidate": "Victoria Jewt",
           "party": "Green",
-          "votes": 199,
+          "votes": 202,
           "percent": 1.5
         },
         {
@@ -244,46 +244,46 @@
     },
     {
       "name": "Yorkton-Melville",
-      "lastChanged": "2026-12-08T04:18:11.689Z",
+      "lastChanged": "2026-12-08T04:19:14.534Z",
       "pollsReporting": {
-        "reported": 137,
+        "reported": 140,
         "total": 198,
-        "percent": 69.19
+        "percent": 70.71
       },
       "turnout": {
-        "votes": 12437,
+        "votes": 12648,
         "electors": 55015,
-        "percent": 22.61
+        "percent": 22.99
       },
       "parties": [
         {
           "candidate": "Nelson Pohl",
           "party": "Conservative",
-          "votes": 8433,
-          "percent": 67.8
+          "votes": 8554,
+          "percent": 67.6
         },
         {
           "candidate": "Aaron Kienle",
           "party": "Liberal",
-          "votes": 2860,
-          "percent": 23
+          "votes": 2932,
+          "percent": 23.2
         },
         {
           "candidate": "Tammy Bobyk-Jacquemart",
           "party": "NDP",
-          "votes": 756,
+          "votes": 768,
           "percent": 6.1
         },
         {
           "candidate": "Valerie Brooks",
           "party": "Green",
-          "votes": 205,
-          "percent": 1.6
+          "votes": 209,
+          "percent": 1.7
         },
         {
           "candidate": "All Others",
           "party": "Other",
-          "votes": 183,
+          "votes": 185,
           "percent": 1.5
         }
       ]
