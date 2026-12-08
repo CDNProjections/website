@@ -6,6 +6,10 @@ permissions:
 on:
   workflow_dispatch:
 
+concurrency:
+  group: update-election-results
+  cancel-in-progress: false
+
 jobs:
   update:
     runs-on: ubuntu-latest
@@ -15,16 +19,21 @@ jobs:
 
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: '20'
 
-      - name: Run Parser
-        run: node fetch-results.js
-
-      - name: Commit Changes
+      - name: Poll every minute and push changes
         run: |
           git config user.name "github-actions"
           git config user.email "github-actions@github.com"
 
-          git add results.json
-          git commit -m "Update results" || exit 0
-          git push
+          end_time=$(( $(date +%s) + 540 ))
+          while [ "$(date +%s)" -lt "$end_time" ]; do
+            node fetch-results.js
+            if ! git diff --quiet results.json; then
+              git add results.json
+              git commit -m "Update results"
+              git pull --rebase --autostash
+              git push
+            fi
+            sleep 60
+          done
