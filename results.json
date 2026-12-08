@@ -2,47 +2,47 @@
   "ridings": [
     {
       "name": "Brantford-Brant South",
-      "lastChanged": "2026-12-08T04:11:53.747Z",
+      "lastChanged": "2026-12-08T04:12:56.662Z",
       "pollsReporting": {
-        "reported": 140,
+        "reported": 145,
         "total": 225,
-        "percent": 62.22
+        "percent": 64.44
       },
       "turnout": {
-        "votes": 21392,
+        "votes": 22069,
         "electors": 104008,
-        "percent": 20.57
+        "percent": 21.22
       },
       "parties": [
         {
           "candidate": "Joy O'Donnell",
           "party": "Liberal",
-          "votes": 9452,
-          "percent": 44.2
+          "votes": 9738,
+          "percent": 44.1
         },
         {
           "candidate": "Kevin Davis",
           "party": "Conservative",
-          "votes": 7438,
+          "votes": 7675,
           "percent": 34.8
         },
         {
           "candidate": "Brad Ward",
           "party": "NDP",
-          "votes": 708,
+          "votes": 729,
           "percent": 3.3
         },
         {
           "candidate": "Kathryn Kissinger",
           "party": "Green",
-          "votes": 197,
+          "votes": 205,
           "percent": 0.9
         },
         {
           "candidate": "All Others",
           "party": "Other",
-          "votes": 3597,
-          "percent": 16.8
+          "votes": 3722,
+          "percent": 16.9
         }
       ]
     },
@@ -94,52 +94,52 @@
     },
     {
       "name": "Rosemont-La Petite-Patrie",
-      "lastChanged": "2026-12-08T04:06:39.815Z",
+      "lastChanged": "2026-12-08T04:12:56.830Z",
       "pollsReporting": {
-        "reported": 138,
+        "reported": 140,
         "total": 215,
-        "percent": 64.19
+        "percent": 65.12
       },
       "turnout": {
-        "votes": 15906,
+        "votes": 16122,
         "electors": 83577,
-        "percent": 19.03
+        "percent": 19.29
       },
       "parties": [
         {
           "candidate": "Jean-Sébastien Vallée",
           "party": "Liberal",
-          "votes": 4207,
-          "percent": 26.4
+          "votes": 4277,
+          "percent": 26.5
         },
         {
           "candidate": "Alexandre Curzi",
           "party": "Bloc",
-          "votes": 3723,
+          "votes": 3776,
           "percent": 23.4
         },
         {
           "candidate": "Osmar Llanos Martinez",
           "party": "Conservative",
-          "votes": 269,
+          "votes": 275,
           "percent": 1.7
         },
         {
           "candidate": "Pierre Céré",
           "party": "NDP",
-          "votes": 7324,
+          "votes": 7409,
           "percent": 46
         },
         {
           "candidate": "Yahia Ghzala",
           "party": "Green",
-          "votes": 265,
-          "percent": 1.7
+          "votes": 266,
+          "percent": 1.6
         },
         {
           "candidate": "All Others",
           "party": "Other",
-          "votes": 118,
+          "votes": 119,
           "percent": 0.7
         }
       ]
