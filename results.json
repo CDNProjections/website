@@ -2,93 +2,93 @@
   "ridings": [
     {
       "name": "Brantford-Brant South",
-      "lastChanged": "2026-12-08T03:12:01.305Z",
+      "lastChanged": "2026-12-08T03:13:03.446Z",
       "pollsReporting": {
-        "reported": 6,
+        "reported": 9,
         "total": 225,
-        "percent": 2.67
+        "percent": 4
       },
       "turnout": {
-        "votes": 793,
+        "votes": 1253,
         "electors": 104008,
-        "percent": 0.76
+        "percent": 1.2
       },
       "parties": [
         {
           "candidate": "Joy O'Donnell",
           "party": "Liberal",
-          "votes": 407,
+          "votes": 643,
           "percent": 51.3
         },
         {
           "candidate": "Kevin Davis",
           "party": "Conservative",
-          "votes": 219,
-          "percent": 27.6
+          "votes": 351,
+          "percent": 28
         },
         {
           "candidate": "Brad Ward",
           "party": "NDP",
-          "votes": 28,
-          "percent": 3.5
+          "votes": 40,
+          "percent": 3.2
         },
         {
           "candidate": "Kathryn Kissinger",
           "party": "Green",
-          "votes": 10,
-          "percent": 1.3
+          "votes": 15,
+          "percent": 1.2
         },
         {
           "candidate": "All Others",
           "party": "Other",
-          "votes": 129,
+          "votes": 204,
           "percent": 16.3
         }
       ]
     },
     {
       "name": "Laurier-Sainte-Marie",
-      "lastChanged": "2026-12-08T03:12:01.334Z",
+      "lastChanged": "2026-12-08T03:13:03.473Z",
       "pollsReporting": {
-        "reported": 8,
+        "reported": 10,
         "total": 204,
-        "percent": 3.92
+        "percent": 4.9
       },
       "turnout": {
-        "votes": 566,
+        "votes": 652,
         "electors": 84547,
-        "percent": 0.67
+        "percent": 0.77
       },
       "parties": [
         {
           "candidate": "Guy Cormier",
           "party": "Liberal",
-          "votes": 227,
-          "percent": 40.1
+          "votes": 267,
+          "percent": 41
         },
         {
           "candidate": "Zumretay Arkin",
           "party": "Bloc",
-          "votes": 106,
-          "percent": 18.7
+          "votes": 116,
+          "percent": 17.8
         },
         {
           "candidate": "Mathieu Fournier",
           "party": "Conservative",
-          "votes": 32,
-          "percent": 5.7
+          "votes": 38,
+          "percent": 5.8
         },
         {
           "candidate": "Nimâ Machouf",
           "party": "NDP",
-          "votes": 186,
-          "percent": 32.9
+          "votes": 214,
+          "percent": 32.8
         },
         {
           "candidate": "All Others",
           "party": "Other",
-          "votes": 15,
-          "percent": 2.7
+          "votes": 17,
+          "percent": 2.6
         }
       ]
     },
@@ -146,99 +146,99 @@
     },
     {
       "name": "Saint-Hyacinthe-Bagot-Acton",
-      "lastChanged": "2026-12-08T03:12:01.385Z",
+      "lastChanged": "2026-12-08T03:13:03.528Z",
       "pollsReporting": {
-        "reported": 15,
+        "reported": 20,
         "total": 232,
-        "percent": 6.47
+        "percent": 8.62
       },
       "turnout": {
-        "votes": 868,
+        "votes": 1194,
         "electors": 85178,
-        "percent": 1.02
+        "percent": 1.4
       },
       "parties": [
         {
           "candidate": "Caroline Émond",
           "party": "Bloc",
-          "votes": 285,
-          "percent": 32.8
+          "votes": 397,
+          "percent": 33.2
         },
         {
           "candidate": "Chantal Soucy",
           "party": "Liberal",
-          "votes": 378,
-          "percent": 43.5
+          "votes": 525,
+          "percent": 44
         },
         {
           "candidate": "Luc Brodeur-Jourdain",
           "party": "Conservative",
-          "votes": 156,
-          "percent": 18
+          "votes": 211,
+          "percent": 17.7
         },
         {
           "candidate": "Mathieu Boisvert",
           "party": "NDP",
-          "votes": 18,
+          "votes": 25,
           "percent": 2.1
         },
         {
           "candidate": "Martin Grenier",
           "party": "Green",
-          "votes": 20,
-          "percent": 2.3
+          "votes": 24,
+          "percent": 2
         },
         {
           "candidate": "All Others",
           "party": "Other",
-          "votes": 11,
-          "percent": 1.3
+          "votes": 12,
+          "percent": 1
         }
       ]
     },
     {
       "name": "Scarborough North",
-      "lastChanged": "2026-12-08T03:12:01.413Z",
+      "lastChanged": "2026-12-08T03:13:03.552Z",
       "pollsReporting": {
-        "reported": 17,
+        "reported": 20,
         "total": 205,
-        "percent": 8.29
+        "percent": 9.76
       },
       "turnout": {
-        "votes": 1961,
+        "votes": 2124,
         "electors": 77722,
-        "percent": 2.52
+        "percent": 2.73
       },
       "parties": [
         {
           "candidate": "James Li",
           "party": "Liberal",
-          "votes": 1520,
-          "percent": 77.5
+          "votes": 1635,
+          "percent": 77
         },
         {
           "candidate": "Dameon Halstead",
           "party": "Conservative",
-          "votes": 251,
-          "percent": 12.8
+          "votes": 284,
+          "percent": 13.4
         },
         {
           "candidate": "Kingsley Kwok",
           "party": "NDP",
-          "votes": 143,
-          "percent": 7.3
+          "votes": 153,
+          "percent": 7.2
         },
         {
           "candidate": "Victoria Jewt",
           "party": "Green",
-          "votes": 36,
+          "votes": 38,
           "percent": 1.8
         },
         {
           "candidate": "All Others",
           "party": "Other",
-          "votes": 11,
-          "percent": 0.6
+          "votes": 14,
+          "percent": 0.7
         }
       ]
     },
