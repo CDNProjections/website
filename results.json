@@ -2,92 +2,92 @@
   "ridings": [
     {
       "name": "Brantford-Brant South",
-      "lastChanged": "2026-12-08T05:59:36.189Z",
+      "lastChanged": "2026-12-08T06:04:46.861Z",
       "pollsReporting": {
-        "reported": 223,
+        "reported": 224,
         "total": 225,
-        "percent": 99.11
+        "percent": 99.56
       },
       "turnout": {
-        "votes": 38862,
+        "votes": 39512,
         "electors": 104008,
-        "percent": 37.36
+        "percent": 37.99
       },
       "parties": [
         {
           "candidate": "Joy O'Donnell",
           "party": "Liberal",
-          "votes": 17314,
-          "percent": 44.6
+          "votes": 17592,
+          "percent": 44.5
         },
         {
           "candidate": "Kevin Davis",
           "party": "Conservative",
-          "votes": 13397,
+          "votes": 13650,
           "percent": 34.5
         },
         {
           "candidate": "Brad Ward",
           "party": "NDP",
-          "votes": 1175,
+          "votes": 1189,
           "percent": 3
         },
         {
           "candidate": "Kathryn Kissinger",
           "party": "Green",
-          "votes": 386,
+          "votes": 389,
           "percent": 1
         },
         {
           "candidate": "All Others",
           "party": "Other",
-          "votes": 6590,
-          "percent": 17
+          "votes": 6692,
+          "percent": 16.9
         }
       ]
     },
     {
       "name": "Laurier-Sainte-Marie",
-      "lastChanged": "2026-12-08T05:53:22.953Z",
+      "lastChanged": "2026-12-08T06:04:46.950Z",
       "pollsReporting": {
-        "reported": 199,
+        "reported": 200,
         "total": 204,
-        "percent": 97.55
+        "percent": 98.04
       },
       "turnout": {
-        "votes": 23999,
+        "votes": 24904,
         "electors": 84547,
-        "percent": 28.39
+        "percent": 29.46
       },
       "parties": [
         {
           "candidate": "Guy Cormier",
           "party": "Liberal",
-          "votes": 8860,
-          "percent": 36.9
+          "votes": 9115,
+          "percent": 36.6
         },
         {
           "candidate": "Zumretay Arkin",
           "party": "Bloc",
-          "votes": 3833,
-          "percent": 16
+          "votes": 4010,
+          "percent": 16.1
         },
         {
           "candidate": "Mathieu Fournier",
           "party": "Conservative",
-          "votes": 926,
-          "percent": 3.9
+          "votes": 935,
+          "percent": 3.8
         },
         {
           "candidate": "Nimâ Machouf",
           "party": "NDP",
-          "votes": 10089,
-          "percent": 42
+          "votes": 10545,
+          "percent": 42.3
         },
         {
           "candidate": "All Others",
           "party": "Other",
-          "votes": 291,
+          "votes": 299,
           "percent": 1.2
         }
       ]
