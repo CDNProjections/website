@@ -48,46 +48,46 @@
     },
     {
       "name": "Laurier-Sainte-Marie",
-      "lastChanged": "2026-12-08T04:28:37.955Z",
+      "lastChanged": "2026-12-08T04:30:43.652Z",
       "pollsReporting": {
-        "reported": 110,
+        "reported": 116,
         "total": 204,
-        "percent": 53.92
+        "percent": 56.86
       },
       "turnout": {
-        "votes": 9796,
+        "votes": 10291,
         "electors": 84547,
-        "percent": 11.59
+        "percent": 12.17
       },
       "parties": [
         {
           "candidate": "Guy Cormier",
           "party": "Liberal",
-          "votes": 3244,
-          "percent": 33.1
+          "votes": 3415,
+          "percent": 33.2
         },
         {
           "candidate": "Zumretay Arkin",
           "party": "Bloc",
-          "votes": 1621,
-          "percent": 16.5
+          "votes": 1659,
+          "percent": 16.1
         },
         {
           "candidate": "Mathieu Fournier",
           "party": "Conservative",
-          "votes": 273,
-          "percent": 2.8
+          "votes": 325,
+          "percent": 3.2
         },
         {
           "candidate": "Nimâ Machouf",
           "party": "NDP",
-          "votes": 4516,
+          "votes": 4744,
           "percent": 46.1
         },
         {
           "candidate": "All Others",
           "party": "Other",
-          "votes": 142,
+          "votes": 148,
           "percent": 1.4
         }
       ]
@@ -244,34 +244,34 @@
     },
     {
       "name": "Yorkton-Melville",
-      "lastChanged": "2026-12-08T04:29:41.092Z",
+      "lastChanged": "2026-12-08T04:30:44.003Z",
       "pollsReporting": {
-        "reported": 159,
+        "reported": 160,
         "total": 198,
-        "percent": 80.3
+        "percent": 80.81
       },
       "turnout": {
-        "votes": 19085,
+        "votes": 19160,
         "electors": 55015,
-        "percent": 34.69
+        "percent": 34.83
       },
       "parties": [
         {
           "candidate": "Nelson Pohl",
           "party": "Conservative",
-          "votes": 12183,
-          "percent": 63.8
+          "votes": 12241,
+          "percent": 63.9
         },
         {
           "candidate": "Aaron Kienle",
           "party": "Liberal",
-          "votes": 5334,
+          "votes": 5349,
           "percent": 27.9
         },
         {
           "candidate": "Tammy Bobyk-Jacquemart",
           "party": "NDP",
-          "votes": 1037,
+          "votes": 1038,
           "percent": 5.4
         },
         {
@@ -283,7 +283,7 @@
         {
           "candidate": "All Others",
           "party": "Other",
-          "votes": 247,
+          "votes": 248,
           "percent": 1.3
         }
       ]
