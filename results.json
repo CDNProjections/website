@@ -2,93 +2,93 @@
   "ridings": [
     {
       "name": "Brantford-Brant South",
-      "lastChanged": "2026-12-08T03:14:05.168Z",
+      "lastChanged": "2026-12-08T03:16:08.542Z",
       "pollsReporting": {
-        "reported": 10,
+        "reported": 15,
         "total": 225,
-        "percent": 4.44
+        "percent": 6.67
       },
       "turnout": {
-        "votes": 1285,
+        "votes": 1885,
         "electors": 104008,
-        "percent": 1.24
+        "percent": 1.81
       },
       "parties": [
         {
           "candidate": "Joy O'Donnell",
           "party": "Liberal",
-          "votes": 662,
-          "percent": 51.5
+          "votes": 979,
+          "percent": 51.9
         },
         {
           "candidate": "Kevin Davis",
           "party": "Conservative",
-          "votes": 357,
-          "percent": 27.8
+          "votes": 547,
+          "percent": 29
         },
         {
           "candidate": "Brad Ward",
           "party": "NDP",
-          "votes": 44,
-          "percent": 3.4
+          "votes": 60,
+          "percent": 3.2
         },
         {
           "candidate": "Kathryn Kissinger",
           "party": "Green",
-          "votes": 16,
-          "percent": 1.2
+          "votes": 20,
+          "percent": 1.1
         },
         {
           "candidate": "All Others",
           "party": "Other",
-          "votes": 206,
-          "percent": 16
+          "votes": 279,
+          "percent": 14.8
         }
       ]
     },
     {
       "name": "Laurier-Sainte-Marie",
-      "lastChanged": "2026-12-08T03:13:03.473Z",
+      "lastChanged": "2026-12-08T03:16:08.568Z",
       "pollsReporting": {
-        "reported": 10,
+        "reported": 15,
         "total": 204,
-        "percent": 4.9
+        "percent": 7.35
       },
       "turnout": {
-        "votes": 652,
+        "votes": 898,
         "electors": 84547,
-        "percent": 0.77
+        "percent": 1.06
       },
       "parties": [
         {
           "candidate": "Guy Cormier",
           "party": "Liberal",
-          "votes": 267,
-          "percent": 41
+          "votes": 357,
+          "percent": 39.8
         },
         {
           "candidate": "Zumretay Arkin",
           "party": "Bloc",
-          "votes": 116,
-          "percent": 17.8
+          "votes": 151,
+          "percent": 16.8
         },
         {
           "candidate": "Mathieu Fournier",
           "party": "Conservative",
-          "votes": 38,
-          "percent": 5.8
+          "votes": 51,
+          "percent": 5.7
         },
         {
           "candidate": "Nimâ Machouf",
           "party": "NDP",
-          "votes": 214,
-          "percent": 32.8
+          "votes": 319,
+          "percent": 35.5
         },
         {
           "candidate": "All Others",
           "party": "Other",
-          "votes": 17,
-          "percent": 2.6
+          "votes": 20,
+          "percent": 2.2
         }
       ]
     },
@@ -146,53 +146,53 @@
     },
     {
       "name": "Saint-Hyacinthe-Bagot-Acton",
-      "lastChanged": "2026-12-08T03:13:03.528Z",
+      "lastChanged": "2026-12-08T03:16:08.618Z",
       "pollsReporting": {
-        "reported": 20,
+        "reported": 25,
         "total": 232,
-        "percent": 8.62
+        "percent": 10.78
       },
       "turnout": {
-        "votes": 1194,
+        "votes": 1669,
         "electors": 85178,
-        "percent": 1.4
+        "percent": 1.96
       },
       "parties": [
         {
           "candidate": "Caroline Émond",
           "party": "Bloc",
-          "votes": 397,
-          "percent": 33.2
+          "votes": 550,
+          "percent": 33
         },
         {
           "candidate": "Chantal Soucy",
           "party": "Liberal",
-          "votes": 525,
-          "percent": 44
+          "votes": 756,
+          "percent": 45.3
         },
         {
           "candidate": "Luc Brodeur-Jourdain",
           "party": "Conservative",
-          "votes": 211,
-          "percent": 17.7
+          "votes": 283,
+          "percent": 17
         },
         {
           "candidate": "Mathieu Boisvert",
           "party": "NDP",
-          "votes": 25,
-          "percent": 2.1
+          "votes": 33,
+          "percent": 2
         },
         {
           "candidate": "Martin Grenier",
           "party": "Green",
-          "votes": 24,
-          "percent": 2
+          "votes": 35,
+          "percent": 2.1
         },
         {
           "candidate": "All Others",
           "party": "Other",
           "votes": 12,
-          "percent": 1
+          "percent": 0.7
         }
       ]
     },
@@ -244,47 +244,47 @@
     },
     {
       "name": "Yorkton-Melville",
-      "lastChanged": "2026-12-08T03:14:05.301Z",
+      "lastChanged": "2026-12-08T03:16:08.667Z",
       "pollsReporting": {
-        "reported": 30,
+        "reported": 35,
         "total": 198,
-        "percent": 15.15
+        "percent": 17.68
       },
       "turnout": {
-        "votes": 2489,
+        "votes": 2930,
         "electors": 55015,
-        "percent": 4.52
+        "percent": 5.33
       },
       "parties": [
         {
           "candidate": "Nelson Pohl",
           "party": "Conservative",
-          "votes": 1779,
-          "percent": 71.5
+          "votes": 2097,
+          "percent": 71.6
         },
         {
           "candidate": "Aaron Kienle",
           "party": "Liberal",
-          "votes": 494,
-          "percent": 19.8
+          "votes": 578,
+          "percent": 19.7
         },
         {
           "candidate": "Tammy Bobyk-Jacquemart",
           "party": "NDP",
-          "votes": 142,
+          "votes": 167,
           "percent": 5.7
         },
         {
           "candidate": "Valerie Brooks",
           "party": "Green",
-          "votes": 34,
-          "percent": 1.4
+          "votes": 44,
+          "percent": 1.5
         },
         {
           "candidate": "All Others",
           "party": "Other",
-          "votes": 40,
-          "percent": 1.6
+          "votes": 44,
+          "percent": 1.5
         }
       ]
     }
