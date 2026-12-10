@@ -198,16 +198,16 @@
     },
     {
       "name": "Scarborough North",
-      "lastChanged": "2026-12-08T05:12:13.609Z",
+      "lastChanged": "2026-12-10T21:25:17.473Z",
       "pollsReporting": {
-        "reported": 205,
-        "total": 205,
-        "percent": 100
+        "reported": 0,
+        "total": 0,
+        "percent": 0
       },
       "turnout": {
-        "votes": 15486,
-        "electors": 77722,
-        "percent": 19.92
+        "votes": 0,
+        "electors": 0,
+        "percent": 0
       },
       "parties": [
         {
