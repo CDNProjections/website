@@ -961,7 +961,7 @@ const map = L.map('map', {
   minZoom: 2,
   maxZoom: 12,
   zoomControl: true
-}).setView([51.1, -98.5], 7);
+}).setView([51, -98.5], 7);
 
 L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
   attribution: '&copy; OpenStreetMap contributors'
@@ -984,36 +984,41 @@ Promise.all([
         const cols = row.split(/,(?=(?:(?:[^"]*"){2})*[^"]*$)/).map(c => c.replace(/^"|"$/g, '').trim());
 
         const id = cols[0];                 
-        const pc = parseFloat(cols[1]);    
-        const lib = parseFloat(cols[2]);    
-        const grn = parseFloat(cols[3]);    
-        const ndp = parseFloat(cols[4]);    
-        const oth = parseFloat(cols[5]);    
-        const status = cols[6] || '';       
-        const riding = cols[7] || '';       
-        const margin = parseFloat(cols[8]); 
-        const blurb = cols[9] || '';       
-        const result2023 = cols[10] || '';       
-        const result2019 = cols[11] || '';       
-        const pcchange = parseFloat(cols[12]);    
-        const libchange = parseFloat(cols[13]);    
-        const grnchange = parseFloat(cols[14]);    
-        const ndpchange = parseFloat(cols[15]);    
-        const othchange = parseFloat(cols[16]);    
+        const ndp = parseFloat(cols[1]);    
+        const pc = parseFloat(cols[2]);    
+        const lib = parseFloat(cols[3]);    
+        const key = parseFloat(cols[4]);    
+        const grn = parseFloat(cols[5]);    
+        const oth = parseFloat(cols[6]);    
+        const status = cols[7] || '';       
+        const riding = cols[8] || '';       
+        const margin = parseFloat(cols[9]); 
+        const blurb = cols[10] || '';       
+        const result2023 = cols[11] || '';       
+        const result2019 = cols[12] || '';       
+        const result2016 = cols[13] || '';       
+        const ndpchange = parseFloat(cols[14]);    
+        const pcchange = parseFloat(cols[15]);    
+        const libchange = parseFloat(cols[16]);    
+        const keychange = parseFloat(cols[17]);    
+        const grnchange = parseFloat(cols[18]);    
+        const othchange = parseFloat(cols[19]);    
 
         const parties = {
+          "NDP": isNaN(ndp) ? null : ndp,
           "PC": isNaN(pc) ? null : pc,
           "Liberal": isNaN(lib) ? null : lib,
+          "Keystone": isNaN(key) ? null : key,
           "Green": isNaN(grn) ? null : grn,
-          "NDP": isNaN(ndp) ? null : ndp,
           "Other": isNaN(oth) ? null : oth
         };
 
         const changes = {
+          "NDP": isNaN(ndpchange) ? 0 : ndpchange,
           "PC": isNaN(pcchange) ? 0 : pcchange,
           "Liberal": isNaN(libchange) ? 0 : libchange,
+          "Keystone": isNaN(keychange) ? 0 : keychange,
           "Green": isNaN(grnchange) ? 0 : grnchange,
-          "NDP": isNaN(ndpchange) ? 0 : ndpchange,
           "Other": isNaN(othchange) ? 0 : othchange
         };
 
@@ -1024,7 +1029,7 @@ Promise.all([
           if (!leading || v > leading.value) leading = { party: p, value: v };
         });
 
-        model[id] = { parties, changes, leading, status, riding, margin, blurb, result2023, result2019 };
+        model[id] = { parties, changes, leading, status, riding, margin, blurb, result2023, result2019, result2016 };
       });
 
       return model;
@@ -1094,6 +1099,7 @@ onEachFeature: (feature, layer) => {
         <div class="map-history-title">Previous Results</div>
         <div class="map-history-row"><span class="map-history-year">2023:</span> ${escapeHtml(d.result2023)}</div>
         <div class="map-history-row"><span class="map-history-year">2019:</span> ${escapeHtml(d.result2019)}</div>
+        <div class="map-history-row"><span class="map-history-year">2016:</span> ${escapeHtml(d.result2016)}</div>
       </div>
       <div class="map-brand">CDNPROJECTIONS.CA RIDING MODEL</div>
     `;
@@ -1147,26 +1153,31 @@ function partyColor(partyRaw) {
   if (!partyRaw) return "#ccc";
   const party = partyRaw.trim();
   return {
-    "Locked PC": "#004670",
-    "Safe PC": "#005d96",
-    "Likely PC": "#0074bb",
-    "Leaning PC": "#3390c9",
-    "Tilting PC": "#66acd6",
-    "Locked Liberal": "#7c1e22",
-    "Safe Liberal": "#a6282e",
-    "Likely Liberal": "#cf3239",
-    "Leaning Liberal": "#d95b61",
-    "Tilting Liberal": "#e28488",
-    "Locked Green": "#235f2a",
-    "Safe Green": "#2f7e38",
-    "Likely Green": "#3b9e46",
-    "Leaning Green": "#62b16b",
-    "Tilting Green": "#89c590",
-    "Locked NDP": "#944e11",
-    "Safe NDP": "#c56817",
-    "Likely NDP": "#f6821d",
-    "Leaning NDP": "#f89b4a",
-    "Tilting NDP": "#fab477",
+    "Locked NDP": "#844318",
+    "Safe NDP": "#b05a20",
+    "Likely NDP": "#dc7028",
+    "Leaning NDP": "#e38d53",
+    "Tilting NDP": "#eaa97e",
+    "Locked PC": "#003964",
+    "Safe PC": "#004c86",
+    "Likely PC": "#005fa7",
+    "Leaning PC": "#337fb9",
+    "Tilting PC": "#669fca",
+    "Locked Liberal": "#811013",
+    "Safe Liberal": "#ac151a",
+    "Likely Liberal": "#d71a20",
+    "Leaning Liberal": "#df484d",
+    "Tilting Liberal": "#e77679",
+    "Locked Keystone": "#311e48",
+    "Safe Keystone": "#422860",
+    "Likely Keystone": "#523278",
+    "Leaning Keystone": "#755b93",
+    "Tilting Keystone": "#9784ae",
+    "Locked Green": "#0d552b",
+    "Safe Green": "#117239",
+    "Likely Green": "#158e47",
+    "Leaning Green": "#44a56c",
+    "Tilting Green": "#73bb91",
     "Locked Other": "#4d4d4d",
     "Safe Other": "#666666",
     "Likely Other": "#808080",
@@ -1204,10 +1215,11 @@ function escapeHtml(str) {
 
 function getBasePartyColor(partyName) {
   const colors = {
-    "PC": "#0074bb",
-    "Liberal": "#cf3239",
-    "Green": "#3b9e46",
-    "NDP": "#f6821d",
+    "NDP": "#dc7028",
+    "PC": "#005fa7",
+    "Liberal": "#d71a20",
+    "Keystone": "#523278",
+    "Green": "#158e47",
     "Other": "#808080"
   };
   return colors[partyName] || "#cccccc";
